@@ -10,17 +10,25 @@ Photographs (many mid-grey pixels) are kept as greyscale JPEG, drawings become 1
 A vertical caption means the figure is printed sideways: the page left of the caption is
 taken and turned upright. Captions the OCR garbled can be given by hand with --extra.
 
-Usage: extract_figures.py <abbyy.gz> <page_dir> <out_dir> [--extra PAGE:NUMBER:CAPTION ...]
+If the first argument is a PDF instead of an ABBYY file, the text layer of the PDF
+(pdftotext -bbox-layout) is used; page images may then have any resolution, crop boxes are
+scaled from page coordinates to pixels. --caption fig matches captions like
+"FIG. 9.— Iron Post" and "FIGS. 7 and 8.— ..." (older British books).
+
+Usage: extract_figures.py <abbyy.gz|book.pdf> <page_dir> <out_dir> [--caption figure|fig]
+                          [--extra PAGE:NUMBER:CAPTION ...]
 Writes <out_dir>/fig-NNN.{png,jpg} and <out_dir>/figures.tsv (file, number, page, caption).
 """
 import argparse
 import gzip
 import os
 import re
+import subprocess
 
 from PIL import Image, ImageOps
 
 CAPTION = re.compile(r"^\s*Figure\s+(\d+)\s*(?:\([^)]*\))?\s*[.,]?\s*[-—]*\s*(.*)$")
+CAPTION_FIG = re.compile(r"^\s*FIGS?\.\s*(\d+)\b[^\u2014]*?[.,]?\s*[-\u2014\u2013]+\s*(.*)$")
 GARBLED = re.compile(r"^\s*F\w{4,6}\s")      # a line that starts like "Fiqitre fO."
 
 
@@ -34,6 +42,22 @@ def lines_of(page_xml):
     return out
 
 
+def pages_from_pdf(path):
+    """Pages as (width, height, lines) in PDF points from the text layer of the PDF."""
+    xml = subprocess.run(["pdftotext", "-bbox-layout", path, "-"], capture_output=True, text=True,
+                         check=True).stdout
+    pages = []
+    for m in re.finditer(r'<page width="([\d.]+)" height="([\d.]+)">(.*?)</page>', xml, re.S):
+        lines = []
+        for ln in re.finditer(r'<line xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">'
+                              r'(.*?)</line>', m.group(3), re.S):
+            l, t, r, b = (float(v) for v in ln.groups()[:4])
+            words = re.findall(r">([^<]*)</word>", ln.group(5))
+            lines.append((l, t, r, b, " ".join(words)))
+        pages.append((float(m.group(1)), float(m.group(2)), lines))
+    return pages
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("abbyy")
@@ -41,23 +65,30 @@ def main():
     ap.add_argument("out_dir")
     ap.add_argument("--extra", action="append", default=[], help="PAGE:NUMBER:CAPTION for a garbled caption")
     ap.add_argument("--min-body-width", type=float, default=0.55, help="share of page width of a body text line")
+    ap.add_argument("--caption", choices=["figure", "fig"], default="figure", help="caption style")
     a = ap.parse_args()
+    caption_re = CAPTION_FIG if a.caption == "fig" else CAPTION
     os.makedirs(a.out_dir, exist_ok=True)
     extra = {}
     for e in a.extra:
         pg, num, cap = e.split(":", 2)
         extra.setdefault(int(pg), []).append((int(num), cap))
-    xml = gzip.open(a.abbyy, "rt", encoding="utf-8").read()
-    pages = re.findall(r"<page width=\"(\d+)\" height=\"(\d+)\"[^>]*>(.*?)</page>", xml, re.S)
+    if a.abbyy.endswith(".pdf"):
+        pages = pages_from_pdf(a.abbyy)
+    else:
+        xml = gzip.open(a.abbyy, "rt", encoding="utf-8").read()
+        pages = [(int(w), int(h), lines_of(body)) for w, h, body in
+                 re.findall(r"<page width=\"(\d+)\" height=\"(\d+)\"[^>]*>(.*?)</page>", xml, re.S)]
     scans = sorted(f for f in os.listdir(a.page_dir) if f.endswith((".tif", ".png")))
     seen = {}
     rows = []
-    for pno, (w, h, body) in enumerate(pages, 1):
-        w, h = int(w), int(h)
-        lines = sorted(lines_of(body), key=lambda x: x[1])
+    for pno, (w, h, plines) in enumerate(pages, 1):
+        if pno > len(scans):             # trailing OCR pages without an image (unused leaves)
+            break
+        lines = sorted(plines, key=lambda x: x[1])
         is_body = [(r - l) > a.min_body_width * w for l, t, r, b, _ in lines]
         found = [(i, int(m.group(1)), m.group(2).strip())
-                 for i, m in ((i, CAPTION.match(ln[4])) for i, ln in enumerate(lines)) if m]
+                 for i, m in ((i, caption_re.match(ln[4])) for i, ln in enumerate(lines)) if m]
         for num, cap in extra.get(pno, []):
             i = next((k for k, ln in enumerate(lines) if GARBLED.match(ln[4])), None)
             if i is not None:
@@ -77,7 +108,9 @@ def main():
                     box = (0, t - 5, w, down - 5)
                 else:
                     continue
-            im = Image.open(os.path.join(a.page_dir, scans[pno - 1])).convert("L").crop(box)
+            im = Image.open(os.path.join(a.page_dir, scans[pno - 1])).convert("L")
+            sx, sy = im.width / w, im.height / h
+            im = im.crop(tuple(int(v * s) for v, s in zip(box, (sx, sy, sx, sy))))
             bbox = ImageOps.invert(im).point(lambda v: 255 if v > 60 else 0).getbbox()
             if not bbox:
                 continue

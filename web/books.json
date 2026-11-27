@@ -559,6 +559,45 @@
         "dir": "GermanMethodsOfWarfareInTheLibyanDesert/pages",
         "pattern": "p-%02d.png"
       }
+    },
+    {
+      "id": "ropeways1911",
+      "year": 1911,
+      "title": {
+        "de": "Luft- oder Drahtseilbahnen: Bau und Betrieb (Übersetzung)",
+        "en": "Aerial or Wire Rope-Ways: Their Construction and Management"
+      },
+      "orig": "A. J. Wallis-Tayler, 2nd ed.",
+      "publisher": "Crosby Lockwood and Son, London",
+      "archive": "aerialorwirerope00wallrich",
+      "scan": {
+        "dir": "ropeways1911/pages",
+        "pattern": "p-%03d.png"
+      },
+      "chapters": [
+        {
+          "file": "00_vorwort",
+          "title": {
+            "de": "Vorwort, Zu dieser Übersetzung, Inhalt",
+            "en": "Preface"
+          },
+          "scan": [
+            5,
+            8
+          ]
+        },
+        {
+          "file": "01_systeme",
+          "title": {
+            "de": "Kap. I – Die Seilbahnsysteme",
+            "en": "Ch. I – Introductory, Different Systems"
+          },
+          "scan": [
+            13,
+            24
+          ]
+        }
+      ]
     }
   ]
 }

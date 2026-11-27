@@ -10,6 +10,7 @@ enthält die Downloads, `tools/fetch_sources.sh` lädt sie erneut.
 | `tm5-296` | TM 5-296 *Ground Water Supply for Military Operations* | 1944 | War Department | § 105 | [TM5-296](https://archive.org/details/TM5-296) |
 | `tm5-297` | TM 5-297 *Well Drilling* | 1943 | War Department | § 105 | [TM5-297](https://archive.org/details/TM5-297) |
 | `libyan1942` | *German Methods of Warfare in the Libyan Desert* | 1942 | Military Intelligence Service | § 105 | [GermanMethodsOfWarfareInTheLibyanDesert](https://archive.org/details/GermanMethodsOfWarfareInTheLibyanDesert) |
+| `ropeways1911` | A. J. Wallis-Tayler, *Aerial or Wire Rope-Ways: Their Construction and Management*, 2. Aufl. | 1911 | Crosby Lockwood and Son, London | Verfasser geb. 1852, Schutzfrist (70 Jahre p. m. a.) abgelaufen; USA: vor 1930 veröffentlicht | [aerialorwirerope00wallrich](https://archive.org/details/aerialorwirerope00wallrich) |
 
 ## Vorgemerkt
 
