@@ -11,7 +11,7 @@ Schnee und Holz, Wassersuche und Brunnenbau. Deutsche Übersetzungen gemeinfreie
 | [`winter1943/`](winter1943/) | *Taschenbuch für den Winterkrieg* (1942) über die US-Fassung *German Winter Warfare* (1943) – **Rückübersetzung** | V Biwak und Unterkünfte (Schneeloch, Schneehöhle, Iglu, Finnenzelt, Reisighütte); VII Heizung (Feuerarten, gemauerter Ofen, Kohlenmeiler, Kohlenoxid); XI Sauna im Blockbau; XII/XV Akja, Handschlitten, sibirischer Schlitten, Verwundetentransport |
 | [`tm5-296/`](tm5-296/) | TM 5-296 *Ground Water Supply for Military Operations* (1944) | 4 Grundwasser in der Wüste, Zeigerpflanzen; 5 Quellen und Quellfassung; 7 Grundwassererkundung (Kartieren, Versuchsbohrung, Gesteinsbestimmung, Pumpversuch) |
 | [`tm5-460/`](tm5-460/) | TM 5-460 *Carpentry and Building Construction* (1960) | Abbildungen; Übersetzung folgt |
-| [`tm5-297/`](tm5-297/) | TM 5-297 *Well Drilling* (1943) | Abbildungen; Übersetzung folgt |
+| [`tm5-297/`](tm5-297/) | TM 5-297 *Well Drilling* (1943) | Kap. 1–5 Brunnen von Hand: gegrabene Brunnen (Holzdauben-, Ziegel-, Betonmantel), Handbohrer, Spülverfahren, Rammbrunnen (Rammen, Entsanden, Brunnenbatterien); Abbildungen ab Kap. 6 automatisch geschnitten, Nummern teils unsicher |
 
 Die Abbildungen liegen je Werk in `abb/` (`figures.tsv`: Datei, Abbildungsnummer, Seite,
 Originalunterschrift). Quellen und Rechtsstatus: [QUELLEN.md](QUELLEN.md).
