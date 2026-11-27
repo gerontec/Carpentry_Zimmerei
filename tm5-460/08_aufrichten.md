@@ -5,6 +5,8 @@ Abs. 73–80, S. 166–170. Quelle: <https://archive.org/details/armytechnicalma
 Siehe [QUELLEN.md](../QUELLEN.md). Der Scan hat auf S. 167 Textlücken am rechten Rand; diese Stellen
 sind sinngemäß ergänzt und mit [ergänzt] markiert.*
 
+Zurück: [Kapitel 7 – Ausbau](07_ausbau.md) · Weiter: [Anhang](09_anhang.md)
+
 ## Abschnitt I – Allgemeines
 
 ### 73. Verfahren

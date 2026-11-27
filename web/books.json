@@ -16,6 +16,28 @@
       },
       "chapters": [
         {
+          "file": "01_einfuehrung",
+          "title": {
+            "de": "1 – Einführung, Inhalt",
+            "en": "1 – Introduction"
+          },
+          "scan": [
+            5,
+            5
+          ]
+        },
+        {
+          "file": "02_bauholz",
+          "title": {
+            "de": "2 – Bauholz: Maße, Güteklassen, Brettfuß",
+            "en": "2 – Lumber"
+          },
+          "scan": [
+            6,
+            13
+          ]
+        },
+        {
           "file": "03_holzverbindungen",
           "title": {
             "de": "Kap. 3 – Holzverbindungen, Stöße, Verbindungsmittel",
@@ -27,6 +49,83 @@
           ]
         },
         {
+          "file": "04_abstecken_und_fundamente",
+          "title": {
+            "de": "4 – Abstecken und Fundamente",
+            "en": "4 – Layout and Foundations"
+          },
+          "scan": [
+            39,
+            56
+          ]
+        },
+        {
+          "file": "05_rahmenbau",
+          "title": {
+            "de": "5 I–II – Rahmenbau: Schwellen, Unterzüge, Balken",
+            "en": "5 I–II – Framing: Sills, Girders, Joists"
+          },
+          "scan": [
+            57,
+            72
+          ]
+        },
+        {
+          "file": "05b_waende",
+          "title": {
+            "de": "5 III – Wände",
+            "en": "5 III – Walls"
+          },
+          "scan": [
+            72,
+            85
+          ]
+        },
+        {
+          "file": "05c_dach",
+          "title": {
+            "de": "5 IV – Decke und Dach, Sparren, Binder",
+            "en": "5 IV – Ceiling and Roof"
+          },
+          "scan": [
+            85,
+            108
+          ]
+        },
+        {
+          "file": "05d_oeffnungen",
+          "title": {
+            "de": "5 V – Öffnungen, Fenster, Türen, Treppen",
+            "en": "5 V – Openings"
+          },
+          "scan": [
+            108,
+            132
+          ]
+        },
+        {
+          "file": "06_bekleidungen",
+          "title": {
+            "de": "Kap. 6 – Bekleidungen: Böden, Wände, Decken, Dach",
+            "en": "Ch. 6 – Coverings"
+          },
+          "scan": [
+            133,
+            150
+          ]
+        },
+        {
+          "file": "07_ausbau",
+          "title": {
+            "de": "Kap. 7 – Ausbau: Türen, Fenster, Fliegengitter",
+            "en": "Ch. 7 – Accessories"
+          },
+          "scan": [
+            151,
+            170
+          ]
+        },
+        {
           "file": "08_aufrichten",
           "title": {
             "de": "Kap. 8 – Aufrichten von Holzrahmenbauten",
@@ -35,6 +134,17 @@
           "scan": [
             171,
             175
+          ]
+        },
+        {
+          "file": "09_anhang",
+          "title": {
+            "de": "Anhang – Abkürzungen, Symbole, Anstriche, Arbeitswerte",
+            "en": "Appendices I–IV"
+          },
+          "scan": [
+            176,
+            186
           ]
         }
       ]
