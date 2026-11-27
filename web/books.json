@@ -745,6 +745,28 @@
             62,
             81
           ]
+        },
+        {
+          "file": "03_ketten_anschlagmittel",
+          "title": {
+            "de": "Kapitel 3 – Ketten, Haken und Anschlagmittel",
+            "en": "Chapter 3 (I–II) – Chains, hooks, and slings"
+          },
+          "scan": [
+            82,
+            94
+          ]
+        },
+        {
+          "file": "03b_flaschenzuege_winden",
+          "title": {
+            "de": "Kapitel 3b – Flaschenzüge, Kettenzüge und Winden",
+            "en": "Chapter 3 (III–IV) – Blocks, tackle, chain hoists, and winches"
+          },
+          "scan": [
+            95,
+            107
+          ]
         }
       ]
     }
