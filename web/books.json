@@ -734,6 +734,17 @@
             37,
             62
           ]
+        },
+        {
+          "file": "02b_spleisse_anschluesse_leitern",
+          "title": {
+            "de": "Kapitel 2b – Spleiße, Endverbindungen und Seilleitern",
+            "en": "Chapter 2 (II–IV) – Splices, attachments, and ladders"
+          },
+          "scan": [
+            62,
+            81
+          ]
         }
       ]
     }
