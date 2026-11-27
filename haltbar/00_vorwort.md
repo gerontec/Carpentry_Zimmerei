@@ -1,0 +1,86 @@
+# Vorwort – Haltbarmachen mit einfachen Mitteln in Lenggries
+
+*Dieses Buch ist **vom Repo verfasst** und keine Übersetzung. Es stellt Verfahren aus belegten Quellen
+zusammen und richtet sie auf Klima und Lage von **Lenggries im Isarwinkel** aus (rund 700 m ü. NN, Alpenrand).
+Jede Zahl ist mit ihrer Quelle versehen; wo eine Menge nur ein Anhalt des Repos ist, steht **[Anhalt]**.*
+
+Weiter: [Kapitel 1 – Klima und Jahreslauf](01_klima_jahreslauf.md)
+
+## Worum es geht
+
+Gemüse, Fisch und Fleisch sollen ohne Industrie und mit wenig Strom haltbar werden: mit **Salz, Säure, Rauch,
+Kälte, Luft und Zeit**. Drei Traditionen, die mit einem ähnlichen Klima zurechtkommen wie das Oberland, liefern
+die Verfahren:
+
+| Lebensmittel | Vorbild | Warum es zu Lenggries passt |
+|---|---|---|
+| Gemüse | **Korea** (Kimchi, Dongchimi, Jangajji, Siraegi) | Die Wintervorräte (*Kimjang*) werden im **November** angelegt und kalt, aber frostfrei gelagert – genau das Novemberklima des Isartals. |
+| Fisch | **Island** (Harðfiskur, Skreið, Saltfiskur) | Lufttrocknung knapp über 0 °C im Spätwinter; Salzfisch braucht nur einen kühlen Raum. |
+| Fleisch | **Alpenraum** (Pökeln, Selche, Bündner Art) und **Island** (Hangikjöt) | Kalträuchern und Lufttrocknen gelingen im kalten Winter von selbst. |
+
+Am Ende steht eine **Einkaufsliste** für alle Verfahren ([Kapitel 5](05_einkaufsliste.md)).
+
+## Was in Lenggries nicht geht
+
+Die Quellen sind ehrlich, was das Klima angeht: Sonnentrocknen von Fleisch „kann nur in trockenem, ariden Klima
+gemacht werden“ (Cruess 1918, Rezept 139), und Stockfisch braucht „wenig Regen“ (Wikipedia „Stockfish“). Lenggries
+hat **1720 mm Niederschlag im Jahr**, den meisten im Sommer ([Kapitel 1](01_klima_jahreslauf.md)). Darum gilt für
+dieses Buch: **im Freien nur unter Dach**, im Sommer **nicht an der Luft trocknen**, sondern im Dörrgerät oder Ofen.
+
+## Sicherheit – vor allem anderen
+
+> **Anmerkung (Repo) – Botulismus.** *Clostridium botulinum* wächst ohne Luft in wenig sauren Lebensmitteln
+> (Gemüse, Fleisch, Fisch in Gläsern, Öl oder Vakuum). Wenig saures Gemüse, Fleisch und Fisch nur im
+> **Druck-Einkochtopf** einkochen, nie im Wasserbad (USDA, *Complete Guide to Home Canning*). Gewölbte Deckel,
+> Gas, fauliger Geruch: **nicht kosten, wegwerfen.**
+
+> **Anmerkung (Repo) – Parasiten und Trichinen.** Fisch, der **roh** gegessen wird (luftgetrocknet, kaltgeräuchert,
+> gesalzen), vorher **mindestens 24 Stunden bei −20 °C** durchfrieren (EU-Verordnung 853/2004, Anhang III,
+> Abschnitt VIII). In Süßwasserfischen, besonders **Hecht und Barsch**, kommt der **Fischbandwurm** vor
+> (Wikipedia „Fischbandwurm“). Fleisch von **Wildschwein, Hausschwein, Dachs, Bär und Pferd** muss vor dem Verzehr
+> amtlich auf **Trichinen** untersucht werden (Durchführungsverordnung (EU) 2015/1375) – Rohschinken und Rohwurst
+> erst recht.
+
+> **Anmerkung (Repo) – Nitrit.** Pökeln nur mit fertigem **Nitritpökelsalz** (in Deutschland traditionell
+> höchstens 0,5 % Natriumnitrit, Wikipedia „Nitritpökelsalz“), nie mit reinem Nitrit oder Salpeter. Die Menge
+> nach Angabe des Herstellers; zusätzliches Salz nur als **Kochsalz**. Nitritpökelsalz kindersicher und
+> getrennt vom Speisesalz lagern.
+
+> **Anmerkung (Repo) – Rauch.** Beim Räuchern entsteht das krebserregende **Benzo[a]pyren**; Rauch **schwelen**
+> lassen, nicht flammen, und **außerhalb** der Räucherkammer erzeugen (Wikipedia „Kalträuchern“; Cruess 1918,
+> Rezept 132).
+
+> **Anmerkung (Repo) – Bärlauch.** Wer Bärlauch aus den Isarauen einlegt (Kapitel 2), muss ihn sicher von
+> **Maiglöckchen** und **Herbstzeitlose** unterscheiden können; beide sind giftig.
+
+## Quellen
+
+- **Klima:** Deutscher Wetterdienst, Climate Data Center, vieljährige Mittel 1991–2020 (Temperatur und
+  Sonnenschein Station 5063 Bad Tölz, Niederschlag Station 2943 Lenggries). *Quelle: Deutscher Wetterdienst.*
+- **Kimchi:** Codex Alimentarius, *Standard for Kimchi* (CXS 223-2001); M. Battcock, S. Azam-Ali, *Fermented
+  Fruits and Vegetables – A Global Perspective*, FAO Agricultural Services Bulletin 134, Rom 1998, Abschnitt
+  6.2.3; Wikipedia (en) „Kimchi“, „Gimjang“, „Dongchimi“, „Kkakdugi“, „Jangajji“, „Siraegi“, „Jeotgal“, „Onggi“.
+- **Fisch:** Wikipedia (is) „Harðfiskur“, „Skreið“, „Saltfiskur“, „Hákarl“; Wikipedia (en) „Stockfish“,
+  „Dried and salted cod“; W. V. Cruess, *Home and Farm Food Preservation*, Macmillan, New York 1918, Rezepte
+  131 und 136–138 (Fischrezepte von H. Davi).
+- **Fleisch:** Cruess 1918, Abschnitte 103–105 und Rezepte 132–135; Wikipedia (de) „Nitritpökelsalz“,
+  „Kalträuchern“, „Bündnerfleisch“, „Trichinenuntersuchung“, „Sauerkraut“; Wikipedia (en) „Hangikjöt“.
+- **Einkochen:** USDA, *Complete Guide to Home Canning* (2015).
+
+**Rechte.** Der Text ist eigene Arbeit des Repos. Die Quellen werden als **Faktenquellen** genannt; aus dem
+FAO-Bulletin und dem Codex-Standard werden nur einzelne Zahlen zitiert, kein Text übernommen. Die DWD-Daten sind
+frei nutzbar mit Quellenangabe. Wikipedia-Artikel wurden in den Fassungen vom 27.11.2026 gelesen.
+
+## Inhalt
+
+| Kapitel | Inhalt |
+|---|---|
+| [1](01_klima_jahreslauf.md) | Klima von Lenggries (DWD 1991–2020) und Jahreskalender |
+| [2](02_gemuese_korea.md) | Gemüse nach koreanischer Art: Kimchi, Kkakdugi, Dongchimi, Jangajji, Siraegi; Sauerkraut |
+| [3](03_fisch_island.md) | Fisch nach isländischer Art: Harðfiskur, Stockfisch, Saltfiskur; Räuchern |
+| [4](04_fleisch.md) | Fleisch: Pökeln, Kalträuchern, Hangikjöt, Trocknen nach Bündner Art |
+| [5](05_einkaufsliste.md) | Einkaufsliste |
+
+---
+
+Weiter: [Kapitel 1 – Klima und Jahreslauf](01_klima_jahreslauf.md)

@@ -51,6 +51,8 @@ if ($work && $cid !== null) {
 }
 $view = $_GET['v'] ?? ($lang === 'de' ? 'text' : 'scan');
 if (!in_array($view, ['text', 'scan'], true)) { $view = 'text'; }
+$hasScan = $work && !empty($work['archive']);   // works written for the repo have no scan original
+if (!$hasScan) { $view = 'text'; }
 
 $title = $T['site'];
 if ($work) { $title = $work['title'][$lang] . ' – ' . $title; }
@@ -100,10 +102,12 @@ $here = array_filter(['w' => $wid, 'c' => $cid, 'p' => $page]);
   </ol></nav>
   <h1 class="h4 mb-3"><?= h($chapter['title'][$lang]) ?></h1>
   <div class="d-flex flex-wrap gap-2 mb-3">
+    <?php if ($hasScan): ?>
     <div class="btn-group btn-group-sm">
       <a class="btn btn-outline-primary<?= $view === 'text' ? ' active' : '' ?>" href="<?= h(url(['w' => $wid, 'c' => $cid, 'v' => 'text'])) ?>"><?= h($T['translation']) ?></a>
       <a class="btn btn-outline-primary<?= $view === 'scan' ? ' active' : '' ?>" href="<?= h(url(['w' => $wid, 'c' => $cid, 'v' => 'scan'])) ?>"><?= h($T['original']) ?></a>
     </div>
+    <?php endif; ?>
     <?php if (is_file(__DIR__ . "/data/$wid/$cid.pdf")): ?>
       <a class="btn btn-sm btn-outline-secondary" href="data/<?= h($wid) ?>/<?= h($cid) ?>.pdf"><?= h($T['pdf']) ?></a>
     <?php endif; ?>
@@ -129,8 +133,8 @@ $here = array_filter(['w' => $wid, 'c' => $cid, 'p' => $page]);
 <?php elseif ($work): ?>
   <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="?"><?= h($T['home']) ?></a></li></ol></nav>
   <h1 class="h3"><?= h($work['title'][$lang]) ?></h1>
-  <p class="text-body-secondary"><?= h($work['orig']) ?> · <?= h($work['publisher']) ?> · <?= (int)$work['year'] ?> ·
-    <a href="https://archive.org/details/<?= h($work['archive']) ?>"><?= h($T['archive']) ?></a></p>
+  <p class="text-body-secondary"><?= h($work['orig']) ?> · <?= h($work['publisher']) ?> · <?= (int)$work['year'] ?><?php if ($hasScan): ?> ·
+    <a href="https://archive.org/details/<?= h($work['archive']) ?>"><?= h($T['archive']) ?></a><?php endif; ?></p>
   <?php if (!$work['chapters']): ?><p><?= h($T['none']) ?></p><?php endif; ?>
   <?php if (is_file(__DIR__ . "/data/$wid/gesamt.pdf")): ?>
     <p><a class="btn btn-sm btn-primary" href="data/<?= h($wid) ?>/gesamt.pdf"><?= h($T['full']) ?></a></p>

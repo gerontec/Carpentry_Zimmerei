@@ -830,6 +830,47 @@
           ]
         }
       ]
+    },
+    {
+      "id": "haltbar",
+      "year": 2026,
+      "title": {
+        "de": "Haltbarmachen mit einfachen Mitteln in Lenggries – Gemüse nach koreanischer, Fisch nach isländischer, Fleisch nach Alpen-Art (vom Repo verfasst)",
+        "en": "Food preservation with simple means for Lenggries (written for this repo, German only)"
+      },
+      "orig": "vom Repo verfasst, nach DWD, Codex, FAO, Cruess 1918, Wikipedia",
+      "publisher": "books.heissa.de",
+      "archive": "",
+      "scan": {
+        "dir": "",
+        "pattern": ""
+      },
+      "chapters": [
+        {
+          "file": "00_vorwort",
+          "title": {
+            "de": "Vorwort – Ziel, Sicherheit, Quellen",
+            "en": "Foreword (German only)"
+          },
+          "scan": []
+        },
+        {
+          "file": "01_klima_jahreslauf",
+          "title": {
+            "de": "Kapitel 1 – Klima und Jahreslauf in Lenggries",
+            "en": "Chapter 1 – Climate and calendar (German only)"
+          },
+          "scan": []
+        },
+        {
+          "file": "02_gemuese_korea",
+          "title": {
+            "de": "Kapitel 2 – Gemüse nach koreanischer Art",
+            "en": "Chapter 2 – Vegetables, Korean methods (German only)"
+          },
+          "scan": []
+        }
+      ]
     }
   ]
 }
