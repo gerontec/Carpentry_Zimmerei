@@ -4,6 +4,9 @@
 Schnee und Holz, Wassersuche und Brunnenbau. Deutsche Übersetzungen gemeinfreier Handbücher
 (bis 1969) mit den Original-Abbildungen.
 
+**Lesen im Browser (auch am Handy): <https://books.heissa.de/>** – zweisprachig: Deutsch zeigt die
+Übersetzung, Englisch die Seiten des Originals; je Kapitel ein PDF.
+
 ## Inhalt
 
 | Ordner | Werk | Stand |
@@ -23,6 +26,13 @@ Originalunterschrift). Quellen und Rechtsstatus: [QUELLEN.md](QUELLEN.md).
    (Bildunterschrift „Figure N“ suchen, Bereich bis zur nächsten Textzeile, auf Tinte beschneiden).
 3. Übersetzt wird abschnittsweise von Hand; Maße werden metrisch angegeben, bei Rückübersetzungen auf
    die runden Werte des Originals zurückgeführt.
+
+## Website
+
+`web/books.json` listet Werke, Kapitel und die Scan-Seiten des Originals; `web/index.php` ist das
+Frontend (PHP, Bootstrap 5). `tools/build_web.py /var/www/books` rendert die Kapitel, schneidet die
+Originalseiten aus `sources/` und kopiert Abbildungen und PDFs (auf dem dell, nach
+`tools/fetch_sources.sh` und `tools/build_pdf.py`).
 
 ## Hinweise
 

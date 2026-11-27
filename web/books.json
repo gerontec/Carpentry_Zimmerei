@@ -1,0 +1,69 @@
+{
+  "works": [
+    {
+      "id": "tm5-460",
+      "year": 1960,
+      "title": {"de": "Zimmerei und Hochbau", "en": "Carpentry and Building Construction"},
+      "orig": "TM 5-460",
+      "publisher": "Department of the Army",
+      "archive": "armytechnicalman003487mbp",
+      "scan": {"dir": "tm5-460/armytechnicalman003487mbp_tif", "pattern": "armytechnicalman003487mbp_%04d.tif"},
+      "chapters": [
+        {"file": "03_holzverbindungen", "title": {"de": "Kap. 3 – Holzverbindungen, Stöße, Verbindungsmittel", "en": "Ch. 3 – Joints, Splices, and Methods of Fastening"}, "scan": [14, 38]},
+        {"file": "08_aufrichten", "title": {"de": "Kap. 8 – Aufrichten von Holzrahmenbauten", "en": "Ch. 8 – Methods of Frame Construction"}, "scan": [171, 175]}
+      ]
+    },
+    {
+      "id": "winter1943",
+      "year": 1943,
+      "title": {"de": "Taschenbuch für den Winterkrieg (Rückübersetzung)", "en": "German Winter Warfare"},
+      "orig": "MIS Special Series No. 18",
+      "publisher": "War Department, Military Intelligence Service",
+      "archive": "GermanWinterWarfare1943",
+      "scan": {"dir": "winter1943/pages", "pattern": "wp-%03d.png"},
+      "chapters": [
+        {"file": "05_biwak_und_unterkuenfte", "title": {"de": "V – Biwak und Unterkünfte (Schneehöhle, Iglu, Finnenzelt)", "en": "V – Winter Bivouacs and Shelter"}, "scan": [78, 114]},
+        {"file": "07_heizung_und_kohlenmeiler", "title": {"de": "VII – Heizung, gemauerter Ofen, Kohlenmeiler", "en": "VII – Heating Facilities"}, "scan": [126, 135]},
+        {"file": "11_sauna", "title": {"de": "XI b – Sauna im Blockbau", "en": "XI b – Sauna (Finnish steam bath)"}, "scan": [167, 169]},
+        {"file": "15_schlitten_und_akja", "title": {"de": "XII/XV – Akja, Handschlitten, Verwundetentransport", "en": "XII/XV – Hand Sleds, Akjas, Evacuation"}, "scan": [172, 174, 218, 224]}
+      ]
+    },
+    {
+      "id": "tm5-296",
+      "year": 1944,
+      "title": {"de": "Grundwasser für die Truppe", "en": "Ground Water Supply for Military Operations"},
+      "orig": "TM 5-296",
+      "publisher": "War Department",
+      "archive": "TM5-296",
+      "scan": {"dir": "TM5-296/pages", "pattern": "p-%02d.png"},
+      "chapters": [
+        {"file": "04_grundwasser_wueste", "title": {"de": "Kap. 4 – Grundwasser in der Wüste, Zeigerpflanzen", "en": "Ch. 4 – Desert Ground Water"}, "scan": [47, 56]},
+        {"file": "05_quellen", "title": {"de": "Kap. 5 – Quellen und Quellfassung", "en": "Ch. 5 – Springs"}, "scan": [57, 63]},
+        {"file": "07_wassererkundung", "title": {"de": "Kap. 7 – Grundwassererkundung im Gelände", "en": "Ch. 7 – Ground-Water Reconnaissance"}, "scan": [70, 80]}
+      ]
+    },
+    {
+      "id": "tm5-297",
+      "year": 1943,
+      "title": {"de": "Brunnenbau", "en": "Well Drilling"},
+      "orig": "TM 5-297",
+      "publisher": "War Department",
+      "archive": "TM5-297",
+      "scan": {"dir": "TM5-297/pages", "pattern": "p-%03d.png"},
+      "chapters": [
+        {"file": "02_gegrabene_brunnen", "title": {"de": "Kap. 1–2 – Brunnenarten, gegrabene Brunnen", "en": "Ch. 1–2 – Introduction, Dug Wells"}, "scan": [7, 15]},
+        {"file": "03_gebohrte_und_gespuelte_brunnen", "title": {"de": "Kap. 3–4 – Gebohrte und gespülte Brunnen", "en": "Ch. 3–4 – Bored Wells, Jetting Method"}, "scan": [16, 29]},
+        {"file": "05_geschlagene_brunnen", "title": {"de": "Kap. 5 – Rammbrunnen", "en": "Ch. 5 – Driven Wells"}, "scan": [30, 42]}
+      ]
+    },
+    {
+      "id": "libyan1942",
+      "year": 1942,
+      "title": {"de": "Deutsche Kampfweise in der Libyschen Wüste (nur Original)", "en": "German Methods of Warfare in the Libyan Desert"},
+      "orig": "MIS",
+      "publisher": "Military Intelligence Service",
+      "archive": "GermanMethodsOfWarfareInTheLibyanDesert",
+      "chapters": []
+    }
+  ]
+}
