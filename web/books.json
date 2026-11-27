@@ -817,6 +817,17 @@
             15,
             27
           ]
+        },
+        {
+          "file": "02_absetzgrube",
+          "title": {
+            "de": "Kapitel II – Die Absetzgrube und ihr Bau",
+            "en": "Chapter II – The Settling Tank and its Construction"
+          },
+          "scan": [
+            28,
+            50
+          ]
         }
       ]
     }
