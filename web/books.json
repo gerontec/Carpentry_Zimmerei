@@ -673,6 +673,17 @@
             190,
             212
           ]
+        },
+        {
+          "file": "07_berechnung_und_seilpflege",
+          "title": {
+            "de": "Kap. VII – Berechnung, Spleißen, Seilpflege",
+            "en": "Ch. VII – Calculation, Splicing, Rope Care"
+          },
+          "scan": [
+            213,
+            240
+          ]
         }
       ]
     }
