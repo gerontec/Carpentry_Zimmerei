@@ -3,63 +3,344 @@
     {
       "id": "tm5-460",
       "year": 1960,
-      "title": {"de": "Zimmerei und Hochbau", "en": "Carpentry and Building Construction"},
+      "title": {
+        "de": "Zimmerei und Hochbau",
+        "en": "Carpentry and Building Construction"
+      },
       "orig": "TM 5-460",
       "publisher": "Department of the Army",
       "archive": "armytechnicalman003487mbp",
-      "scan": {"dir": "tm5-460/armytechnicalman003487mbp_tif", "pattern": "armytechnicalman003487mbp_%04d.tif"},
+      "scan": {
+        "dir": "tm5-460/armytechnicalman003487mbp_tif",
+        "pattern": "armytechnicalman003487mbp_%04d.tif"
+      },
       "chapters": [
-        {"file": "03_holzverbindungen", "title": {"de": "Kap. 3 – Holzverbindungen, Stöße, Verbindungsmittel", "en": "Ch. 3 – Joints, Splices, and Methods of Fastening"}, "scan": [14, 38]},
-        {"file": "08_aufrichten", "title": {"de": "Kap. 8 – Aufrichten von Holzrahmenbauten", "en": "Ch. 8 – Methods of Frame Construction"}, "scan": [171, 175]}
+        {
+          "file": "03_holzverbindungen",
+          "title": {
+            "de": "Kap. 3 – Holzverbindungen, Stöße, Verbindungsmittel",
+            "en": "Ch. 3 – Joints, Splices, and Methods of Fastening"
+          },
+          "scan": [
+            14,
+            38
+          ]
+        },
+        {
+          "file": "08_aufrichten",
+          "title": {
+            "de": "Kap. 8 – Aufrichten von Holzrahmenbauten",
+            "en": "Ch. 8 – Methods of Frame Construction"
+          },
+          "scan": [
+            171,
+            175
+          ]
+        }
       ]
     },
     {
       "id": "winter1943",
       "year": 1943,
-      "title": {"de": "Taschenbuch für den Winterkrieg (Rückübersetzung)", "en": "German Winter Warfare"},
+      "title": {
+        "de": "Taschenbuch für den Winterkrieg (Rückübersetzung)",
+        "en": "German Winter Warfare"
+      },
       "orig": "MIS Special Series No. 18",
       "publisher": "War Department, Military Intelligence Service",
       "archive": "GermanWinterWarfare1943",
-      "scan": {"dir": "winter1943/pages", "pattern": "wp-%03d.png"},
+      "scan": {
+        "dir": "winter1943/pages",
+        "pattern": "wp-%03d.png"
+      },
       "chapters": [
-        {"file": "05_biwak_und_unterkuenfte", "title": {"de": "V – Biwak und Unterkünfte (Schneehöhle, Iglu, Finnenzelt)", "en": "V – Winter Bivouacs and Shelter"}, "scan": [78, 114]},
-        {"file": "07_heizung_und_kohlenmeiler", "title": {"de": "VII – Heizung, gemauerter Ofen, Kohlenmeiler", "en": "VII – Heating Facilities"}, "scan": [126, 135]},
-        {"file": "11_sauna", "title": {"de": "XI b – Sauna im Blockbau", "en": "XI b – Sauna (Finnish steam bath)"}, "scan": [167, 169]},
-        {"file": "15_schlitten_und_akja", "title": {"de": "XII/XV – Akja, Handschlitten, Verwundetentransport", "en": "XII/XV – Hand Sleds, Akjas, Evacuation"}, "scan": [172, 174, 218, 224]}
+        {
+          "file": "00_vorwort",
+          "title": {
+            "de": "Vorbemerkung, Vorwort, Inhalt",
+            "en": "Preface and Foreword"
+          },
+          "scan": [
+            4,
+            5,
+            8,
+            10
+          ]
+        },
+        {
+          "file": "01_winter_schlamm_tauwetter",
+          "title": {
+            "de": "I – Winter, Schlamm und Tauwetter",
+            "en": "I – Winter, Mud, and Thaw"
+          },
+          "scan": [
+            22,
+            36
+          ]
+        },
+        {
+          "file": "02_marsch_und_orientierung",
+          "title": {
+            "de": "II – Märsche und Orientierung",
+            "en": "II – Marches and Orientation"
+          },
+          "scan": [
+            37,
+            48
+          ]
+        },
+        {
+          "file": "03_wege",
+          "title": {
+            "de": "III – Wege, Schneezäune, Eisübergänge",
+            "en": "III – Roads"
+          },
+          "scan": [
+            49,
+            73
+          ]
+        },
+        {
+          "file": "04_bahntransport",
+          "title": {
+            "de": "IV – Bahntransporte",
+            "en": "IV – Railroad Movements"
+          },
+          "scan": [
+            74,
+            77
+          ]
+        },
+        {
+          "file": "05_biwak_und_unterkuenfte",
+          "title": {
+            "de": "V – Biwak und Unterkünfte (Schneehöhle, Iglu, Finnenzelt)",
+            "en": "V – Winter Bivouacs and Shelter"
+          },
+          "scan": [
+            78,
+            114
+          ]
+        },
+        {
+          "file": "06_winterstellungen",
+          "title": {
+            "de": "VI – Bau von Winterstellungen, Sandeis",
+            "en": "VI – Construction of Winter Positions"
+          },
+          "scan": [
+            115,
+            125
+          ]
+        },
+        {
+          "file": "07_heizung_und_kohlenmeiler",
+          "title": {
+            "de": "VII – Heizung, gemauerter Ofen, Kohlenmeiler",
+            "en": "VII – Heating Facilities"
+          },
+          "scan": [
+            126,
+            135
+          ]
+        },
+        {
+          "file": "08_tarnung",
+          "title": {
+            "de": "VIII – Tarnung und Kennzeichnung",
+            "en": "VIII – Camouflage, Concealment, and Identification"
+          },
+          "scan": [
+            136,
+            147
+          ]
+        },
+        {
+          "file": "09_kaelteschutz",
+          "title": {
+            "de": "IX – Schutz gegen Kälte, Schnee und Tauwetter",
+            "en": "IX – Protection against Cold, Snow, and Thaw"
+          },
+          "scan": [
+            148,
+            157
+          ]
+        },
+        {
+          "file": "10_verpflegung",
+          "title": {
+            "de": "X – Verpflegung, Notnahrung aus dem Wald",
+            "en": "X – Rations in Winter"
+          },
+          "scan": [
+            158,
+            164
+          ]
+        },
+        {
+          "file": "11_gesundheit_und_sauna",
+          "title": {
+            "de": "XI – Gesundheitspflege, Sauna im Blockbau",
+            "en": "XI – Winter Health Measures"
+          },
+          "scan": [
+            165,
+            169
+          ]
+        },
+        {
+          "file": "12_verwundetentransport",
+          "title": {
+            "de": "XII – Verwundetentransport",
+            "en": "XII – Evacuation of Wounded"
+          },
+          "scan": [
+            170,
+            174
+          ]
+        },
+        {
+          "file": "13_waffen_und_geraet",
+          "title": {
+            "de": "XIII – Pflege von Waffen und Gerät (gekürzt)",
+            "en": "XIII – Care and Use of Weapons and Equipment"
+          },
+          "scan": [
+            175,
+            199
+          ]
+        },
+        {
+          "file": "14_nachrichtengeraet",
+          "title": {
+            "de": "XIV – Nachrichtenverbindungen, Batterien, Leitungen",
+            "en": "XIV – Signal Communication"
+          },
+          "scan": [
+            200,
+            212
+          ]
+        },
+        {
+          "file": "15_ski_und_schlitten",
+          "title": {
+            "de": "XV – Skier, Schneeschuhe, Akja, Schlitten",
+            "en": "XV – Skis, Snowshoes, and Snow Vehicles"
+          },
+          "scan": [
+            213,
+            235
+          ]
+        }
       ]
     },
     {
       "id": "tm5-296",
       "year": 1944,
-      "title": {"de": "Grundwasser für die Truppe", "en": "Ground Water Supply for Military Operations"},
+      "title": {
+        "de": "Grundwasser für die Truppe",
+        "en": "Ground Water Supply for Military Operations"
+      },
       "orig": "TM 5-296",
       "publisher": "War Department",
       "archive": "TM5-296",
-      "scan": {"dir": "TM5-296/pages", "pattern": "p-%02d.png"},
+      "scan": {
+        "dir": "TM5-296/pages",
+        "pattern": "p-%02d.png"
+      },
       "chapters": [
-        {"file": "04_grundwasser_wueste", "title": {"de": "Kap. 4 – Grundwasser in der Wüste, Zeigerpflanzen", "en": "Ch. 4 – Desert Ground Water"}, "scan": [47, 56]},
-        {"file": "05_quellen", "title": {"de": "Kap. 5 – Quellen und Quellfassung", "en": "Ch. 5 – Springs"}, "scan": [57, 63]},
-        {"file": "07_wassererkundung", "title": {"de": "Kap. 7 – Grundwassererkundung im Gelände", "en": "Ch. 7 – Ground-Water Reconnaissance"}, "scan": [70, 80]}
+        {
+          "file": "04_grundwasser_wueste",
+          "title": {
+            "de": "Kap. 4 – Grundwasser in der Wüste, Zeigerpflanzen",
+            "en": "Ch. 4 – Desert Ground Water"
+          },
+          "scan": [
+            47,
+            56
+          ]
+        },
+        {
+          "file": "05_quellen",
+          "title": {
+            "de": "Kap. 5 – Quellen und Quellfassung",
+            "en": "Ch. 5 – Springs"
+          },
+          "scan": [
+            57,
+            63
+          ]
+        },
+        {
+          "file": "07_wassererkundung",
+          "title": {
+            "de": "Kap. 7 – Grundwassererkundung im Gelände",
+            "en": "Ch. 7 – Ground-Water Reconnaissance"
+          },
+          "scan": [
+            70,
+            80
+          ]
+        }
       ]
     },
     {
       "id": "tm5-297",
       "year": 1943,
-      "title": {"de": "Brunnenbau", "en": "Well Drilling"},
+      "title": {
+        "de": "Brunnenbau",
+        "en": "Well Drilling"
+      },
       "orig": "TM 5-297",
       "publisher": "War Department",
       "archive": "TM5-297",
-      "scan": {"dir": "TM5-297/pages", "pattern": "p-%03d.png"},
+      "scan": {
+        "dir": "TM5-297/pages",
+        "pattern": "p-%03d.png"
+      },
       "chapters": [
-        {"file": "02_gegrabene_brunnen", "title": {"de": "Kap. 1–2 – Brunnenarten, gegrabene Brunnen", "en": "Ch. 1–2 – Introduction, Dug Wells"}, "scan": [7, 15]},
-        {"file": "03_gebohrte_und_gespuelte_brunnen", "title": {"de": "Kap. 3–4 – Gebohrte und gespülte Brunnen", "en": "Ch. 3–4 – Bored Wells, Jetting Method"}, "scan": [16, 29]},
-        {"file": "05_geschlagene_brunnen", "title": {"de": "Kap. 5 – Rammbrunnen", "en": "Ch. 5 – Driven Wells"}, "scan": [30, 42]}
+        {
+          "file": "02_gegrabene_brunnen",
+          "title": {
+            "de": "Kap. 1–2 – Brunnenarten, gegrabene Brunnen",
+            "en": "Ch. 1–2 – Introduction, Dug Wells"
+          },
+          "scan": [
+            7,
+            15
+          ]
+        },
+        {
+          "file": "03_gebohrte_und_gespuelte_brunnen",
+          "title": {
+            "de": "Kap. 3–4 – Gebohrte und gespülte Brunnen",
+            "en": "Ch. 3–4 – Bored Wells, Jetting Method"
+          },
+          "scan": [
+            16,
+            29
+          ]
+        },
+        {
+          "file": "05_geschlagene_brunnen",
+          "title": {
+            "de": "Kap. 5 – Rammbrunnen",
+            "en": "Ch. 5 – Driven Wells"
+          },
+          "scan": [
+            30,
+            42
+          ]
+        }
       ]
     },
     {
       "id": "libyan1942",
       "year": 1942,
-      "title": {"de": "Deutsche Kampfweise in der Libyschen Wüste (nur Original)", "en": "German Methods of Warfare in the Libyan Desert"},
+      "title": {
+        "de": "Deutsche Kampfweise in der Libyschen Wüste (nur Original)",
+        "en": "German Methods of Warfare in the Libyan Desert"
+      },
       "orig": "MIS",
       "publisher": "Military Intelligence Service",
       "archive": "GermanMethodsOfWarfareInTheLibyanDesert",

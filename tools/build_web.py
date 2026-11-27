@@ -58,6 +58,9 @@ def main():
         os.makedirs(os.path.join(wdir, "scan"), exist_ok=True)
         if os.path.isdir(os.path.join(ROOT, wid, "abb")):
             shutil.copytree(os.path.join(ROOT, wid, "abb"), os.path.join(wdir, "abb"), dirs_exist_ok=True)
+        full = os.path.join(ROOT, "pdf", f"{wid}_gesamt.pdf")
+        if os.path.exists(full):
+            shutil.copy2(full, os.path.join(wdir, "gesamt.pdf"))
         for c in w["chapters"]:
             md = os.path.join(ROOT, wid, c["file"] + ".md")
             with open(os.path.join(wdir, c["file"] + ".html"), "w", encoding="utf-8") as fh:

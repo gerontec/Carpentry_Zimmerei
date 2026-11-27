@@ -108,10 +108,11 @@ Schneeloch und deckt es mit Schneeblöcken ab (Abb. 21).
 ## 18. Schneehöhle
 
 Noch schneller gräbt man eine Höhle in eine Schneewehe. **Steigt der Eingang nach innen an**, ist die
-Höhle besonders gut gegen eindringende Kaltluft geschützt (Abb. 22 – *Anmerkung: im Scan ohne
-erkennbare Bildunterschrift, noch nicht ausgeschnitten*). Ist der Schnee standfest genug, lassen sich
+Höhle besonders gut gegen eindringende Kaltluft geschützt (Abb. 22). Ist der Schnee standfest genug, lassen sich
 Höhlen für mehrere Männer graben. Um schneller fertig zu werden, gräbt man von zwei Eingängen aus und
 verschließt einen davon nach Fertigstellung.
+
+![Abb. 22 – Höhle in einer Schneewehe (lockerer Schnee verschließt den Eingang)](abb/fig-022.png)
 
 ## 19. Schneegrube
 

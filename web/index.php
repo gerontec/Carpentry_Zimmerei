@@ -21,7 +21,7 @@ $T = [
     'de' => [
         'site' => 'Altes Wissen', 'tag' => 'Bauen ohne Kran, Schneeunterkünfte, Wasser finden – gemeinfreie Handbücher bis 1969, ins Deutsche übersetzt.',
         'works' => 'Werke', 'chapters' => 'Kapitel', 'translation' => 'Deutsch', 'original' => 'Original (englisch)',
-        'pdf' => 'PDF', 'archive' => 'Original bei archive.org', 'sources' => 'Quellen und Rechtsstatus',
+        'pdf' => 'PDF', 'full' => 'Gesamtes Buch als PDF', 'archive' => 'Original bei archive.org', 'sources' => 'Quellen und Rechtsstatus',
         'prev' => 'zurück', 'next' => 'weiter', 'none' => 'Noch keine Übersetzung – nur das Original.',
         'page' => 'Seite', 'home' => 'Übersicht', 'notfound' => 'Nicht gefunden.',
         'note' => 'Nur Technik. Vor Anwendung heutige Regeln prüfen: Trinkwasser, Tragfähigkeit, Schneelast, Kohlenmonoxid. Übersetzungen CC0.',
@@ -30,7 +30,7 @@ $T = [
     'en' => [
         'site' => 'Old Knowledge', 'tag' => 'Building without cranes, snow shelters, finding water – public-domain manuals up to 1969, with German translations.',
         'works' => 'Works', 'chapters' => 'Chapters', 'translation' => 'German translation', 'original' => 'English original',
-        'pdf' => 'PDF (German)', 'archive' => 'Original at archive.org', 'sources' => 'Sources and legal status (German)',
+        'pdf' => 'PDF (German)', 'full' => 'Whole book as PDF (German)', 'archive' => 'Original at archive.org', 'sources' => 'Sources and legal status (German)',
         'prev' => 'previous', 'next' => 'next', 'none' => 'No translation yet – original only.',
         'page' => 'Page', 'home' => 'Overview', 'notfound' => 'Not found.',
         'note' => 'Technique only. Check current rules before use: drinking water, load capacity, snow load, carbon monoxide. Translations CC0.',
@@ -132,6 +132,9 @@ $here = array_filter(['w' => $wid, 'c' => $cid, 'p' => $page]);
   <p class="text-body-secondary"><?= h($work['orig']) ?> · <?= h($work['publisher']) ?> · <?= (int)$work['year'] ?> ·
     <a href="https://archive.org/details/<?= h($work['archive']) ?>"><?= h($T['archive']) ?></a></p>
   <?php if (!$work['chapters']): ?><p><?= h($T['none']) ?></p><?php endif; ?>
+  <?php if (is_file(__DIR__ . "/data/$wid/gesamt.pdf")): ?>
+    <p><a class="btn btn-sm btn-primary" href="data/<?= h($wid) ?>/gesamt.pdf"><?= h($T['full']) ?></a></p>
+  <?php endif; ?>
   <div class="list-group chapter-list">
     <?php foreach ($work['chapters'] as $c): ?>
       <a class="list-group-item list-group-item-action py-3" href="<?= h(url(['w' => $wid, 'c' => $c['file']])) ?>"><?= h($c['title'][$lang]) ?></a>
