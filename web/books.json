@@ -686,6 +686,45 @@
           ]
         }
       ]
+    },
+    {
+      "id": "fm5-125",
+      "year": 1995,
+      "title": {
+        "de": "Anschlagen, Heben und Bewegen von Lasten (Übersetzung)",
+        "en": "Rigging Techniques, Procedures, and Applications"
+      },
+      "orig": "FM 5-125 (with Change 1, 2001; supersedes TM 5-725)",
+      "publisher": "Department of the Army",
+      "archive": "RiggingTechniquesProceduresAndApplicationsFM51252001",
+      "scan": {
+        "dir": "fm5-125/pages",
+        "pattern": "p-%03d.png"
+      },
+      "chapters": [
+        {
+          "file": "00_vorwort",
+          "title": {
+            "de": "Vorwort und Inhalt",
+            "en": "Preface and Contents"
+          },
+          "scan": [
+            3,
+            15
+          ]
+        },
+        {
+          "file": "01_seile",
+          "title": {
+            "de": "Kap. 1 – Seile",
+            "en": "Ch. 1 – Rope"
+          },
+          "scan": [
+            16,
+            36
+          ]
+        }
+      ]
     }
   ]
 }
