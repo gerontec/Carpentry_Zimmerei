@@ -1,3 +1,4 @@
 # raw downloads and rendered pages stay local (re-downloadable, see QUELLEN.md)
 sources/
 __pycache__/
+pdf/
