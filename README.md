@@ -1,0 +1,34 @@
+# Carpentry_Zimmerei
+
+**Alte Bau- und Überlebensmethoden ohne Großgerät** – Zimmerei, Aufrichten von Hand, Unterkünfte aus
+Schnee und Holz, Wassersuche und Brunnenbau. Deutsche Übersetzungen gemeinfreier Handbücher
+(bis 1969) mit den Original-Abbildungen.
+
+## Inhalt
+
+| Ordner | Werk | Stand |
+|---|---|---|
+| [`winter1943/`](winter1943/) | *Taschenbuch für den Winterkrieg* (1942) über die US-Fassung *German Winter Warfare* (1943) – **Rückübersetzung** | Abschnitt V Biwak und Unterkünfte (Schneeloch, Schneehöhle, Iglu, Finnenzelt, Reisighütte) |
+| [`tm5-296/`](tm5-296/) | TM 5-296 *Ground Water Supply for Military Operations* (1944) | Kapitel 4 Grundwasser in der Wüste, Zeigerpflanzen |
+| [`tm5-460/`](tm5-460/) | TM 5-460 *Carpentry and Building Construction* (1960) | Abbildungen; Übersetzung folgt |
+| [`tm5-297/`](tm5-297/) | TM 5-297 *Well Drilling* (1943) | Abbildungen; Übersetzung folgt |
+
+Die Abbildungen liegen je Werk in `abb/` (`figures.tsv`: Datei, Abbildungsnummer, Seite,
+Originalunterschrift). Quellen und Rechtsstatus: [QUELLEN.md](QUELLEN.md).
+
+## Arbeitsweise
+
+1. `tools/fetch_sources.sh` lädt die Originale aus dem Internet Archive nach `sources/` (nicht im Repo).
+2. `tools/extract_figures.py` schneidet die Abbildungen anhand der ABBYY-OCR aus den Seitenscans
+   (Bildunterschrift „Figure N“ suchen, Bereich bis zur nächsten Textzeile, auf Tinte beschneiden).
+3. Übersetzt wird abschnittsweise von Hand; Maße werden metrisch angegeben, bei Rückübersetzungen auf
+   die runden Werte des Originals zurückgeführt.
+
+## Hinweise
+
+- Militärische Herkunft: Übernommen wird die **Technik**. Wo ein Original Unrecht voraussetzt
+  (Zwangsarbeit im Winterhandbuch), steht eine historische Anmerkung.
+- Die Handbücher geben den Kenntnisstand ihrer Zeit wieder. Vor praktischer Anwendung – Trinkwasser,
+  Tragfähigkeit, Schneelast, Ofen in geschlossenen Räumen (Kohlenmonoxid) – den heutigen Stand prüfen.
+
+Lizenz: Übersetzungen und Skripte CC0 1.0, Originale gemeinfrei ([LICENSE](LICENSE)).
