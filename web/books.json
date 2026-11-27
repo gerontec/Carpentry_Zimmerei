@@ -640,6 +640,17 @@
             82,
             111
           ]
+        },
+        {
+          "file": "04_anlagen_umlaufseil",
+          "title": {
+            "de": "Kap. IV – Anlagen mit Umlaufseil",
+            "en": "Ch. IV – Installations, Running-Rope System"
+          },
+          "scan": [
+            112,
+            144
+          ]
         }
       ]
     }
