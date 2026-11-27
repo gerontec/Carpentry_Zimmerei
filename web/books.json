@@ -769,6 +769,56 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ogden1912",
+      "year": 1912,
+      "title": {
+        "de": "Abwasserbeseitigung für Einzelhäuser, Hotels und Heime (Übersetzung)",
+        "en": "Practical Methods of Sewage Disposal for Residences, Hotels and Institutions"
+      },
+      "orig": "Henry N. Ogden, H. Burdett Cleveland",
+      "publisher": "John Wiley & Sons, New York",
+      "archive": "practicalmethods00ogdeuoft",
+      "scan": {
+        "dir": "ogden1912/pages",
+        "pattern": "p-%03d.png"
+      },
+      "chapters": [
+        {
+          "file": "00_vorwort",
+          "title": {
+            "de": "Vorwort und Zu dieser Übersetzung",
+            "en": "Title page and contents"
+          },
+          "scan": [
+            1,
+            14
+          ]
+        },
+        {
+          "file": "00b_geschichte",
+          "title": {
+            "de": "Kapitel 0 – Latrinen und Abwasser von den Römern bis 1912 (vom Repo)",
+            "en": "Chapter 0 – History (written for this repo, no scan)"
+          },
+          "scan": [
+            7,
+            7
+          ]
+        },
+        {
+          "file": "01_einfuehrung",
+          "title": {
+            "de": "Kapitel I – Einführung",
+            "en": "Chapter I – Introductory"
+          },
+          "scan": [
+            15,
+            27
+          ]
+        }
+      ]
     }
   ]
 }

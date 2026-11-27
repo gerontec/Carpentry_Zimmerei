@@ -16,6 +16,8 @@ get TM5-296 TM5-296 .pdf _djvu.txt _abbyy.gz
 get TM5-297 TM5-297 .pdf _djvu.txt _abbyy.gz
 get GermanMethodsOfWarfareInTheLibyanDesert GermanMethodsOfWarfareInTheLibyanDesert .pdf _djvu.txt _abbyy.gz
 get aerialorwirerope00wallrich ropeways1911 .pdf _djvu.txt _abbyy.gz
+get practicalmethods00ogdeuoft ogden1912 .pdf _djvu.txt _abbyy.gz
+get FM8-40 fm8-40 .pdf _djvu.txt _abbyy.gz
 getf() {  # getf <archive id> <local dir> <remote file name> <local file name>
     mkdir -p "sources/$2"
     enc=$(python3 -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1]))' "$3")
@@ -26,6 +28,7 @@ getf RiggingTechniquesProceduresAndApplicationsFM51252001 fm5-125 "$R.pdf" fm5-1
 getf RiggingTechniquesProceduresAndApplicationsFM51252001 fm5-125 "${R}_djvu.txt" fm5-125_djvu.txt
 getf RiggingTechniquesProceduresAndApplicationsFM51252001 fm5-125 "${R}_abbyy.gz" fm5-125_abbyy.gz
 getf RiggingTechniquesProceduresAndApplicationsFM51252001 fm5-125 "${R}_scandata.xml" fm5-125_scandata.xml
+for suf in .pdf _djvu.txt _abbyy.gz; do getf CAT87202664 privy1911 farmbul0463$suf farmbul0463$suf; done
 # page images at the resolution of the OCR coordinates
 (cd sources/tm5-460 && unzip -q -o armytechnicalman003487mbp_tif.zip)
 render() { mkdir -p "sources/$1/pages"; [ -n "$(ls "sources/$1/pages")" ] || pdftoppm -r "$3" -gray -png "sources/$1/$2.pdf" "sources/$1/pages/p"; }
@@ -35,3 +38,4 @@ render TM5-297 TM5-297 600
 render GermanMethodsOfWarfareInTheLibyanDesert GermanMethodsOfWarfareInTheLibyanDesert 200
 render ropeways1911 aerialorwirerope00wallrich 300
 render fm5-125 fm5-125 300
+render ogden1912 practicalmethods00ogdeuoft 300
