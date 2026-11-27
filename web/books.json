@@ -596,6 +596,39 @@
             13,
             24
           ]
+        },
+        {
+          "file": "02_konstruktion",
+          "title": {
+            "de": "Kap. II/1 – Stützen, Seile, Sättel, Stationen",
+            "en": "Ch. II – Posts, Ropes, Saddles, Terminals"
+          },
+          "scan": [
+            25,
+            47
+          ]
+        },
+        {
+          "file": "02b_laufwerke_kupplungen",
+          "title": {
+            "de": "Kap. II/2 – Laufwerke, Klemmen, Knoten",
+            "en": "Ch. II – Trucks, Grips, Knots"
+          },
+          "scan": [
+            47,
+            69
+          ]
+        },
+        {
+          "file": "02c_gefaesse_antrieb",
+          "title": {
+            "de": "Kap. II/3 – Gefäße und Antrieb",
+            "en": "Ch. II – Carriers, Motive Power"
+          },
+          "scan": [
+            69,
+            81
+          ]
         }
       ]
     }
