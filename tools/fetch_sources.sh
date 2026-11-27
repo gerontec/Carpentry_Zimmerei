@@ -21,3 +21,4 @@ render() { mkdir -p "sources/$1/pages"; [ -n "$(ls "sources/$1/pages")" ] || pdf
 render winter1943 GermanWinterWarfare1943 300
 render TM5-296 TM5-296 600
 render TM5-297 TM5-297 600
+render GermanMethodsOfWarfareInTheLibyanDesert GermanMethodsOfWarfareInTheLibyanDesert 200

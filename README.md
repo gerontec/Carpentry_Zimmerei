@@ -15,6 +15,7 @@ Schnee und Holz, Wassersuche und Brunnenbau. Deutsche Übersetzungen gemeinfreie
 | [`tm5-296/`](tm5-296/) | TM 5-296 *Ground Water Supply for Military Operations* (1944) | 4 Grundwasser in der Wüste, Zeigerpflanzen; 5 Quellen und Quellfassung; 7 Grundwassererkundung (Kartieren, Versuchsbohrung, Gesteinsbestimmung, Pumpversuch) |
 | [`tm5-460/`](tm5-460/) | TM 5-460 *Carpentry and Building Construction* (1960) | 3 Holzverbindungen, Längsstöße (Druck, Zug, Biegung), Nägel, Schrauben, Bolzen, Stabdübel, Holzverbinder; 8 Aufrichten (Einzelteil- und Vormontageverfahren, Lehren, Trupps) |
 | [`tm5-297/`](tm5-297/) | TM 5-297 *Well Drilling* (1943) | Kap. 1–5 Brunnen von Hand: gegrabene Brunnen (Holzdauben-, Ziegel-, Betonmantel), Handbohrer, Spülverfahren, Rammbrunnen (Rammen, Entsanden, Brunnenbatterien); Abbildungen ab Kap. 6 automatisch geschnitten, Nummern teils unsicher |
+| [`libyan1942/`](libyan1942/) | *German Methods of Warfare in the Libyan Desert*, MIS Information Bulletin No. 20 (1942) – britische Berichte und erbeutete deutsche Befehle (diese **rückübersetzt**) | **vollständig** (Vorbemerkung, I–VII; VIII Minen nur zusammengefasst): Taktik als Zeitdokument; brauchbar: Fahrzeuge im Sand (Steigfähigkeit, Sandbleche, Verbrauch, Zwillingsreifen), Sicht in der Mittagshitze, schmale Gräben mit Trockenmauerwerk; Gesamt-PDF |
 
 Die Abbildungen liegen je Werk in `abb/` (`figures.tsv`: Datei, Abbildungsnummer, Seite,
 Originalunterschrift). Quellen und Rechtsstatus: [QUELLEN.md](QUELLEN.md).

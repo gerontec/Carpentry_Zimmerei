@@ -338,13 +338,117 @@
       "id": "libyan1942",
       "year": 1942,
       "title": {
-        "de": "Deutsche Kampfweise in der Libyschen Wüste (nur Original)",
+        "de": "Deutsche Kampfweise in der Libyschen Wüste (Übersetzung)",
         "en": "German Methods of Warfare in the Libyan Desert"
       },
-      "orig": "MIS",
+      "orig": "MIS Information Bulletin No. 20",
       "publisher": "Military Intelligence Service",
       "archive": "GermanMethodsOfWarfareInTheLibyanDesert",
-      "chapters": []
+      "chapters": [
+        {
+          "file": "00_vorbemerkung",
+          "title": {
+            "de": "Vorbemerkung, Hinweis, Inhalt",
+            "en": "Notice"
+          },
+          "scan": [
+            1,
+            3
+          ]
+        },
+        {
+          "file": "01_deutsche_kampfweise",
+          "title": {
+            "de": "I – Deutsche Kampfweise",
+            "en": "I – German Methods"
+          },
+          "scan": [
+            4,
+            9
+          ]
+        },
+        {
+          "file": "02_panzertaktik",
+          "title": {
+            "de": "II – Deutsche Panzertaktik",
+            "en": "II – German Tank Tactics"
+          },
+          "scan": [
+            10,
+            14
+          ]
+        },
+        {
+          "file": "03_verteidigungsstellung",
+          "title": {
+            "de": "III – Aufbau einer Verteidigungsstellung",
+            "en": "III – Organization of a German Defensive Position"
+          },
+          "scan": [
+            15,
+            18
+          ]
+        },
+        {
+          "file": "04_lehren_aus_libyen",
+          "title": {
+            "de": "IV – Lehren aus Libyen (Fahrzeuge, Waffen, Taktik)",
+            "en": "IV – Lessons from Libya"
+          },
+          "scan": [
+            19,
+            24
+          ]
+        },
+        {
+          "file": "05_abwehrschlacht_sollum",
+          "title": {
+            "de": "V – Abwehrschlacht bei Sollum 1941",
+            "en": "V – Defensive Action at Salum, June 1941"
+          },
+          "scan": [
+            25,
+            29
+          ]
+        },
+        {
+          "file": "06_feldbefestigungen",
+          "title": {
+            "de": "VI – Feldbefestigungen in der Wüste",
+            "en": "VI – German Desert Ground Defenses"
+          },
+          "scan": [
+            30,
+            31
+          ]
+        },
+        {
+          "file": "07_organisation_der_verteidigung",
+          "title": {
+            "de": "VII – Organisation der Verteidigung",
+            "en": "VII – Organization of Defense"
+          },
+          "scan": [
+            32,
+            36
+          ]
+        },
+        {
+          "file": "08_minen",
+          "title": {
+            "de": "VIII – Deutsche Minen (Zusammenfassung)",
+            "en": "VIII – German Mines"
+          },
+          "scan": [
+            37,
+            50
+          ]
+        }
+      ],
+      "scan": {
+        "dir": "GermanMethodsOfWarfareInTheLibyanDesert/pages",
+        "pattern": "p-%02d.png"
+      }
     }
   ]
 }
