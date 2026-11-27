@@ -869,6 +869,30 @@
             "en": "Chapter 2 – Vegetables, Korean methods (German only)"
           },
           "scan": []
+        },
+        {
+          "file": "03_fisch_island",
+          "title": {
+            "de": "Kapitel 3 – Fisch nach isländischer Art",
+            "en": "Chapter 3 – Fish, Icelandic methods (German only)"
+          },
+          "scan": []
+        },
+        {
+          "file": "04_fleisch",
+          "title": {
+            "de": "Kapitel 4 – Fleisch: Pökeln, Räuchern, Lufttrocknen",
+            "en": "Chapter 4 – Meat (German only)"
+          },
+          "scan": []
+        },
+        {
+          "file": "05_einkaufsliste",
+          "title": {
+            "de": "Kapitel 5 – Einkaufsliste",
+            "en": "Chapter 5 – Shopping list (German only)"
+          },
+          "scan": []
         }
       ]
     }

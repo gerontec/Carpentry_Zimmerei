@@ -1,0 +1,138 @@
+# Kapitel 3 – Fisch nach isländischer Art
+
+*Vom Repo verfasst. Zahlen aus Wikipedia (is) „Harðfiskur“, „Skreið“, „Saltfiskur“, „Hákarl“, Wikipedia (en)
+„Stockfish“, „Dried and salted cod“ und Cruess 1918, Rezepte 131 und 136–138. [Anhalt] = Vorschlag des Repos.*
+
+Zurück: [Kapitel 2 – Gemüse](02_gemuese_korea.md) · Weiter: [Kapitel 4 – Fleisch](04_fleisch.md)
+
+## Warum Island
+
+Island hat seinen Fisch über Jahrhunderte **nur mit Luft, Kälte und Salz** haltbar gemacht; gedörrter Kabeljau
+wird als „Brot der Isländer“ beschrieben (Wikipedia „Stockfish“). Drei Verfahren sind übertragbar:
+
+- **Skreið / Stockfisch:** ungesalzen an der Luft getrocknet,
+- **Harðfiskur:** Filets kurz in Salzlake, dann an der Luft getrocknet,
+- **Saltfiskur:** in Salz eingelegt, gelagert, wahlweise danach getrocknet.
+
+**Nicht übertragbar** ist der **Hákarl**: Das Fleisch des Grönlandhais ist frisch giftig und wird deshalb
+1–3 Monate in einer Kies- oder Erdgrube vergoren und dann aufgehängt (Wikipedia (is) „Hákarl“). Ein heimischer
+Fisch braucht das nicht, und Gruben-Gärung ohne die besondere Chemie des Hais wäre nur Fäulnis.
+
+## Welcher Fisch aus dem Oberland
+
+Zum Trocknen und Salzen taugen **magere Fische**: Kabeljau und seine Verwandten „lagern das Fett nicht im
+Fleisch, sondern in der Leber“ (Wikipedia (is) „Saltfiskur“); fette Fische lassen sich nicht so flach
+aufschneiden und trocknen (Wikipedia „Dried and salted cod“). Fettes Fleisch wird außerdem ranzig.
+
+| Fisch | Eignung [Anhalt] |
+|---|---|
+| **Hecht, Zander, Barsch** | mager – Trocknen und Salzen |
+| **Renke** (Felchen) | eher mager – Salzen, Räuchern |
+| **Forelle, Saibling** | fetter – besser **räuchern** |
+| **Kabeljau, Seelachs** (Fischhändler) | das isländische Original – alle Verfahren |
+
+> **Anmerkung (Repo).** **Hecht und Barsch** können den **Fischbandwurm** tragen (Wikipedia „Fischbandwurm“).
+> Fisch, der nicht durchgegart gegessen wird – also luftgetrocknet, gesalzen oder kaltgeräuchert –, vorher
+> **mindestens 24 Stunden bei −20 °C** durchfrieren (EU-Verordnung 853/2004). Die Isländer trocknen
+> Harðfiskur auch aus gefrorenem Fisch (siehe unten); das Frieren schadet also nicht.
+
+## Stockfisch (Skreið) – Februar bis März unter Dach
+
+**Das Original.** Der Fisch wird gleich nach dem Fang ausgenommen, ganz oder längs am Rückgrat gespalten (der
+Schwanz bleibt verbunden) und **von Februar bis Mai** auf Holzgestelle gehängt. **Gleichmäßig kühles Wetter**
+hält Insekten und Bakterien fern; ideal sind **knapp über 0 °C und wenig Regen**. **Zu viel Frost verdirbt den
+Fisch**, weil das Eis die Fasern zerstört. Nach rund drei Monaten am Gestell reift er noch **zwei bis drei Monate
+drinnen** an trockener, luftiger Stelle; dabei verdunsten **etwa 80 % des Wassers** (Wikipedia „Stockfish“). In
+Island hängte man je zwei Fische zusammengebunden in **Fischschuppen (*hjallar*)** oder auf Gestelle und ließ
+Sonne und Wind arbeiten (Wikipedia (is) „Skreið“).
+
+**Für Lenggries.** Februar 0,1 °C, März 3,7 °C – das passt. Aber im Februar und März fallen 100–125 mm Regen und
+Schnee (Kapitel 1). Daher:
+
+1. Nur **unter Dach** trocknen: ein offener Holzschuppen, eine Tenne oder ein Dachboden mit **Durchzug von
+   zwei Seiten**; die Isländer stellten ihre Schuppen dorthin, „wo der Wind gut durchgeht“ (Wikipedia (is)
+   „Harðfiskur“).
+2. **Kleine Fische** nehmen; ein Hecht von 1–2 kg trocknet schneller als ein großer Kabeljau [Anhalt].
+3. Ab **April** (8 °C) ist es zu warm: Was dann nicht trocken ist, im Dörrgerät fertig trocknen [Anhalt].
+4. Gegen Vögel, Katzen und Mäuse ein **Gitter** vorsetzen.
+
+Stockfisch wird vor dem Kochen mehrere Tage gewässert.
+
+## Harðfiskur – gesalzene Filets an der Luft
+
+Harðfiskur ist „getrockneter und geklopfter Fisch“, meist aus Schellfisch, Steinbeißer oder Kabeljau; er wird
+mit Butter gegessen. Für die **Lufttrocknung** wird der Fisch von Hand filetiert, Gräten und Blut werden
+entfernt, ins Schwanzende kommt ein Loch zum Aufhängen. Dann werden die Filets **in 3,5 %iger Salzlake
+gebadet** und **4–6 Wochen** in windigen Schuppen aufgehängt. Die Westfjorde gelten als besonders geeignet, weil
+das Klima dort **trocken** ist (Wikipedia (is) „Harðfiskur“).
+
+Es gibt auch die **Kalttrocknung**: Filets **30 Minuten in 2 %iger Lake**, dann in einem Trockenraum bei
+**−5 °C bis 0 °C** trocknen (ebd.). Nur etwa **10 % des Rohfischs** bleiben als fertige Ware übrig (ebd.).
+
+**Für Lenggries – Rezept** [Anhalt nach den Zahlen oben]:
+
+1. Gefrorenen und wieder aufgetauten Magerfisch filetieren, Haut dranlassen, Gräten und Blut entfernen.
+2. **3,5 %ige Lake**: 35 g Salz auf 965 g Wasser. Filets eine halbe Stunde darin baden.
+3. Mit dem Schwanzende an Schnur oder Haken in den Schuppen hängen, **Februar–März**, mit Abstand, damit die Luft
+   durchzieht.
+4. Nach **4–6 Wochen** ist der Fisch hart. Mit einem Holzhammer klopfen, in Streifen reißen, trocken und luftig
+   lagern.
+
+Ist es feucht und windstill, hilft ein **Ventilator** im Schuppen; das ist der kleine Ersatz für den Wind der
+Westfjorde [Anhalt].
+
+## Saltfiskur – Salzfisch (November, Keller)
+
+**So wirkt das Salz.** Aufgestreutes Salz zieht Wasser aus dem Fleisch, löst sich und bildet Lake; das Salz
+dringt ein, bis Fisch und Lake gleich stark sind. Je stärker die Lake, desto salziger und trockener der Fisch.
+Heute wird **2–3 Tage vorgesalzen** (Lake), dann **trocken gesalzen** oder **in Lake versenkt**, bis der Fisch
+gesättigt ist; der Salzgehalt im Muskel steigt dabei von natürlichen **0,2 % auf über 20 %** (Wikipedia (is)
+„Saltfiskur“).
+
+**Rezept nach Cruess 1918 (Rezept 131, von H. Davi):**
+
+1. Frischen Fisch nehmen. Bei **großen Fischen** den Kopf abschneiden, schuppen, am Rücken in zwei Hälften
+   spalten, Rückgrat und Eingeweide entfernen, gründlich säubern. Jede Hälfte außen drei- bis viermal
+   einschneiden, damit das Salz eindringt, dann quer halbieren.
+2. **Gesättigte Lake** ansetzen: 3 lb Salz je Gallone Wasser (**rund 360 g Salz je Liter**). Den Fisch darin
+   **48 Stunden** untergetaucht halten, mit Holzgewicht.
+3. Herausnehmen und **3–4 Stunden** abtropfen lassen.
+4. In ein Fässchen oder einen Steinguttopf auf eine Lage Salz legen, **Fleischseite nach oben**, mit Salz
+   bestreuen, nächste Lage Fisch, wieder Salz, bis der Topf voll ist; oben mit Salz abdecken, einen Holzdeckel
+   einlegen und **schwer beschweren**.
+5. **Nach einem Monat** die ölige Flüssigkeit abgießen und durch frische gesättigte Lake ersetzen, beschweren,
+   gelegentlich nachsehen. **Nach 5–6 Monaten** ist der Fisch fertig.
+6. **Kleine Fische** (Hering, Sardellen) nicht ausnehmen: 24 Stunden in gesättigte Lake, dann wie oben trocken
+   salzen.
+7. Das Salz soll **körnig, nicht zu fein** sein.
+
+Beim Trockensalzen rechnet Cruess **10–15 kg Salz auf 100 kg** Fisch oder Fleisch; Fisch bleibt im Salz liegen
+und „wird mit dem Alter besser, bis zu einem Jahr“ (Cruess 1918, Abschnitt 103).
+
+**Getrockneter Salzfisch (Klippfisch).** Früher wurde der gestapelte Salzfisch umgesalzen, gewaschen und dann
+**4–6 Wochen** getrocknet; man legte ihn **morgens bei gutem Wetter aus und holte ihn abends herein**
+(Wikipedia (is) „Saltfiskur“). In Lenggries geht das an trockenen Föhn- oder Frosttagen unter Dach; sonst
+bleibt der Fisch im Salz, wo er ohnehin hält [Anhalt].
+
+**Wässern.** Vor dem Essen **1 bis 3 Tage in kaltem Wasser** wässern und das Wasser **zwei- bis dreimal am Tag**
+wechseln (Wikipedia „Dried and salted cod“); **im Kühlen**, nicht bei Zimmertemperatur. Danach ist der Fisch
+noch 1–2 % salziger als frisch. Fisch zum Braten länger wässern als Fisch zum Kochen (Wikipedia (is)
+„Saltfiskur“).
+
+## Räuchern – für Forelle und Saibling
+
+Fettere Fische räuchert man. **Große Fische** nach Cruess (Rezept 136): schuppen, ausnehmen, am Rücken halbieren,
+Rückgrat heraus, in Stücke von etwa 15 cm schneiden; **24 Stunden in gesättigter Lake**, **4 Stunden
+abtropfen**; auf Drahtgittern **10–12 Stunden** im Rauch, dann **3–5 Tage** trocknen – „wenn die Sonne nicht
+scheint, in einem sehr langsamen Ofen oder einem Obstdörrer“. **Kleine Fische** (Rezept 137): Kopf ab,
+ausnehmen, so spalten, dass die Hälften gerade zusammenhängen; **20 Stunden Lake**, **4 Stunden abtropfen**,
+**8 Stunden Rauch**, **2–3 Tage** trocknen.
+
+Cruess nennt keine Räuchertemperatur. Heute gilt: **kalt räuchern bei 15–25 °C** für Ware, die lange halten
+soll; **heiß räuchern bei 50–85 °C** gart den Fisch, er hält dann **nur wenige Tage** (Wikipedia
+„Kalträuchern“). In Lenggries räuchert man kalt im Winter, heiß das ganze Jahr. Räucherkammer und Holz:
+[Kapitel 4](04_fleisch.md).
+
+---
+
+Zurück: [Kapitel 2 – Gemüse](02_gemuese_korea.md) · Weiter: [Kapitel 4 – Fleisch](04_fleisch.md)
