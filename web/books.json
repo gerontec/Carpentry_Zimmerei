@@ -651,6 +651,17 @@
             112,
             144
           ]
+        },
+        {
+          "file": "05_anlagen_tragseil",
+          "title": {
+            "de": "Kap. V – Anlagen mit Tragseil",
+            "en": "Ch. V – Installations, Fixed Carrying-Rope System"
+          },
+          "scan": [
+            145,
+            189
+          ]
         }
       ]
     }
