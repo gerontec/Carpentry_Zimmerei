@@ -723,6 +723,17 @@
             16,
             36
           ]
+        },
+        {
+          "file": "02_knoten",
+          "title": {
+            "de": "Kapitel 2 – Knoten, Stiche und Bunde",
+            "en": "Chapter 2 – Knots, hitches, and lashings"
+          },
+          "scan": [
+            37,
+            62
+          ]
         }
       ]
     }
