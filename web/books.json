@@ -629,6 +629,17 @@
             69,
             81
           ]
+        },
+        {
+          "file": "03_elektrisch",
+          "title": {
+            "de": "Kap. III – Elektrische Seilbahnen (Telpherage)",
+            "en": "Ch. III – Electrically Driven Wire Rope-Ways"
+          },
+          "scan": [
+            82,
+            111
+          ]
         }
       ]
     }
