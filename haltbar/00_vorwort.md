@@ -10,12 +10,12 @@ Weiter: [Kapitel 1 – Klima und Jahreslauf](01_klima_jahreslauf.md)
 ## Worum es geht
 
 Gemüse, Fisch und Fleisch sollen ohne Industrie und mit wenig Strom haltbar werden: mit **Salz, Säure, Rauch,
-Kälte, Luft und Zeit**. Drei Traditionen, die mit einem ähnlichen Klima zurechtkommen wie das Oberland, liefern
+Kälte, Luft und Zeit**. Drei Traditionen, die mit einem ähnlichen Klima zurechtkommen wie das Alpenvorland, liefern
 die Verfahren:
 
 | Lebensmittel | Vorbild | Warum es ins Alpenvorland passt |
 |---|---|---|
-| Gemüse | **Korea** (Kimchi, Dongchimi, Jangajji, Siraegi) | Die Wintervorräte (*Kimjang*) werden im **November** angelegt und kalt, aber frostfrei gelagert – genau das Novemberklima des Isartals. |
+| Gemüse | **Korea** (Kimchi, Dongchimi, Jangajji, Siraegi) | Die Wintervorräte (*Kimjang*) werden im **November** angelegt und kalt, aber frostfrei gelagert – genau das Novemberklima des Alpenvorlands. |
 | Fisch | **Island** (Harðfiskur, Skreið, Saltfiskur) | Lufttrocknung knapp über 0 °C im Spätwinter; Salzfisch braucht nur einen kühlen Raum. |
 | Fleisch | **Alpenraum** (Pökeln, Selche, Bündner Art) und **Island** (Hangikjöt) | Kalträuchern und Lufttrocknen gelingen im kalten Winter von selbst. |
 
@@ -51,7 +51,7 @@ dieses Buch: **im Freien nur unter Dach**, im Sommer **nicht an der Luft trockne
 > lassen, nicht flammen, und **außerhalb** der Räucherkammer erzeugen (Wikipedia „Kalträuchern“; Cruess 1918,
 > Rezept 132).
 
-> **Anmerkung (Repo) – Bärlauch.** Wer Bärlauch aus den Isarauen einlegt (Kapitel 2), muss ihn sicher von
+> **Anmerkung (Repo) – Bärlauch.** Wer Bärlauch aus den Auwäldern einlegt (Kapitel 2), muss ihn sicher von
 > **Maiglöckchen** und **Herbstzeitlose** unterscheiden können; beide sind giftig.
 
 ## Quellen
@@ -64,12 +64,15 @@ dieses Buch: **im Freien nur unter Dach**, im Sommer **nicht an der Luft trockne
 - **Fisch:** Wikipedia (is) „Harðfiskur“, „Skreið“, „Saltfiskur“, „Hákarl“; Wikipedia (en) „Stockfish“,
   „Dried and salted cod“; W. V. Cruess, *Home and Farm Food Preservation*, Macmillan, New York 1918, Rezepte
   131 und 136–138 (Fischrezepte von H. Davi).
+- **Schädlinge an Trockenfisch:** C. P. Haines, D. P. Rees, *A Field Guide to the Types of Insects and Mites
+  Infesting Cured Fish*, FAO Fisheries Technical Paper 303, Rom 1989, Abschnitte 1.3, 3.4, 3.6, 5.3–5.6
+  (nur Zahlen und Befunde zitiert).
 - **Fleisch:** Cruess 1918, Abschnitte 103–105 und Rezepte 132–135; Wikipedia (de) „Nitritpökelsalz“,
   „Kalträuchern“, „Bündnerfleisch“, „Trichinenuntersuchung“, „Sauerkraut“; Wikipedia (en) „Hangikjöt“.
 - **Einkochen:** USDA, *Complete Guide to Home Canning* (2015).
 
-**Rechte.** Der Text ist eigene Arbeit des Repos. Die Quellen werden als **Faktenquellen** genannt; aus dem
-FAO-Bulletin und dem Codex-Standard werden nur einzelne Zahlen zitiert, kein Text übernommen. Die DWD-Daten sind
+**Rechte.** Der Text ist eigene Arbeit des Repos. Die Quellen werden als **Faktenquellen** genannt; aus den
+FAO-Schriften und dem Codex-Standard werden nur einzelne Zahlen zitiert, kein Text übernommen. Die DWD-Daten sind
 frei nutzbar mit Quellenangabe. Wikipedia-Artikel wurden in den Fassungen vom 27.11.2026 gelesen.
 
 ## Inhalt

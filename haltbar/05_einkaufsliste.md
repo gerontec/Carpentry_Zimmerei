@@ -58,7 +58,7 @@ Zurück: [Kapitel 4 – Fleisch](04_fleisch.md) · Zum [Vorwort](00_vorwort.md)
 einige ganze grüne Chilis, grobes Salz [Anhalt].
 
 **Jangajji** (Frühjahr/Sommer, je Liter Lake): 330 ml **Sojasauce** (koreanische *Ganjang* oder japanische),
-330 ml Wasser, 330 ml Essig, ~150 g Zucker; dazu **Bärlauch** (April–Mai, Isarauen – Verwechslungsgefahr!),
+330 ml Wasser, 330 ml Essig, ~150 g Zucker; dazu **Bärlauch** (April–Mai, Auwälder – Verwechslungsgefahr!),
 junger Knoblauch, Gurken, Rettich [Anhalt].
 
 **Siraegi:** Rettichblätter aus dem eigenen Anbau oder vom Gemüsehändler (beim Rettich mit Grün fragen),
@@ -70,7 +70,7 @@ Schnur.
 
 | Zutat | Menge [Anhalt] | Wo |
 |---|---|---|
-| **Magerfisch**: Hecht, Zander, Barsch, Renke – oder Kabeljau/Seelachs | 5–10 kg ganz | Berufsfischer an den Seen des Oberlands, Fischhändler |
+| **Magerfisch**: Hecht, Zander, Barsch, Renke – oder Kabeljau/Seelachs | 5–10 kg ganz | Berufsfischer an den Voralpenseen, Fischhändler |
 | **Forelle, Saibling** (zum Räuchern) | 2–5 kg | Fischzucht im Landkreis |
 | Salz für **Harðfiskur-Lake 3,5 %** (35 g je kg Lake) | 0,5 kg | – |
 | Salz für **gesättigte Lake** und Trockensalzen (Saltfiskur) | 5 kg auf 10 kg Fisch | – |
@@ -83,7 +83,7 @@ Schnur.
 |---|---|---|
 | **Schweinebauch** (Speck) und **Schweinekeule** (Schinken) | je 3–5 kg | Metzger, Hof |
 | **Rindernuss/Oberschale** oder **Hirsch-/Gamskeule** (Bündner Art) | 2–3 kg | Metzger, Jäger |
-| **Lammkeule** am Knochen (Hangikjöt) | 1 Keule, 2–3 kg | Schafhalter im Isarwinkel, Metzger |
+| **Lammkeule** am Knochen (Hangikjöt) | 1 Keule, 2–3 kg | Schafhalter in der Region, Metzger |
 | **Nitritpökelsalz** | nach Herstellerangabe je kg Fleisch | Metzgereibedarf |
 | Kochsalz für die Pökellake (**300 g je Liter**, Cruess) | ~5 kg je 15 l Lake | – |
 | Zucker (bis 1,5 % des Fleischgewichts) | 0,5 kg | – |

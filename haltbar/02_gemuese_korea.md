@@ -99,7 +99,7 @@ Gemüse vorher **leicht angetrocknet oder gesalzen** (Wikipedia „Jangajji“).
 Knoblauchstängel, Rettich, Gurke, Chiliblätter, Perillablätter und **Pestwurzblätter**; in der Liste stehen
 auch Knoblauchschnittlauch und Frühlingszwiebeln (ebd.).
 
-**Für das Alpenvorland:** Im April und Mai wächst in den Isarauen **Bärlauch** – er wird hier wie Knoblauchgrün
+**Für das Alpenvorland:** Im April und Mai wächst in den Auwäldern an den Flüssen **Bärlauch** – er wird hier wie Knoblauchgrün
 behandelt (siehe Warnung im [Vorwort](00_vorwort.md)). Im Sommer kommen Gurken und Rettich aus dem Garten.
 
 [Anhalt] Grundlake: gleiche Teile Sojasauce, Wasser und Essig, auf 1 l etwa 150 g Zucker, einmal aufkochen, heiß
@@ -115,7 +115,7 @@ Wind getrocknet** (Wikipedia „Siraegi“). Man weicht sie im Winter ein und ko
 aufhängen, nicht im Regen. Was in zwei bis drei Wochen nicht trocken wird, im Dörrgerät fertig trocknen
 [Anhalt].
 
-## Zum Vergleich: Sauerkraut aus dem Oberland
+## Zum Vergleich: Sauerkraut aus dem Alpenvorland
 
 Weißkohl fein hobeln, mit **etwa 2 % Salz** mischen, fest stampfen, bis Saft austritt, beschweren. Die Lake muss
 den Kohl während der Gärung **2 bis 6 Wochen** bedecken; die Gärung dauert bei Zimmertemperatur **3–4 Wochen**,

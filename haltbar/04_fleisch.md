@@ -11,7 +11,7 @@ Zurück: [Kapitel 3 – Fisch](03_fisch_island.md) · Weiter: [Kapitel 5 – Ein
 **Sonnengetrocknetes Fleisch (Jerky) geht nicht.** Cruess schreibt dazu: „Kann nur in trockenem, ariden Klima
 gemacht werden“ (Rezept 139); Fleisch lässt sich ohne Salz nur trocknen, „wenn ein trockenes, heißes Klima zur
 Verfügung steht“ (Abschnitt 104). **Gesalzenes** Fleisch dagegen „kann sogar in einem Küstenklima getrocknet
-werden“ (ebd.). Das ist der Weg für das feuchte Oberland: erst **pökeln**, dann im kalten Winter **räuchern
+werden“ (ebd.). Das ist der Weg für das feuchte Alpenvorland: erst **pökeln**, dann im kalten Winter **räuchern
 oder lufttrocknen**.
 
 > **Anmerkung (Repo).** Schwein und **Wildschwein** vor jedem Rohverzehr amtlich auf **Trichinen** untersuchen
@@ -93,7 +93,7 @@ Dachbalken eines Räucherhauses** aufzuhängen; das alte Hangikjöt hing **viele
 Geräuchert wird mit **isländischer Birke** oder **getrocknetem Schafsmist**. Doppelt geräuchertes (*tvíreykt*)
 Hangikjöt wird roh in dünnen Scheiben gegessen, das übliche gekocht (Wikipedia „Hangikjöt“).
 
-**Für das Alpenvorland:** Lammkeule aus dem Isarwinkel trocken pökeln (siehe oben), dann in der Winter-Selche **mit
+**Für das Alpenvorland:** Lammkeule aus der Region trocken pökeln (siehe oben), dann in der Winter-Selche **mit
 Birke** kalt räuchern, die Stücke mit Schnur zusammengebunden [Anhalt]. Gekocht gegessen ist es auch ohne lange
 Reife sicher; roh gegessen nur nach langer, kalter Räucherung und Trocknung [Anhalt].
 
