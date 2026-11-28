@@ -17,7 +17,7 @@ zu warm, gärt es zu weit und wird sauer.“ Die alte Lösung waren **Tontöpfe 
 gegraben**, damit sie nicht gefrieren. Unter 0 °C ruht die Gärung und setzt im Frühjahr wieder ein (Wikipedia
 „Gimjang“). Die Milchsäurebakterien mögen es um **10 °C** (Wikipedia „Kimchi“).
 
-**Für Lenggries:** November 3,4 °C, Dezember bis Februar um 0 °C im Mittel (Kapitel 1). Das passt. Ein
+**Für das Alpenvorland:** November 3,4 °C, Dezember bis Februar um 0 °C im Mittel (Kapitel 1). Das passt. Ein
 unbeheizter Keller, eine Garage oder ein eingegrabener Topf an einer frostgeschützten Stelle ersetzt den
 koreanischen Hof. Das Min-Max-Thermometer zeigt, ob es zu kalt wird.
 
@@ -99,7 +99,7 @@ Gemüse vorher **leicht angetrocknet oder gesalzen** (Wikipedia „Jangajji“).
 Knoblauchstängel, Rettich, Gurke, Chiliblätter, Perillablätter und **Pestwurzblätter**; in der Liste stehen
 auch Knoblauchschnittlauch und Frühlingszwiebeln (ebd.).
 
-**Für Lenggries:** Im April und Mai wächst in den Isarauen **Bärlauch** – er wird hier wie Knoblauchgrün
+**Für das Alpenvorland:** Im April und Mai wächst in den Isarauen **Bärlauch** – er wird hier wie Knoblauchgrün
 behandelt (siehe Warnung im [Vorwort](00_vorwort.md)). Im Sommer kommen Gurken und Rettich aus dem Garten.
 
 [Anhalt] Grundlake: gleiche Teile Sojasauce, Wasser und Essig, auf 1 l etwa 150 g Zucker, einmal aufkochen, heiß
@@ -111,7 +111,7 @@ gießen; kühl lagern.
 Siraegi sind die **Blätter und Stängel des Rettichs**, seltener die äußeren Blätter des Chinakohls, **in Sonne und
 Wind getrocknet** (Wikipedia „Siraegi“). Man weicht sie im Winter ein und kocht sie mit Sojabohnenpaste.
 
-**Für Lenggries:** Im Oktober (8,5 °C, 112 mm, Kapitel 1) die Blätter bündeln und **unter dem Vordach im Wind**
+**Für das Alpenvorland:** Im Oktober (8,5 °C, 112 mm, Kapitel 1) die Blätter bündeln und **unter dem Vordach im Wind**
 aufhängen, nicht im Regen. Was in zwei bis drei Wochen nicht trocken wird, im Dörrgerät fertig trocknen
 [Anhalt].
 

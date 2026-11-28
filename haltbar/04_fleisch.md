@@ -6,7 +6,7 @@
 
 Zurück: [Kapitel 3 – Fisch](03_fisch_island.md) · Weiter: [Kapitel 5 – Einkaufsliste](05_einkaufsliste.md)
 
-## Was in Lenggries geht und was nicht
+## Was im Alpenvorland geht und was nicht
 
 **Sonnengetrocknetes Fleisch (Jerky) geht nicht.** Cruess schreibt dazu: „Kann nur in trockenem, ariden Klima
 gemacht werden“ (Rezept 139); Fleisch lässt sich ohne Salz nur trocknen, „wenn ein trockenes, heißes Klima zur
@@ -52,7 +52,7 @@ ausbrühen**, die Lake **aufkochen und abkühlen** lassen. Das Fleisch mit Holzd
 **Süßpökeln** war eine regionale Form der Nasspökelung mit **10–12,5 % Zucker**, nur **von November bis Januar**
 angewandt; das Fleisch blieb in der Lake und wurde wie Frischfleisch verbraucht (Wikipedia „Nitritpökelsalz“).
 
-**Für Lenggries:** Pökeln im **November–Januar** im kühlen Keller oder einer frostfreien Kammer; das
+**Für das Alpenvorland:** Pökeln im **November–Januar** im kühlen Keller oder einer frostfreien Kammer; das
 Thermometer soll **nahe dem Gefrierpunkt, aber nicht darunter** stehen (Bündnerfleisch wird so gepökelt, siehe
 unten).
 
@@ -77,7 +77,7 @@ nicht flammen** (Rezept 133).
 durchgehend** räuchern **oder 3–4 Stunden täglich etwa 2 Wochen** lang. Danach auskühlen lassen, in Papier
 wickeln, in Säcke hängen; nicht stapeln.
 
-**Für Lenggries:** Von **Dezember bis Februar** bleibt eine Räucherkammer im Freien von selbst unter 25 °C; im
+**Für das Alpenvorland:** Von **Dezember bis Februar** bleibt eine Räucherkammer im Freien von selbst unter 25 °C; im
 Sommer wird sie zu warm. Nachts kann die Kammer **unter 0 °C** fallen – dann pausieren, gefrorenes Fleisch nimmt
 weder Salz noch Rauch richtig an [Anhalt, nach Cruess Abschnitt 103].
 
@@ -93,7 +93,7 @@ Dachbalken eines Räucherhauses** aufzuhängen; das alte Hangikjöt hing **viele
 Geräuchert wird mit **isländischer Birke** oder **getrocknetem Schafsmist**. Doppelt geräuchertes (*tvíreykt*)
 Hangikjöt wird roh in dünnen Scheiben gegessen, das übliche gekocht (Wikipedia „Hangikjöt“).
 
-**Für Lenggries:** Lammkeule aus dem Isarwinkel trocken pökeln (siehe oben), dann in der Winter-Selche **mit
+**Für das Alpenvorland:** Lammkeule aus dem Isarwinkel trocken pökeln (siehe oben), dann in der Winter-Selche **mit
 Birke** kalt räuchern, die Stücke mit Schnur zusammengebunden [Anhalt]. Gekocht gegessen ist es auch ohne lange
 Reife sicher; roh gegessen nur nach langer, kalter Räucherung und Trocknung [Anhalt].
 
@@ -105,7 +105,7 @@ Es liegt mit **Salz, Salpeter und Gewürzen** einige Wochen **bei einer Temperat
 Feuchte gleichmäßig verteilt. Es wird **nicht geräuchert**; durch den Wasserverlust von **etwa der Hälfte des
 Gewichts** braucht es keine weiteren Konservierungsmittel (Wikipedia „Bündnerfleisch“).
 
-**Für Lenggries – Rezept** [Anhalt nach den Angaben oben]:
+**Für das Alpenvorland – Rezept** [Anhalt nach den Angaben oben]:
 
 1. Ein mageres Stück Rinderkeule (Oberschale, Nuss) oder **Hirsch- oder Gamskeule** sauber parieren.
 2. Mit NPS nach Herstellerangabe, Pfeffer, Wacholder, Lorbeer und Knoblauch einreiben, in einen dichten Behälter

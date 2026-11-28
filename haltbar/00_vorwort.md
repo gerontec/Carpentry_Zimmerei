@@ -1,7 +1,8 @@
-# Vorwort – Haltbarmachen mit einfachen Mitteln in Lenggries
+# Vorwort – Haltbarmachen mit einfachen Mitteln im Alpenvorland
 
 *Dieses Buch ist **vom Repo verfasst** und keine Übersetzung. Es stellt Verfahren aus belegten Quellen
-zusammen und richtet sie auf Klima und Lage von **Lenggries im Isarwinkel** aus (rund 700 m ü. NN, Alpenrand).
+zusammen und richtet sie auf Klima und Lage des **Alpenvorlands** aus; als Beispiel dienen die DWD-Stationen Bad Tölz und Lenggries
+am Alpenrand (rund 700 m ü. NN).
 Jede Zahl ist mit ihrer Quelle versehen; wo eine Menge nur ein Anhalt des Repos ist, steht **[Anhalt]**.*
 
 Weiter: [Kapitel 1 – Klima und Jahreslauf](01_klima_jahreslauf.md)
@@ -12,7 +13,7 @@ Gemüse, Fisch und Fleisch sollen ohne Industrie und mit wenig Strom haltbar wer
 Kälte, Luft und Zeit**. Drei Traditionen, die mit einem ähnlichen Klima zurechtkommen wie das Oberland, liefern
 die Verfahren:
 
-| Lebensmittel | Vorbild | Warum es zu Lenggries passt |
+| Lebensmittel | Vorbild | Warum es ins Alpenvorland passt |
 |---|---|---|
 | Gemüse | **Korea** (Kimchi, Dongchimi, Jangajji, Siraegi) | Die Wintervorräte (*Kimjang*) werden im **November** angelegt und kalt, aber frostfrei gelagert – genau das Novemberklima des Isartals. |
 | Fisch | **Island** (Harðfiskur, Skreið, Saltfiskur) | Lufttrocknung knapp über 0 °C im Spätwinter; Salzfisch braucht nur einen kühlen Raum. |
@@ -20,11 +21,11 @@ die Verfahren:
 
 Am Ende steht eine **Einkaufsliste** für alle Verfahren ([Kapitel 5](05_einkaufsliste.md)).
 
-## Was in Lenggries nicht geht
+## Was im Alpenvorland nicht geht
 
 Die Quellen sind ehrlich, was das Klima angeht: Sonnentrocknen von Fleisch „kann nur in trockenem, ariden Klima
-gemacht werden“ (Cruess 1918, Rezept 139), und Stockfisch braucht „wenig Regen“ (Wikipedia „Stockfish“). Lenggries
-hat **1720 mm Niederschlag im Jahr**, den meisten im Sommer ([Kapitel 1](01_klima_jahreslauf.md)). Darum gilt für
+gemacht werden“ (Cruess 1918, Rezept 139), und Stockfisch braucht „wenig Regen“ (Wikipedia „Stockfish“). Am Alpenrand
+fallen **1720 mm Niederschlag im Jahr** (Station Lenggries), den meisten im Sommer ([Kapitel 1](01_klima_jahreslauf.md)). Darum gilt für
 dieses Buch: **im Freien nur unter Dach**, im Sommer **nicht an der Luft trocknen**, sondern im Dörrgerät oder Ofen.
 
 ## Sicherheit – vor allem anderen
@@ -75,7 +76,7 @@ frei nutzbar mit Quellenangabe. Wikipedia-Artikel wurden in den Fassungen vom 27
 
 | Kapitel | Inhalt |
 |---|---|
-| [1](01_klima_jahreslauf.md) | Klima von Lenggries (DWD 1991–2020) und Jahreskalender |
+| [1](01_klima_jahreslauf.md) | Klima des Alpenvorlands (DWD 1991–2020) und Jahreskalender |
 | [2](02_gemuese_korea.md) | Gemüse nach koreanischer Art: Kimchi, Kkakdugi, Dongchimi, Jangajji, Siraegi; Sauerkraut |
 | [3](03_fisch_island.md) | Fisch nach isländischer Art: Harðfiskur, Stockfisch, Saltfiskur; Räuchern |
 | [4](04_fleisch.md) | Fleisch: Pökeln, Kalträuchern, Hangikjöt, Trocknen nach Bündner Art |

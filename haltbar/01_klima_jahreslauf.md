@@ -1,4 +1,4 @@
-# Kapitel 1 – Klima und Jahreslauf in Lenggries
+# Kapitel 1 – Klima und Jahreslauf im Alpenvorland
 
 *Vom Repo verfasst. Klimawerte: Deutscher Wetterdienst, vieljährige Mittel 1991–2020.*
 
@@ -6,7 +6,8 @@ Zurück: [Vorwort](00_vorwort.md) · Weiter: [Kapitel 2 – Gemüse nach koreani
 
 ## Die Messwerte
 
-Für Lenggries selbst führt der DWD nur den **Niederschlag** (Station 2943, 698 m). Temperatur und Sonnenschein
+Als Beispiel für das südliche Alpenvorland dienen zwei DWD-Stationen am Alpenrand: In Lenggries führt der DWD
+nur den **Niederschlag** (Station 2943, 698 m). Temperatur und Sonnenschein
 stammen von der nächsten Station **Bad Tölz** (5063, 724 m, rund 9 km nördlich im selben Tal).
 
 | Monat | Temperatur Bad Tölz (°C) | Niederschlag Lenggries (mm) | Sonnenschein Bad Tölz (h) |

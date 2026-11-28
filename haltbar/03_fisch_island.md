@@ -46,7 +46,7 @@ drinnen** an trockener, luftiger Stelle; dabei verdunsten **etwa 80 % des Wasser
 Island hängte man je zwei Fische zusammengebunden in **Fischschuppen (*hjallar*)** oder auf Gestelle und ließ
 Sonne und Wind arbeiten (Wikipedia (is) „Skreið“).
 
-**Für Lenggries.** Februar 0,1 °C, März 3,7 °C – das passt. Aber im Februar und März fallen 100–125 mm Regen und
+**Für das Alpenvorland.** Februar 0,1 °C, März 3,7 °C – das passt. Aber im Februar und März fallen 100–125 mm Regen und
 Schnee (Kapitel 1). Daher:
 
 1. Nur **unter Dach** trocknen: ein offener Holzschuppen, eine Tenne oder ein Dachboden mit **Durchzug von
@@ -69,7 +69,7 @@ das Klima dort **trocken** ist (Wikipedia (is) „Harðfiskur“).
 Es gibt auch die **Kalttrocknung**: Filets **30 Minuten in 2 %iger Lake**, dann in einem Trockenraum bei
 **−5 °C bis 0 °C** trocknen (ebd.). Nur etwa **10 % des Rohfischs** bleiben als fertige Ware übrig (ebd.).
 
-**Für Lenggries – Rezept** [Anhalt nach den Zahlen oben]:
+**Für das Alpenvorland – Rezept** [Anhalt nach den Zahlen oben]:
 
 1. Gefrorenen und wieder aufgetauten Magerfisch filetieren, Haut dranlassen, Gräten und Blut entfernen.
 2. **3,5 %ige Lake**: 35 g Salz auf 965 g Wasser. Filets eine halbe Stunde darin baden.
@@ -111,7 +111,7 @@ und „wird mit dem Alter besser, bis zu einem Jahr“ (Cruess 1918, Abschnitt 1
 
 **Getrockneter Salzfisch (Klippfisch).** Früher wurde der gestapelte Salzfisch umgesalzen, gewaschen und dann
 **4–6 Wochen** getrocknet; man legte ihn **morgens bei gutem Wetter aus und holte ihn abends herein**
-(Wikipedia (is) „Saltfiskur“). In Lenggries geht das an trockenen Föhn- oder Frosttagen unter Dach; sonst
+(Wikipedia (is) „Saltfiskur“). Im Alpenvorland geht das an trockenen Föhn- oder Frosttagen unter Dach; sonst
 bleibt der Fisch im Salz, wo er ohnehin hält [Anhalt].
 
 **Wässern.** Vor dem Essen **1 bis 3 Tage in kaltem Wasser** wässern und das Wasser **zwei- bis dreimal am Tag**
@@ -130,7 +130,7 @@ ausnehmen, so spalten, dass die Hälften gerade zusammenhängen; **20 Stunden La
 
 Cruess nennt keine Räuchertemperatur. Heute gilt: **kalt räuchern bei 15–25 °C** für Ware, die lange halten
 soll; **heiß räuchern bei 50–85 °C** gart den Fisch, er hält dann **nur wenige Tage** (Wikipedia
-„Kalträuchern“). In Lenggries räuchert man kalt im Winter, heiß das ganze Jahr. Räucherkammer und Holz:
+„Kalträuchern“). Im Alpenvorland räuchert man kalt im Winter, heiß das ganze Jahr. Räucherkammer und Holz:
 [Kapitel 4](04_fleisch.md).
 
 ---
