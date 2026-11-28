@@ -81,7 +81,8 @@ def main():
             print(f"{wid}/{c['file']}: {len(pages)} pages")
     with open(os.path.join(out, "books.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, ensure_ascii=False, indent=1)
-    shutil.copy2(os.path.join(ROOT, "web", "index.php"), os.path.join(out, "index.php"))
+    for name in ("index.php", "robots.txt"):
+        shutil.copy2(os.path.join(ROOT, "web", name), os.path.join(out, name))
     with open(os.path.join(ROOT, "QUELLEN.md"), encoding="utf-8") as fh:
         src = markdown.markdown(fh.read(), extensions=["tables"])
     src = src.replace("<table>", '<div class="table-responsive"><table class="table table-sm">')
