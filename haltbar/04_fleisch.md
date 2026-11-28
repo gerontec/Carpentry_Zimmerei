@@ -4,7 +4,7 @@
 „Nitritpökelsalz“, „Kalträuchern“, „Bündnerfleisch“, „Trichinenuntersuchung“, (en) „Hangikjöt“.
 [Anhalt] = Vorschlag des Repos.*
 
-Zurück: [Kapitel 3 – Fisch](03_fisch_island.md) · Weiter: [Kapitel 5 – Einkaufsliste](05_einkaufsliste.md)
+Zurück: [Kapitel 3 – Fisch](03_fisch_island.md) · Weiter: [Kapitel 5 – Vergorenes und Wurst im Glas](05_vergoren_glas.md)
 
 ## Was im Alpenvorland geht und was nicht
 
@@ -127,4 +127,4 @@ Druck-Einkochtopf** (USDA, *Complete Guide to Home Canning*); Zeiten und Drücke
 
 ---
 
-Zurück: [Kapitel 3 – Fisch](03_fisch_island.md) · Weiter: [Kapitel 5 – Einkaufsliste](05_einkaufsliste.md)
+Zurück: [Kapitel 3 – Fisch](03_fisch_island.md) · Weiter: [Kapitel 5 – Vergorenes und Wurst im Glas](05_vergoren_glas.md)

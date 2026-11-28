@@ -128,6 +128,14 @@ Es gibt auch die **Kalttrocknung**: Filets **30 Minuten in 2 %iger Lake**, dann 
 Ist es feucht und windstill, hilft ein **Ventilator** im Schuppen; das ist der kleine Ersatz für den Wind der
 Westfjorde [Anhalt].
 
+> **Anmerkung (Repo) – Botulismus bei Salz- und Trockenfisch.** Das BfR nennt **gesalzene, getrocknete Fische**
+> (Beispiel Plötzen) als Botulismusquelle, wenn sie ohne ausreichende Erhitzung gegessen werden, besonders mit
+> Innereien. Seine Regeln: gleich nach dem Fang **sorgfältig und vollständig ausnehmen**, innen und außen gründlich
+> waschen; bis zum Salzen bei **höchstens 3 °C** lagern, während mehrtägigen Salzens kühlen und **vor dem Trocknen
+> über 8 °C ausreichend salzen**. Essen rät das BfR solchen Fisch nur nach **mindestens 10 Minuten bei 85 °C
+> Kerntemperatur** (BfR, *Fragen und Antworten zum Botulismus*, 2023). Harðfiskur wird in Island roh gegessen; wer
+> dem BfR folgt, erhitzt ihn vorher. Mehr in [Kapitel 5](05_vergoren_glas.md).
+
 ## Saltfiskur – Salzfisch (November, Keller)
 
 **So wirkt das Salz.** Aufgestreutes Salz zieht Wasser aus dem Fleisch, löst sich und bildet Lake; das Salz

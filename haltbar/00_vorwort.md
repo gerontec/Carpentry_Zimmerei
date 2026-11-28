@@ -19,7 +19,8 @@ die Verfahren:
 | Fisch | **Island** (Harðfiskur, Skreið, Saltfiskur) | Lufttrocknung knapp über 0 °C im Spätwinter; Salzfisch braucht nur einen kühlen Raum. |
 | Fleisch | **Alpenraum** (Pökeln, Selche, Bündner Art) und **Island** (Hangikjöt) | Kalträuchern und Lufttrocknen gelingen im kalten Winter von selbst. |
 
-Am Ende steht eine **Einkaufsliste** für alle Verfahren ([Kapitel 5](05_einkaufsliste.md)).
+Danach folgen **vergorener Fisch, Rohwurst und Wurst im Glas** mit allem Wichtigen zum Botulismus
+([Kapitel 5](05_vergoren_glas.md)), am Ende eine **Einkaufsliste** für alle Verfahren ([Kapitel 6](06_einkaufsliste.md)).
 
 ## Was im Alpenvorland nicht geht
 
@@ -32,8 +33,9 @@ dieses Buch: **im Freien nur unter Dach**, im Sommer **nicht an der Luft trockne
 
 > **Anmerkung (Repo) – Botulismus.** *Clostridium botulinum* wächst ohne Luft in wenig sauren Lebensmitteln
 > (Gemüse, Fleisch, Fisch in Gläsern, Öl oder Vakuum). Wenig saures Gemüse, Fleisch und Fisch nur im
-> **Druck-Einkochtopf** einkochen, nie im Wasserbad (USDA, *Complete Guide to Home Canning*). Gewölbte Deckel,
-> Gas, fauliger Geruch: **nicht kosten, wegwerfen.**
+> **Druck-Einkochtopf** einkochen, nie im Wasserbad (USDA, *Complete Guide to Home Canning*; BfR 2023). Gewölbte
+> Deckel, Gas, fauliger Geruch: **nicht kosten, wegwerfen.** Das Gift kann aber auch ohne jedes Warnzeichen da
+> sein; Einzelheiten, Temperaturen und was man messen kann in [Kapitel 5](05_vergoren_glas.md).
 
 > **Anmerkung (Repo) – Parasiten und Trichinen.** Fisch, der **roh** gegessen wird (luftgetrocknet, kaltgeräuchert,
 > gesalzen), vorher **mindestens 24 Stunden bei −20 °C** durchfrieren (EU-Verordnung 853/2004, Anhang III,
@@ -70,6 +72,11 @@ dieses Buch: **im Freien nur unter Dach**, im Sommer **nicht an der Luft trockne
 - **Fleisch:** Cruess 1918, Abschnitte 103–105 und Rezepte 132–135; Wikipedia (de) „Nitritpökelsalz“,
   „Kalträuchern“, „Bündnerfleisch“, „Trichinenuntersuchung“, „Sauerkraut“; Wikipedia (en) „Hangikjöt“.
 - **Einkochen:** USDA, *Complete Guide to Home Canning* (2015).
+- **Botulismus, vergorener Fisch, Wurst (Kapitel 5):** BfR, *Schutz vor Botulismus durch Lebensmittel* (2020)
+  und *Fragen und Antworten zum Botulismus* (2023); FHI, *Botulisme og rakfisk* (2003); FDA, *Fish and Fishery
+  Products Hazards and Controls Guidance*, Kap. 13; Wikipedia (de) „Botulismus“, „Rohwurst“, „Garum“,
+  „Hausschlachtung“; Wikipedia (en) „Botulism“, „Clostridium botulinum“, „Rakfisk“, „Surströmming“,
+  „Fermented sausage“ (Fassungen vom 28.11.2026).
 
 **Rechte.** Der Text ist eigene Arbeit des Repos. Die Quellen werden als **Faktenquellen** genannt; aus den
 FAO-Schriften und dem Codex-Standard werden nur einzelne Zahlen zitiert, kein Text übernommen. Die DWD-Daten sind
@@ -83,7 +90,8 @@ frei nutzbar mit Quellenangabe. Wikipedia-Artikel wurden in den Fassungen vom 27
 | [2](02_gemuese_korea.md) | Gemüse nach koreanischer Art: Kimchi, Kkakdugi, Dongchimi, Jangajji, Siraegi; Sauerkraut |
 | [3](03_fisch_island.md) | Fisch nach isländischer Art: Harðfiskur, Stockfisch, Saltfiskur; Räuchern |
 | [4](04_fleisch.md) | Fleisch: Pökeln, Kalträuchern, Hangikjöt, Trocknen nach Bündner Art |
-| [5](05_einkaufsliste.md) | Einkaufsliste |
+| [5](05_vergoren_glas.md) | Vergorener Fisch, Rohwurst, Wurst im Glas; Botulismus erkennen, messen, Temperaturen |
+| [6](06_einkaufsliste.md) | Einkaufsliste |
 
 ---
 

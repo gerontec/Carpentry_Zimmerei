@@ -838,7 +838,7 @@
         "de": "Haltbarmachen mit einfachen Mitteln im Alpenvorland – Gemüse nach koreanischer, Fisch nach isländischer, Fleisch nach Alpen-Art (vom Repo verfasst)",
         "en": "Food preservation with simple means in the Alpine foothills (written for this repo, German only)"
       },
-      "orig": "vom Repo verfasst, nach DWD, Codex, FAO, Cruess 1918, Wikipedia",
+      "orig": "vom Repo verfasst, nach DWD, Codex, FAO, Cruess 1918, BfR, FHI, FDA, Wikipedia",
       "publisher": "books.heissa.de",
       "archive": "",
       "scan": {
@@ -887,10 +887,18 @@
           "scan": []
         },
         {
-          "file": "05_einkaufsliste",
+          "file": "05_vergoren_glas",
           "title": {
-            "de": "Kapitel 5 – Einkaufsliste",
-            "en": "Chapter 5 – Shopping list (German only)"
+            "de": "Kapitel 5 – Vergorener Fisch, Rohwurst und Wurst im Glas; Botulismus",
+            "en": "Chapter 5 – Fermented fish, raw sausage, sausage in jars; botulism (German only)"
+          },
+          "scan": []
+        },
+        {
+          "file": "06_einkaufsliste",
+          "title": {
+            "de": "Kapitel 6 – Einkaufsliste",
+            "en": "Chapter 6 – Shopping list (German only)"
           },
           "scan": []
         }

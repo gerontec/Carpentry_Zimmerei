@@ -22,6 +22,7 @@ blockquote { margin: 3mm 0; padding: 1mm 3mm; border-left: 2px solid #888; color
 table { border-collapse: collapse; font-size: 8pt; width: 100%; margin: 2mm 0; }
 th, td { border: 0.4pt solid #888; padding: 1mm 1.5mm; vertical-align: top; }
 th { background: #eee; }
+tr { page-break-inside: avoid; }
 em { color: #222; }
 """
 

@@ -1,9 +1,9 @@
-# Kapitel 5 – Einkaufsliste
+# Kapitel 6 – Einkaufsliste
 
 *Vom Repo verfasst. Mengen je Ansatz; wo die Menge aus einem Kapitel stammt, steht die Quelle dort.
 [Anhalt] = Vorschlag des Repos. Bezugsquellen nur als Art des Geschäfts.*
 
-Zurück: [Kapitel 4 – Fleisch](04_fleisch.md) · Zum [Vorwort](00_vorwort.md)
+Zurück: [Kapitel 5 – Vergorenes und Wurst im Glas](05_vergoren_glas.md) · Zum [Vorwort](00_vorwort.md)
 
 ## 1. Grundausstattung (einmal)
 
@@ -24,7 +24,10 @@ Zurück: [Kapitel 4 – Fleisch](04_fleisch.md) · Zum [Vorwort](00_vorwort.md)
 | **Fliegengitter**, Rolle | Trockenschuppen, Räucherkammer | Baumarkt |
 | **Schnur** (Baumwolle/Küchengarn), **S-Haken**, **Fleischnetz** | Aufhängen von Fisch und Fleisch | Metzgereibedarf |
 | **Räucherkammer**: großes Fass oder Kiste, 2 m **Ofenrohr**, Rauchschale | Kalträuchern (Cruess, Rezept 132) | Baumarkt, Schrott |
-| **Druck-Einkochtopf** (nur bei Bedarf) | Fleisch, Fisch, Gemüse im Sommer einkochen | Haushaltswaren |
+| **Druck-Einkochtopf mit Manometer** (nur bei Bedarf) | Fleisch, Fisch, Gemüse, Wurst einkochen (121 °C, Kapitel 5) | Haushaltswaren |
+| **pH-Teststreifen** (Bereich etwa 3,5–7) oder **pH-Meter** mit Einstichelektrode | Säure messen: Einlegen, Rohwurst (Kapitel 5) | Apotheke, Laborbedarf, Metzgereibedarf |
+| **Einstich-Thermometer** | Kerntemperatur beim Erhitzen (100 °C, Fisch 85 °C 10 Min.) | Haushaltswaren |
+| **Kühlschrank-Thermometer** | Fisch bis zum Salzen höchstens 3 °C | Haushaltswaren |
 
 ## 2. Salze
 
@@ -92,7 +95,17 @@ Schnur.
 | Fleischnetze, Küchengarn, Packpapier, Stoffsäcke | nach Bedarf | Metzgereibedarf |
 | **Trichinenuntersuchung** (Schwein, Wildschwein) | je Tier | Veterinäramt Landratsamt |
 
-## 6. Einkaufskalender
+## 6. Rohwurst und Wurst im Glas (Kapitel 5)
+
+| Zutat | Menge [Anhalt] | Wo |
+|---|---|---|
+| **Starterkultur** für Rohwurst | nach Herstellerangabe | Metzgereibedarf |
+| **Nitritpökelsalz** | nach Herstellerangabe je kg Fleisch | Metzgereibedarf |
+| **Naturdarm** (Schwein, Rind) | nach Bedarf | Metzger, Metzgereibedarf |
+| **Einkochgläser** mit neuen **Gummiringen** und Klammern | 20–40 Stück | Haushaltswaren |
+| Etiketten, wasserfester Stift | – | – |
+
+## 7. Einkaufskalender
 
 | Wann | Kaufen |
 |---|---|
@@ -106,4 +119,4 @@ Schnur.
 
 ---
 
-Zurück: [Kapitel 4 – Fleisch](04_fleisch.md) · Zum [Vorwort](00_vorwort.md)
+Zurück: [Kapitel 5 – Vergorenes und Wurst im Glas](05_vergoren_glas.md) · Zum [Vorwort](00_vorwort.md)
