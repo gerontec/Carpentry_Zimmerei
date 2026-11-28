@@ -4,7 +4,7 @@
 Folkehelseinstituttet (FHI) und von der US-Lebensmittelbehörde FDA; Verfahren aus Wikipedia (Fassungen vom
 28.11.2026). Eigene Vorschläge stehen als **[Anhalt]**.*
 
-Zurück: [Kapitel 4 – Fleisch](04_fleisch.md) · Weiter: [Kapitel 6 – Einkaufsliste](06_einkaufsliste.md)
+Zurück: [Kapitel 4 – Fleisch](04_fleisch.md) · Weiter: [Kapitel 6 – Wie lange hält ein Vorrat?](06_lagerdauer.md)
 
 Vergorener Fisch, luftgetrocknete Rohwurst und Wurst im Glas gehören zu den ältesten Vorräten. Allen dreien ist
 eine Gefahr gemeinsam: der **Botulismus**. Darum steht er hier am Anfang.
@@ -196,4 +196,4 @@ nach Regel 3 durcherhitzen.
 
 ---
 
-Zurück: [Kapitel 4 – Fleisch](04_fleisch.md) · Weiter: [Kapitel 6 – Einkaufsliste](06_einkaufsliste.md)
+Zurück: [Kapitel 4 – Fleisch](04_fleisch.md) · Weiter: [Kapitel 6 – Wie lange hält ein Vorrat?](06_lagerdauer.md)

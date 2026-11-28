@@ -838,7 +838,7 @@
         "de": "Haltbarmachen mit einfachen Mitteln im Alpenvorland – Gemüse nach koreanischer, Fisch nach isländischer, Fleisch nach Alpen-Art (vom Repo verfasst)",
         "en": "Food preservation with simple means in the Alpine foothills (written for this repo, German only)"
       },
-      "orig": "vom Repo verfasst, nach DWD, Codex, FAO, Cruess 1918, BfR, FHI, FDA, Wikipedia",
+      "orig": "vom Repo verfasst, nach DWD, Codex, FAO, Cruess 1918, BfR, FHI, FDA, BYU, Wikipedia",
       "publisher": "books.heissa.de",
       "archive": "",
       "scan": {
@@ -895,10 +895,18 @@
           "scan": []
         },
         {
-          "file": "06_einkaufsliste",
+          "file": "06_lagerdauer",
           "title": {
-            "de": "Kapitel 6 – Einkaufsliste",
-            "en": "Chapter 6 – Shopping list (German only)"
+            "de": "Kapitel 6 – Wie lange hält ein Vorrat? Studien über mehr als zehn Jahre",
+            "en": "Chapter 6 – Long-term storage studies over ten years and more (German only)"
+          },
+          "scan": []
+        },
+        {
+          "file": "07_einkaufsliste",
+          "title": {
+            "de": "Kapitel 7 – Einkaufsliste",
+            "en": "Chapter 7 – Shopping list (German only)"
           },
           "scan": []
         }

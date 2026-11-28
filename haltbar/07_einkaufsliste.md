@@ -1,9 +1,9 @@
-# Kapitel 6 – Einkaufsliste
+# Kapitel 7 – Einkaufsliste
 
 *Vom Repo verfasst. Mengen je Ansatz; wo die Menge aus einem Kapitel stammt, steht die Quelle dort.
 [Anhalt] = Vorschlag des Repos. Bezugsquellen nur als Art des Geschäfts.*
 
-Zurück: [Kapitel 5 – Vergorenes und Wurst im Glas](05_vergoren_glas.md) · Zum [Vorwort](00_vorwort.md)
+Zurück: [Kapitel 6 – Wie lange hält ein Vorrat?](06_lagerdauer.md) · Zum [Vorwort](00_vorwort.md)
 
 ## 1. Grundausstattung (einmal)
 
@@ -119,4 +119,4 @@ Schnur.
 
 ---
 
-Zurück: [Kapitel 5 – Vergorenes und Wurst im Glas](05_vergoren_glas.md) · Zum [Vorwort](00_vorwort.md)
+Zurück: [Kapitel 6 – Wie lange hält ein Vorrat?](06_lagerdauer.md) · Zum [Vorwort](00_vorwort.md)

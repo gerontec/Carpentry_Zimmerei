@@ -20,7 +20,8 @@ die Verfahren:
 | Fleisch | **Alpenraum** (Pökeln, Selche, Bündner Art) und **Island** (Hangikjöt) | Kalträuchern und Lufttrocknen gelingen im kalten Winter von selbst. |
 
 Danach folgen **vergorener Fisch, Rohwurst und Wurst im Glas** mit allem Wichtigen zum Botulismus
-([Kapitel 5](05_vergoren_glas.md)), am Ende eine **Einkaufsliste** für alle Verfahren ([Kapitel 6](06_einkaufsliste.md)).
+([Kapitel 5](05_vergoren_glas.md)), dann **Studien, die Vorräte nach Jahrzehnten verkostet haben**, mit Fazit
+([Kapitel 6](06_lagerdauer.md)), am Ende eine **Einkaufsliste** für alle Verfahren ([Kapitel 7](07_einkaufsliste.md)).
 
 ## Was im Alpenvorland nicht geht
 
@@ -77,6 +78,9 @@ dieses Buch: **im Freien nur unter Dach**, im Sommer **nicht an der Luft trockne
   Products Hazards and Controls Guidance*, Kap. 13; Wikipedia (de) „Botulismus“, „Rohwurst“, „Garum“,
   „Hausschlachtung“; Wikipedia (en) „Botulism“, „Clostridium botulinum“, „Rakfisk“, „Surströmming“,
   „Fermented sausage“ (Fassungen vom 28.11.2026).
+- **Lagerdauer (Kapitel 6):** Brigham Young University, Studien zu Hausvorräten (Kurzfassungen in BYU
+  ScholarsArchive, *An Approach to Longer-Term Food Storage* 2024, Lloyd u. a., *J. Food Sci.* 69 (8), 2004);
+  Science Museum Group; Hall 1979; National Museum of Civil War Medicine 2024 (Einzelheiten im Kapitel).
 
 **Rechte.** Der Text ist eigene Arbeit des Repos. Die Quellen werden als **Faktenquellen** genannt; aus den
 FAO-Schriften und dem Codex-Standard werden nur einzelne Zahlen zitiert, kein Text übernommen. Die DWD-Daten sind
@@ -91,7 +95,8 @@ frei nutzbar mit Quellenangabe. Wikipedia-Artikel wurden in den Fassungen vom 27
 | [3](03_fisch_island.md) | Fisch nach isländischer Art: Harðfiskur, Stockfisch, Saltfiskur; Räuchern |
 | [4](04_fleisch.md) | Fleisch: Pökeln, Kalträuchern, Hangikjöt, Trocknen nach Bündner Art |
 | [5](05_vergoren_glas.md) | Vergorener Fisch, Rohwurst, Wurst im Glas; Botulismus erkennen, messen, Temperaturen |
-| [6](06_einkaufsliste.md) | Einkaufsliste |
+| [6](06_lagerdauer.md) | Wie lange hält ein Vorrat? Studien über 10–34 Jahre (BYU), alte Konserven, Fazit |
+| [7](07_einkaufsliste.md) | Einkaufsliste |
 
 ---
 
