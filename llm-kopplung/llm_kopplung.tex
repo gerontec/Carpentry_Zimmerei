@@ -1,0 +1,340 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman,british]{babel}
+\usepackage{lmodern,microtype}
+\usepackage[margin=23mm]{geometry}
+\usepackage{enumitem}\setlist{itemsep=1pt,parsep=0pt,topsep=2pt}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Knowledge Transfer between Language Models / Wissensübergabe zwischen Sprachmodellen}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.25}
+
+\newcommand{\parthead}[3]{\begin{center}{\LARGE #1\par}\vspace{4pt}{\large #2\par}\vspace{6pt}#3\end{center}}
+% unique link targets although numbering restarts in the German part
+\newcommand{\langid}{en}
+\renewcommand{\theHsection}{\langid.\arabic{section}}
+\renewcommand{\theHsubsection}{\theHsection.\arabic{subsection}}
+\renewcommand{\theHequation}{\langid.\arabic{equation}}
+
+\begin{document}
+\parthead{Knowledge Transfer between Language Models}{Pointers, shared knowledge and the required message}{8 December 2026\\[2pt]\small (Deutsche Übersetzung ab Seite~\pageref{de})}
+
+\section*{Key message}
+A language model $X$ can hand knowledge to a model $Y$ very briefly if it refers to shared
+knowledge. The information is moved, not eliminated. Names and IDs work well as pointers,
+whereas vectors are mainly useful for searching. What $Y$ already knows should be measured,
+not assumed.
+
+\section{How far can knowledge be condensed?}
+\begin{itemize}
+\item \textbf{Text:} English carries about 1 to 1.5 bits per character, roughly 5:1 to 8:1
+  compared with 8-bit characters \cite{shannon51}.
+\item \textbf{Formulas and laws:} extremely dense. Four Maxwell equations replace volumes of observations.
+\item \textbf{References to shared knowledge:} the densest form, but only if sender and receiver
+  have the same library.
+\item \textbf{Unstructured facts} (names, numbers, measurements): hardly compressible.
+\end{itemize}
+If both sides have exactly the same language model, it can serve as the shared library.
+Predictable text can then be transmitted losslessly with fewer than 1~bit per character by
+arithmetic coding. The size of the model is not counted here.
+
+\section{Which pointers work?}
+\begin{tabularx}{\textwidth}{@{}P{31mm}LP{33mm}L@{}}
+\toprule
+Pointer & Does $Y$ understand it? & Size & Suited to\\
+\midrule
+Term & yes, if well covered in training & a few tokens & textbook knowledge\\
+ID, path or DOI with version & yes, with access to the store & in theory 20~bits for 1~million documents & own facts, measurements\\
+Embedding vector & only in the same vector space or with a translator & 4~KB for $1024\times$\,float32 & searching, not transmitting\\
+Internal states (KV cache) & in practice only with the same model, otherwise with a trained translator & usually much larger than the text & saves computing time rather than space\\
+\bottomrule
+\end{tabularx}
+
+A 4~KB vector corresponds to about 4000 characters of plain text, so for short passages it is
+often larger than the text itself. It is also lossy: the topic survives, but exact numbers, names
+and negations often do not.
+
+\section{Theoretical building blocks}
+There does not yet appear to be a unified theory of coupling language models. Taken together,
+however, several results go a long way.
+
+\textbf{Conditional entropy.} With shared knowledge $K$, only $H(W\mid K)$ bits are needed on average
+\cite{shannon48}. Slepian and Wolf showed that this rate is asymptotically achievable even if only the
+receiver has $K$, provided the joint statistics are known \cite{slepianwolf}.
+
+\textbf{Compression without a common prior.} Sender and receiver have expectations $P$ and $Q$ that
+differ by at most a factor $\alpha\ge 1$: $P(m)\le\alpha\,Q(m)$ and $Q(m)\le\alpha\,P(m)$ for all $m$.
+With shared randomness there is a scheme with expected length \cite{juba}
+\begin{equation}
+E|m| \;\le\; H(P) + 2\log_2\alpha + 2 .
+\end{equation}
+Differing prior knowledge therefore does not prevent communication, it costs extra bits.
+
+\textbf{Common ground.} It is not enough that both know something. Each must also know that the
+other knows it \cite{clark}.
+
+\textbf{Converging representations.} According to the \emph{Platonic Representation Hypothesis}, the
+internal representations of large models are converging \cite{huh}. This is a hypothesis, not a proof.
+Consistent with it, embedding spaces can be translated into one another without paired texts, though
+not losslessly \cite{vec2vec}.
+
+\section{How similar is the basic knowledge?}
+\begin{itemize}
+\item \textbf{Largely the same:} textbook knowledge, language, widely used programming languages.
+\item \textbf{Uncertain:} rare facts, anything after the training cutoff, details in small models.
+\item \textbf{Absent:} private data, except through a shared store.
+\end{itemize}
+
+\section{Formal model}
+The notation for one topic is:
+
+\begin{tabular}{@{}ll@{}}
+$W$ & what $Y$ should know, according to the original source\\
+$K_Y$ & what $Y$ already knows\\
+$z$ & pointer (term, or path with version)\\
+$A_Y(z)$ & answer of $Y$ when given only $z$\\
+$d$ & distance measure, e.g.\ share of wrong or missing key statements\\
+$\varepsilon$ & tolerated error
+\end{tabular}
+
+\subsection{Measuring the gap}
+\begin{equation}\label{eq:delta-en}
+\Delta = d\bigl(W,\,A_Y(z)\bigr)
+\end{equation}
+The comparison is with the source, not with the opinion of $X$. $\Delta$ is a practical
+measurement and not the same as $\log_2\alpha$.
+
+\subsection{Choosing the message}
+\begin{equation}
+m=\begin{cases} z, & \Delta\le\varepsilon\\ z+R, & \Delta>\varepsilon\end{cases}
+\qquad\text{with } R = W\setminus K_Y
+\end{equation}
+The remainder $R$ also contains corrections if $Y$ believes something false.
+
+\subsection{Lower bound}
+For lossless, uniquely decodable messages, the average satisfies
+\begin{equation}
+E|m| \;\ge\; H(W\mid K_Y) \;=\; H(W) - I(W;K_Y).
+\end{equation}
+In words: required message = total knowledge minus shared knowledge.
+
+\subsection{When does the pointer pay off?}
+With $q$ as the share of topics with $\Delta>\varepsilon$, test cost $T$ per topic and $n$ uses:
+\begin{equation}
+|z| + q\,|R| + \frac{T}{n} \;<\; |W|
+\end{equation}
+Assumed example in tokens: $|W|=1000$, $|z|=20$, $|R|=300$, $q=0.2$, $T=1500$.
+Then $80+1500/n<1000$, so $n>1.63$. The pointer pays off from the second use.
+
+\subsection{Same knowledge, same errors}
+Simplified to yes/no statements, $X$ and $Y$ are each wrong with probability $p$, and their errors
+have correlation $\rho$. Then
+\begin{align}
+P(\text{both wrong}) &= p^2+\rho\,p(1-p),\\
+P(\text{wrong}\mid\text{agreement}) &= \frac{p^2+\rho\,p(1-p)}{1-2p(1-p)(1-\rho)}.
+\end{align}
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Correlation $\rho$ (for $p=10\,\%$) & Remaining error despite agreement\\
+\midrule
+0 (independent) & 1.2\,\%\\
+0.8 & 8.5\,\%\\
+1 (same errors) & 10.0\,\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At $\rho=1$, agreement confirms nothing. That errors really are correlated has been measured: in one
+benchmark dataset, two models gave the same wrong answer in 60\,\% of the cases where both were
+wrong \cite{kim}. This is why equation~\eqref{eq:delta-en} uses the source $W$.
+
+\section{Practical procedure}
+\begin{enumerate}
+\item $Y$ receives only the pointer and explains the content in its own words.
+\item The answer is compared with the original source.
+\item If it is correct, the pointer is enough from then on. Otherwise the missing part is sent along.
+\end{enumerate}
+For the handover itself: refer to general knowledge by name only, pass own facts as a path with version
+and a one-sentence key statement, always write out critical numbers, and use vectors only to find
+things in the store.
+
+\section{Limits of the model}
+Equations (1) and (4) are results of information theory, and (6) and (7) follow from the stated
+assumptions. (2), (3) and (5) are our own formalisation. $H$ and $I$ can hardly be computed directly for
+real knowledge. What can be measured are $\Delta$, $q$ and the token counts, and $\rho$ can be estimated
+with a set of questions with known answers.
+
+\clearpage
+\selectlanguage{ngerman}
+\renewcommand{\langid}{de}
+\setcounter{section}{0}\setcounter{equation}{0}
+\phantomsection\label{de}
+\parthead{Wissensübergabe zwischen Sprachmodellen}{Zeiger, gemeinsames Wissen und die nötige Nachricht}{8. Dezember 2026\\[2pt]\small (Übersetzung der englischen Fassung)}
+
+\section*{Kernaussage}
+Ein Sprachmodell $X$ kann Wissen sehr kurz an ein Modell $Y$ übergeben, wenn es auf
+gemeinsames Wissen verweist. Die Information wird dabei verschoben, nicht beseitigt.
+Als Zeiger eignen sich Namen und IDs, Vektoren dagegen vor allem zum Suchen.
+Was $Y$ schon weiß, sollte gemessen und nicht angenommen werden.
+
+\section{Wie weit lässt sich Wissen verdichten?}
+\begin{itemize}
+\item \textbf{Text:} Englisch hat etwa 1 bis 1,5 Bit pro Zeichen, gegenüber 8-Bit-Zeichen
+  also rund 5:1 bis 8:1 \cite{shannon51}.
+\item \textbf{Formeln und Gesetze:} extrem dicht. Vier Maxwell-Gleichungen ersetzen Bände an Beobachtungen.
+\item \textbf{Verweise auf gemeinsames Wissen:} am dichtesten, aber nur, wenn Sender und
+  Empfänger dieselbe Bibliothek haben.
+\item \textbf{Fakten ohne Struktur} (Namen, Zahlen, Messwerte): kaum verdichtbar.
+\end{itemize}
+Haben beide Seiten exakt dasselbe Sprachmodell, kann es als gemeinsame Bibliothek dienen.
+Vorhersagbarer Text lässt sich dann per arithmetischer Kodierung auch mit weniger als
+1~Bit pro Zeichen verlustfrei übertragen. Die Modellgröße zählt dabei nicht mit.
+
+\section{Welche Zeiger taugen?}
+\begin{tabularx}{\textwidth}{@{}P{31mm}LP{33mm}L@{}}
+\toprule
+Zeiger & Versteht $Y$ ihn? & Größe & Eignung\\
+\midrule
+Begriff & ja, wenn im Training gut abgedeckt & wenige Token & Lehrbuchwissen\\
+ID, Pfad oder DOI mit Version & ja, bei Zugriff auf den Speicher & theoretisch 20~Bit für 1~Mio.\ Dokumente & eigene Fakten, Messwerte\\
+Embedding-Vektor & nur im selben Vektorraum oder mit Übersetzer & 4~KB bei $1024\times$\,float32 & Suchen, nicht Übertragen\\
+Interne Zustände (KV-Cache) & praktisch nur bei gleichem Modell, sonst mit trainiertem Übersetzer & meist viel größer als der Text & spart eher Rechenzeit als Platz\\
+\bottomrule
+\end{tabularx}
+
+Ein Vektor von 4~KB entspricht etwa 4000 Zeichen Klartext und ist bei kurzen Textstücken oft
+größer als der Text selbst. Außerdem ist er verlustbehaftet: Das Thema bleibt erhalten,
+genaue Zahlen, Namen und Verneinungen oft nicht.
+
+\section{Theoretische Bausteine}
+Eine geschlossene Theorie der Kopplung von Sprachmodellen scheint es bisher nicht zu geben.
+Mehrere Ergebnisse tragen aber zusammen weit.
+
+\textbf{Bedingte Entropie.} Mit gemeinsamem Wissen $K$ sind im Mittel nur $H(W\mid K)$ Bit nötig
+\cite{shannon48}. Nach Slepian und Wolf ist diese Rate asymptotisch auch dann erreichbar, wenn nur
+der Empfänger $K$ besitzt, sofern die gemeinsame Statistik bekannt ist \cite{slepianwolf}.
+
+\textbf{Kompression ohne gemeinsamen Prior.} Sender und Empfänger haben Erwartungen $P$ und $Q$, die
+sich höchstens um den Faktor $\alpha\ge 1$ unterscheiden: $P(m)\le\alpha\,Q(m)$ und
+$Q(m)\le\alpha\,P(m)$ für alle $m$. Mit gemeinsamem Zufall gibt es ein Verfahren mit der mittleren
+Länge \cite{juba}
+\begin{equation}
+E|m| \;\le\; H(P) + 2\log_2\alpha + 2 .
+\end{equation}
+Abweichendes Vorwissen verhindert die Verständigung also nicht, es kostet Zusatzbits.
+
+\textbf{Common Ground.} Es reicht nicht, dass beide etwas wissen. Sie müssen auch voneinander
+wissen, dass sie es wissen \cite{clark}.
+
+\textbf{Annäherung der Darstellungen.} Nach der \emph{Platonic Representation Hypothesis} nähern sich
+die inneren Darstellungen großer Modelle einander an \cite{huh}. Das ist eine Hypothese, kein Beweis.
+Dazu passt, dass sich Embedding-Räume ohne Textpaare ineinander übersetzen lassen, allerdings
+nicht verlustfrei \cite{vec2vec}.
+
+\section{Wie gleich ist das Grundwissen?}
+\begin{itemize}
+\item \textbf{Weitgehend gleich:} Lehrbuchwissen, Sprache, verbreitete Programmiersprachen.
+\item \textbf{Unsicher:} seltene Fakten, Neues nach dem Trainingsstichtag, Details bei kleinen Modellen.
+\item \textbf{Nicht vorhanden:} private Daten, außer über einen gemeinsamen Speicher.
+\end{itemize}
+
+\section{Formales Modell}
+Für ein Thema gelten folgende Bezeichnungen:
+
+\begin{tabular}{@{}ll@{}}
+$W$ & was $Y$ wissen soll, laut Originalquelle\\
+$K_Y$ & was $Y$ schon weiß\\
+$z$ & Zeiger (Begriff oder Pfad mit Version)\\
+$A_Y(z)$ & Antwort von $Y$, wenn es nur $z$ bekommt\\
+$d$ & Abstandsmaß, z.\,B.\ Anteil falscher oder fehlender Kernaussagen\\
+$\varepsilon$ & zulässiger Fehler
+\end{tabular}
+
+\subsection{Abweichung messen}
+\begin{equation}\label{eq:delta}
+\Delta = d\bigl(W,\,A_Y(z)\bigr)
+\end{equation}
+Verglichen wird mit der Quelle, nicht mit der Meinung von $X$. $\Delta$ ist ein praktischer
+Messwert und nicht dasselbe wie $\log_2\alpha$.
+
+\subsection{Nachricht wählen}
+\begin{equation}
+m=\begin{cases} z, & \Delta\le\varepsilon\\ z+R, & \Delta>\varepsilon\end{cases}
+\qquad\text{mit } R = W\setminus K_Y
+\end{equation}
+Der Rest $R$ enthält auch Korrekturen, falls $Y$ etwas Falsches annimmt.
+
+\subsection{Untere Grenze}
+Für verlustfreie, eindeutig dekodierbare Nachrichten gilt im Mittel
+\begin{equation}
+E|m| \;\ge\; H(W\mid K_Y) \;=\; H(W) - I(W;K_Y).
+\end{equation}
+In Worten: nötige Nachricht = gesamtes Wissen minus gemeinsames Wissen.
+
+\subsection{Wann lohnt sich der Zeiger?}
+Mit $q$ als Anteil der Themen mit $\Delta>\varepsilon$, Testkosten $T$ je Thema und $n$ Nutzungen:
+\begin{equation}
+|z| + q\,|R| + \frac{T}{n} \;<\; |W|
+\end{equation}
+Angenommenes Beispiel in Token: $|W|=1000$, $|z|=20$, $|R|=300$, $q=0{,}2$, $T=1500$.
+Dann ist $80+1500/n<1000$, also $n>1{,}63$. Der Zeiger lohnt sich ab der zweiten Nutzung.
+
+\subsection{Gleiches Wissen, gleiche Fehler}
+Vereinfacht auf Ja/Nein-Aussagen irren $X$ und $Y$ jeweils mit Wahrscheinlichkeit $p$, und ihre
+Fehler korrelieren mit $\rho$. Dann gilt
+\begin{align}
+P(\text{beide falsch}) &= p^2+\rho\,p(1-p),\\
+P(\text{falsch}\mid\text{einig}) &= \frac{p^2+\rho\,p(1-p)}{1-2p(1-p)(1-\rho)}.
+\end{align}
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Korrelation $\rho$ (bei $p=10\,\%$) & Restfehler trotz Einigkeit\\
+\midrule
+0 (unabhängig) & 1,2\,\%\\
+0,8 & 8,5\,\%\\
+1 (gleiche Fehler) & 10,0\,\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Bei $\rho=1$ bringt Zustimmung keinerlei Bestätigung. Dass Fehler tatsächlich korrelieren, ist
+gemessen: In einem Benchmark-Datensatz gaben zwei Modelle in 60\,\% der Fälle, in denen beide
+irrten, dieselbe falsche Antwort \cite{kim}. Deshalb steht in
+Gleichung~\eqref{eq:delta} die Quelle $W$.
+
+\section{Praktisches Vorgehen}
+\begin{enumerate}
+\item $Y$ bekommt nur den Zeiger und erklärt den Inhalt in eigenen Worten.
+\item Die Antwort wird mit der Originalquelle verglichen.
+\item Stimmt sie, genügt künftig der Zeiger. Sonst wird das Fehlende mitgeschickt.
+\end{enumerate}
+Für die Übergabe selbst gilt: Allgemeinwissen nur beim Namen nennen, eigene Fakten als Pfad mit
+Version und einem Satz Kernaussage übergeben, kritische Zahlen immer ausschreiben und Vektoren
+nur zum Finden im Speicher verwenden.
+
+\section{Grenzen des Modells}
+Die Gleichungen (1) und (4) sind Ergebnisse der Informationstheorie, (6) und (7) folgen aus den
+genannten Annahmen. (2), (3) und (5) sind eine eigene Formalisierung. $H$ und $I$ lassen sich für
+echtes Wissen kaum direkt berechnen. Messbar sind $\Delta$, $q$ und die Tokenzahlen, und $\rho$
+lässt sich mit einem Fragenkatalog mit bekannten Antworten schätzen.
+
+\renewcommand{\refname}{References / Literatur}
+\begin{thebibliography}{9}\raggedright\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\bibitem{shannon48} C.~E. Shannon: \emph{A Mathematical Theory of Communication}. Bell System Technical Journal 27, 379--423, 623--656, 1948.
+\bibitem{shannon51} C.~E. Shannon: \emph{Prediction and Entropy of Printed English}. Bell System Technical Journal 30(1), 50--64, 1951.
+\bibitem{slepianwolf} D. Slepian, J.~K. Wolf: \emph{Noiseless Coding of Correlated Information Sources}. IEEE Transactions on Information Theory 19(4), 471--480, 1973.
+\bibitem{juba} B. Juba, A.~T. Kalai, S. Khanna, M. Sudan: \emph{Compression without a Common Prior: An Information-Theoretic Justification for Ambiguity in Language}. ICS 2011, 79--86.
+\bibitem{clark} H.~H. Clark, S.~E. Brennan: \emph{Grounding in Communication}. In: Perspectives on Socially Shared Cognition, 127--149, 1991.
+\bibitem{huh} M. Huh, B. Cheung, T. Wang, P. Isola: \emph{Position: The Platonic Representation Hypothesis}. ICML 2024, PMLR 235, 20617--20642. arXiv:2405.07987.
+\bibitem{vec2vec} R. Jha, C. Zhang, V. Shmatikov, J.~X. Morris: \emph{Harnessing the Universal Geometry of Embeddings}. 2025. arXiv:2505.12540.
+\bibitem{kim} E. Kim, A. Garg, K. Peng, N. Garg: \emph{Correlated Errors in Large Language Models}. ICML 2025, PMLR 267, 30038--30066. arXiv:2506.07962.
+\end{thebibliography}
+\end{document}

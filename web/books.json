@@ -911,6 +911,19 @@
           "scan": []
         }
       ]
+    },
+    {
+      "id": "llm-kopplung",
+      "year": 2026,
+      "title": {
+        "de": "Wissensübergabe zwischen Sprachmodellen",
+        "en": "Knowledge Transfer between Language Models"
+      },
+      "orig": "Knowledge Transfer between Language Models",
+      "publisher": "heissa.de",
+      "archive": "",
+      "pdf_only": true,
+      "chapters": []
     }
   ]
 }
