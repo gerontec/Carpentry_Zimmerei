@@ -9,7 +9,7 @@ Forces Medical Handbook**, 1. März 1982. Quelle:
 > mussten. Es ist **keine Anleitung für Laien**. Viele Dosierungen, Mittel und Verfahren sind heute überholt,
 > manche gelten als schädlich; wo uns das bekannt ist, steht im Text eine markierte **Anmerkung (Repo)**.
 > Diese Anmerkungen ersetzen keine aktuelle Ausbildung und keine Leitlinie. Verschreibungspflichtige Mittel
-> und Betäubungsmittel (z. B. Morphin, Ketamin) dürfen in Deutschland nur Ärzte verordnen und anwenden.
+> und Betäubungsmittel (z. B. Morphin, Barbiturate) dürfen in Deutschland nur Ärzte verordnen und anwenden.
 > **Im Notfall immer zuerst Notruf 112**, auch im Gebirge (Bergwacht) – fast überall in Mitteleuropa ist
 > ein Krankenhaus in ein bis zwei Stunden erreichbar, und das ist fast immer besser als jede Feldbehandlung.
 
@@ -32,18 +32,19 @@ Um möglichst wenig Seiten zu brauchen, verwenden wir durchgehend die üblichen 
 
 Das Handbuch hat 22 Kapitel und 7 Anhänge (rund 420 Seiten), von der Anatomie über Tropenkrankheiten bis zur
 Tiermedizin. Übersetzt werden hier die Kapitel für die **Nothilfe ohne Krankenhaus in der Nähe**:
-Schlangenbiss, offener Bruch, Notamputation mit einfachen Betäubungsmitteln, Schock, Sterilisieren im Feld
+Schlangenbiss, offener Bruch, Notamputation mit einfachen Betäubungsmitteln (Nervenblockade, Äther-Tropfnarkose), Schock, Sterilisieren im Feld
 und „primitive“ Behelfsmittel.
 
 | Kapitel | Inhalt | Stand |
 |---|---|---|
-| [9](09_orthopaedie.md) | Orthopädie: Brüche, offene Brüche, Verrenkungen, Schienen, Zug | folgt |
+| [9](09_orthopaedie.md) | Orthopädie: Brüche, offener Bruch, Wirbelsäule, Kopfverletzungen, Verrenkungen | übersetzt |
 | [12](12_bisse.md) | Bisse und Stiche: Schlangen, Insekten, Spinnen, Skorpione, Tiere (Tollwut) | übersetzt |
-| [15](15_schock.md) | Schock | folgt |
-| [16](16_kriegschirurgie.md) | Notfallchirurgie im Krieg: Wundversorgung, Débridement, Amputation | folgt |
-| [17](17_anaesthesie.md) | Anästhesie: Örtliche Betäubung, Nervenblockaden, Ketamin, Äther | folgt |
-| [22](22_primitive_medizin.md) | Primitive Medizin: Behelfsmittel, Madentherapie | folgt |
-| [F](f_sterilisation.md) | Anhang F: Sterilisieren und Desinfizieren im Feld | folgt |
+| [15](15_schock.md) | Schock | übersetzt |
+| [16](16_kriegschirurgie.md) | Notfallchirurgie im Krieg: Wundversorgung, Débridement, Gefäßnaht, Amputation, Brust- und Bauchwunden | übersetzt |
+| [17](17_anaesthesie.md) | Anästhesie: örtliche Betäubung, Nervenblockaden an Arm und Hand, Äther-Tropfnarkose, Pentothal, Narkosestadien | übersetzt |
+| [22](22_primitive_medizin.md) | Primitive Medizin: Behelfsmittel, Madentherapie | übersetzt |
+| [F](f_sterilisation.md) | Anhang F: Sterilisieren und Desinfizieren im Feld (Schnellkochtopf, Backofen, Alkohol, Auskochen) | übersetzt |
+| [23](x_feldapotheke.md) | *Vom Repo verfasst:* Feldapotheke – chemische Grund- und Ausgangsstoffe (Trinklösung, Spüllösungen, Händedesinfektion, Trinkwasser, Weidenrinde) | verfasst |
 
 **Arzneimittel.** Die Handelsnamen des Originals bleiben stehen, der deutsche Wirkstoffname folgt in
 Klammern, z. B. Demerol (Pethidin), Benadryl (Diphenhydramin), Robaxin (Methocarbamol). Dosierungen stehen

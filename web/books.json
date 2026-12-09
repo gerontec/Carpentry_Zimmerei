@@ -858,6 +858,17 @@
      ]
     },
     {
+     "file": "09_orthopaedie",
+     "title": {
+      "de": "Kap. 9 – Orthopädie (Brüche, offener Bruch, Wirbelsäule, Kopf)",
+      "en": "Ch. 9 – Orthopedics"
+     },
+     "scan": [
+      190,
+      201
+     ]
+    },
+    {
      "file": "12_bisse",
      "title": {
       "de": "Kap. 12 – Bisse und Stiche (Schlangen, Insekten, Tiere)",
@@ -868,6 +879,72 @@
       225,
       227,
       232
+     ]
+    },
+    {
+     "file": "15_schock",
+     "title": {
+      "de": "Kap. 15 – Schock",
+      "en": "Ch. 15 – Shock"
+     },
+     "scan": [
+      264,
+      266
+     ]
+    },
+    {
+     "file": "16_kriegschirurgie",
+     "title": {
+      "de": "Kap. 16 – Notfallchirurgie im Krieg (Débridement, Amputation)",
+      "en": "Ch. 16 – Emergency War Surgery"
+     },
+     "scan": [
+      268,
+      277
+     ]
+    },
+    {
+     "file": "17_anaesthesie",
+     "title": {
+      "de": "Kap. 17 – Anästhesie (Nervenblockaden, Äther-Tropfnarkose)",
+      "en": "Ch. 17 – Anesthesia"
+     },
+     "scan": [
+      278,
+      297
+     ]
+    },
+    {
+     "file": "22_primitive_medizin",
+     "title": {
+      "de": "Kap. 22 – Primitive Medizin (Behelfsmittel, Madentherapie)",
+      "en": "Ch. 22 – Primitive Medicine"
+     },
+     "scan": [
+      352,
+      355
+     ]
+    },
+    {
+     "file": "f_sterilisation",
+     "title": {
+      "de": "Anhang F – Sterilisieren und Desinfizieren im Feld",
+      "en": "App. F – Field Sterilization and Disinfection"
+     },
+     "scan": [
+      410,
+      415
+     ]
+    },
+    {
+     "file": "x_feldapotheke",
+     "title": {
+      "de": "Kap. 23 – Feldapotheke: chemische Grund- und Ausgangsstoffe (vom Repo)",
+      "en": "Ch. 23 – Field pharmacy (written for this repo, no scan)"
+     },
+     "scan": [
+      2,
+      2
      ]
     }
    ]
