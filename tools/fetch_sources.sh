@@ -17,6 +17,7 @@ get TM5-297 TM5-297 .pdf _djvu.txt _abbyy.gz
 get GermanMethodsOfWarfareInTheLibyanDesert GermanMethodsOfWarfareInTheLibyanDesert .pdf _djvu.txt _abbyy.gz
 get aerialorwirerope00wallrich ropeways1911 .pdf _djvu.txt _abbyy.gz
 get practicalmethods00ogdeuoft ogden1912 .pdf _djvu.txt _abbyy.gz
+get ST_31-91B_Special_Forces_Medical_Handbook st31-91b .pdf _djvu.txt _abbyy.gz
 get FM8-40 fm8-40 .pdf _djvu.txt _abbyy.gz
 getf() {  # getf <archive id> <local dir> <remote file name> <local file name>
     mkdir -p "sources/$2"
@@ -39,3 +40,6 @@ render GermanMethodsOfWarfareInTheLibyanDesert GermanMethodsOfWarfareInTheLibyan
 render ropeways1911 aerialorwirerope00wallrich 300
 render fm5-125 fm5-125 300
 render ogden1912 practicalmethods00ogdeuoft 300
+# ST 31-91B: two book pages per scan -> single pages h-NNN.png (index map: ABBYY page-number positions)
+render st31-91b ST_31-91B_Special_Forces_Medical_Handbook 100
+[ -n "$(ls sources/st31-91b/pages/h-* 2>/dev/null)" ] || python3 tools/split_spreads.py sources/st31-91b/pages

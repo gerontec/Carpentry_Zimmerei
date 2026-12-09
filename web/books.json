@@ -1,929 +1,970 @@
 {
-  "works": [
+ "works": [
+  {
+   "id": "tm5-460",
+   "year": 1960,
+   "title": {
+    "de": "Zimmerei und Hochbau",
+    "en": "Carpentry and Building Construction"
+   },
+   "orig": "TM 5-460",
+   "publisher": "Department of the Army",
+   "archive": "armytechnicalman003487mbp",
+   "scan": {
+    "dir": "tm5-460/armytechnicalman003487mbp_tif",
+    "pattern": "armytechnicalman003487mbp_%04d.tif"
+   },
+   "chapters": [
     {
-      "id": "tm5-460",
-      "year": 1960,
-      "title": {
-        "de": "Zimmerei und Hochbau",
-        "en": "Carpentry and Building Construction"
-      },
-      "orig": "TM 5-460",
-      "publisher": "Department of the Army",
-      "archive": "armytechnicalman003487mbp",
-      "scan": {
-        "dir": "tm5-460/armytechnicalman003487mbp_tif",
-        "pattern": "armytechnicalman003487mbp_%04d.tif"
-      },
-      "chapters": [
-        {
-          "file": "01_einfuehrung",
-          "title": {
-            "de": "1 – Einführung, Inhalt",
-            "en": "1 – Introduction"
-          },
-          "scan": [
-            5,
-            5
-          ]
-        },
-        {
-          "file": "02_bauholz",
-          "title": {
-            "de": "2 – Bauholz: Maße, Güteklassen, Brettfuß",
-            "en": "2 – Lumber"
-          },
-          "scan": [
-            6,
-            13
-          ]
-        },
-        {
-          "file": "03_holzverbindungen",
-          "title": {
-            "de": "Kap. 3 – Holzverbindungen, Stöße, Verbindungsmittel",
-            "en": "Ch. 3 – Joints, Splices, and Methods of Fastening"
-          },
-          "scan": [
-            14,
-            38
-          ]
-        },
-        {
-          "file": "04_abstecken_und_fundamente",
-          "title": {
-            "de": "4 – Abstecken und Fundamente",
-            "en": "4 – Layout and Foundations"
-          },
-          "scan": [
-            39,
-            56
-          ]
-        },
-        {
-          "file": "05_rahmenbau",
-          "title": {
-            "de": "5 I–II – Rahmenbau: Schwellen, Unterzüge, Balken",
-            "en": "5 I–II – Framing: Sills, Girders, Joists"
-          },
-          "scan": [
-            57,
-            72
-          ]
-        },
-        {
-          "file": "05b_waende",
-          "title": {
-            "de": "5 III – Wände",
-            "en": "5 III – Walls"
-          },
-          "scan": [
-            72,
-            85
-          ]
-        },
-        {
-          "file": "05c_dach",
-          "title": {
-            "de": "5 IV – Decke und Dach, Sparren, Binder",
-            "en": "5 IV – Ceiling and Roof"
-          },
-          "scan": [
-            85,
-            108
-          ]
-        },
-        {
-          "file": "05d_oeffnungen",
-          "title": {
-            "de": "5 V – Öffnungen, Fenster, Türen, Treppen",
-            "en": "5 V – Openings"
-          },
-          "scan": [
-            108,
-            132
-          ]
-        },
-        {
-          "file": "06_bekleidungen",
-          "title": {
-            "de": "Kap. 6 – Bekleidungen: Böden, Wände, Decken, Dach",
-            "en": "Ch. 6 – Coverings"
-          },
-          "scan": [
-            133,
-            150
-          ]
-        },
-        {
-          "file": "07_ausbau",
-          "title": {
-            "de": "Kap. 7 – Ausbau: Türen, Fenster, Fliegengitter",
-            "en": "Ch. 7 – Accessories"
-          },
-          "scan": [
-            151,
-            170
-          ]
-        },
-        {
-          "file": "08_aufrichten",
-          "title": {
-            "de": "Kap. 8 – Aufrichten von Holzrahmenbauten",
-            "en": "Ch. 8 – Methods of Frame Construction"
-          },
-          "scan": [
-            171,
-            175
-          ]
-        },
-        {
-          "file": "09_anhang",
-          "title": {
-            "de": "Anhang – Abkürzungen, Symbole, Anstriche, Arbeitswerte",
-            "en": "Appendices I–IV"
-          },
-          "scan": [
-            176,
-            186
-          ]
-        }
-      ]
+     "file": "01_einfuehrung",
+     "title": {
+      "de": "1 – Einführung, Inhalt",
+      "en": "1 – Introduction"
+     },
+     "scan": [
+      5,
+      5
+     ]
     },
     {
-      "id": "winter1943",
-      "year": 1943,
-      "title": {
-        "de": "Taschenbuch für den Winterkrieg (Rückübersetzung)",
-        "en": "German Winter Warfare"
-      },
-      "orig": "MIS Special Series No. 18",
-      "publisher": "War Department, Military Intelligence Service",
-      "archive": "GermanWinterWarfare1943",
-      "scan": {
-        "dir": "winter1943/pages",
-        "pattern": "wp-%03d.png"
-      },
-      "chapters": [
-        {
-          "file": "00_vorwort",
-          "title": {
-            "de": "Vorbemerkung, Vorwort, Inhalt",
-            "en": "Preface and Foreword"
-          },
-          "scan": [
-            4,
-            5,
-            8,
-            10
-          ]
-        },
-        {
-          "file": "01_winter_schlamm_tauwetter",
-          "title": {
-            "de": "I – Winter, Schlamm und Tauwetter",
-            "en": "I – Winter, Mud, and Thaw"
-          },
-          "scan": [
-            22,
-            36
-          ]
-        },
-        {
-          "file": "02_marsch_und_orientierung",
-          "title": {
-            "de": "II – Märsche und Orientierung",
-            "en": "II – Marches and Orientation"
-          },
-          "scan": [
-            37,
-            48
-          ]
-        },
-        {
-          "file": "03_wege",
-          "title": {
-            "de": "III – Wege, Schneezäune, Eisübergänge",
-            "en": "III – Roads"
-          },
-          "scan": [
-            49,
-            73
-          ]
-        },
-        {
-          "file": "04_bahntransport",
-          "title": {
-            "de": "IV – Bahntransporte",
-            "en": "IV – Railroad Movements"
-          },
-          "scan": [
-            74,
-            77
-          ]
-        },
-        {
-          "file": "05_biwak_und_unterkuenfte",
-          "title": {
-            "de": "V – Biwak und Unterkünfte (Schneehöhle, Iglu, Finnenzelt)",
-            "en": "V – Winter Bivouacs and Shelter"
-          },
-          "scan": [
-            78,
-            114
-          ]
-        },
-        {
-          "file": "06_winterstellungen",
-          "title": {
-            "de": "VI – Bau von Winterstellungen, Sandeis",
-            "en": "VI – Construction of Winter Positions"
-          },
-          "scan": [
-            115,
-            125
-          ]
-        },
-        {
-          "file": "07_heizung_und_kohlenmeiler",
-          "title": {
-            "de": "VII – Heizung, gemauerter Ofen, Kohlenmeiler",
-            "en": "VII – Heating Facilities"
-          },
-          "scan": [
-            126,
-            135
-          ]
-        },
-        {
-          "file": "08_tarnung",
-          "title": {
-            "de": "VIII – Tarnung und Kennzeichnung",
-            "en": "VIII – Camouflage, Concealment, and Identification"
-          },
-          "scan": [
-            136,
-            147
-          ]
-        },
-        {
-          "file": "09_kaelteschutz",
-          "title": {
-            "de": "IX – Schutz gegen Kälte, Schnee und Tauwetter",
-            "en": "IX – Protection against Cold, Snow, and Thaw"
-          },
-          "scan": [
-            148,
-            157
-          ]
-        },
-        {
-          "file": "10_verpflegung",
-          "title": {
-            "de": "X – Verpflegung, Notnahrung aus dem Wald",
-            "en": "X – Rations in Winter"
-          },
-          "scan": [
-            158,
-            164
-          ]
-        },
-        {
-          "file": "11_gesundheit_und_sauna",
-          "title": {
-            "de": "XI – Gesundheitspflege, Sauna im Blockbau",
-            "en": "XI – Winter Health Measures"
-          },
-          "scan": [
-            165,
-            169
-          ]
-        },
-        {
-          "file": "12_verwundetentransport",
-          "title": {
-            "de": "XII – Verwundetentransport",
-            "en": "XII – Evacuation of Wounded"
-          },
-          "scan": [
-            170,
-            174
-          ]
-        },
-        {
-          "file": "13_waffen_und_geraet",
-          "title": {
-            "de": "XIII – Pflege von Waffen und Gerät (gekürzt)",
-            "en": "XIII – Care and Use of Weapons and Equipment"
-          },
-          "scan": [
-            175,
-            199
-          ]
-        },
-        {
-          "file": "14_nachrichtengeraet",
-          "title": {
-            "de": "XIV – Nachrichtenverbindungen, Batterien, Leitungen",
-            "en": "XIV – Signal Communication"
-          },
-          "scan": [
-            200,
-            212
-          ]
-        },
-        {
-          "file": "15_ski_und_schlitten",
-          "title": {
-            "de": "XV – Skier, Schneeschuhe, Akja, Schlitten",
-            "en": "XV – Skis, Snowshoes, and Snow Vehicles"
-          },
-          "scan": [
-            213,
-            235
-          ]
-        }
-      ]
+     "file": "02_bauholz",
+     "title": {
+      "de": "2 – Bauholz: Maße, Güteklassen, Brettfuß",
+      "en": "2 – Lumber"
+     },
+     "scan": [
+      6,
+      13
+     ]
     },
     {
-      "id": "tm5-296",
-      "year": 1944,
-      "title": {
-        "de": "Grundwasser für die Truppe",
-        "en": "Ground Water Supply for Military Operations"
-      },
-      "orig": "TM 5-296",
-      "publisher": "War Department",
-      "archive": "TM5-296",
-      "scan": {
-        "dir": "TM5-296/pages",
-        "pattern": "p-%02d.png"
-      },
-      "chapters": [
-        {
-          "file": "04_grundwasser_wueste",
-          "title": {
-            "de": "Kap. 4 – Grundwasser in der Wüste, Zeigerpflanzen",
-            "en": "Ch. 4 – Desert Ground Water"
-          },
-          "scan": [
-            47,
-            56
-          ]
-        },
-        {
-          "file": "05_quellen",
-          "title": {
-            "de": "Kap. 5 – Quellen und Quellfassung",
-            "en": "Ch. 5 – Springs"
-          },
-          "scan": [
-            57,
-            63
-          ]
-        },
-        {
-          "file": "07_wassererkundung",
-          "title": {
-            "de": "Kap. 7 – Grundwassererkundung im Gelände",
-            "en": "Ch. 7 – Ground-Water Reconnaissance"
-          },
-          "scan": [
-            70,
-            80
-          ]
-        }
-      ]
+     "file": "03_holzverbindungen",
+     "title": {
+      "de": "Kap. 3 – Holzverbindungen, Stöße, Verbindungsmittel",
+      "en": "Ch. 3 – Joints, Splices, and Methods of Fastening"
+     },
+     "scan": [
+      14,
+      38
+     ]
     },
     {
-      "id": "tm5-297",
-      "year": 1943,
-      "title": {
-        "de": "Brunnenbau",
-        "en": "Well Drilling"
-      },
-      "orig": "TM 5-297",
-      "publisher": "War Department",
-      "archive": "TM5-297",
-      "scan": {
-        "dir": "TM5-297/pages",
-        "pattern": "p-%03d.png"
-      },
-      "chapters": [
-        {
-          "file": "02_gegrabene_brunnen",
-          "title": {
-            "de": "Kap. 1–2 – Brunnenarten, gegrabene Brunnen",
-            "en": "Ch. 1–2 – Introduction, Dug Wells"
-          },
-          "scan": [
-            7,
-            15
-          ]
-        },
-        {
-          "file": "03_gebohrte_und_gespuelte_brunnen",
-          "title": {
-            "de": "Kap. 3–4 – Gebohrte und gespülte Brunnen",
-            "en": "Ch. 3–4 – Bored Wells, Jetting Method"
-          },
-          "scan": [
-            16,
-            29
-          ]
-        },
-        {
-          "file": "05_geschlagene_brunnen",
-          "title": {
-            "de": "Kap. 5 – Rammbrunnen",
-            "en": "Ch. 5 – Driven Wells"
-          },
-          "scan": [
-            30,
-            42
-          ]
-        }
-      ]
+     "file": "04_abstecken_und_fundamente",
+     "title": {
+      "de": "4 – Abstecken und Fundamente",
+      "en": "4 – Layout and Foundations"
+     },
+     "scan": [
+      39,
+      56
+     ]
     },
     {
-      "id": "libyan1942",
-      "year": 1942,
-      "title": {
-        "de": "Deutsche Kampfweise in der Libyschen Wüste (Übersetzung)",
-        "en": "German Methods of Warfare in the Libyan Desert"
-      },
-      "orig": "MIS Information Bulletin No. 20",
-      "publisher": "Military Intelligence Service",
-      "archive": "GermanMethodsOfWarfareInTheLibyanDesert",
-      "chapters": [
-        {
-          "file": "00_vorbemerkung",
-          "title": {
-            "de": "Vorbemerkung, Hinweis, Inhalt",
-            "en": "Notice"
-          },
-          "scan": [
-            1,
-            3
-          ]
-        },
-        {
-          "file": "01_deutsche_kampfweise",
-          "title": {
-            "de": "I – Deutsche Kampfweise",
-            "en": "I – German Methods"
-          },
-          "scan": [
-            4,
-            9
-          ]
-        },
-        {
-          "file": "02_panzertaktik",
-          "title": {
-            "de": "II – Deutsche Panzertaktik",
-            "en": "II – German Tank Tactics"
-          },
-          "scan": [
-            10,
-            14
-          ]
-        },
-        {
-          "file": "03_verteidigungsstellung",
-          "title": {
-            "de": "III – Aufbau einer Verteidigungsstellung",
-            "en": "III – Organization of a German Defensive Position"
-          },
-          "scan": [
-            15,
-            18
-          ]
-        },
-        {
-          "file": "04_lehren_aus_libyen",
-          "title": {
-            "de": "IV – Lehren aus Libyen (Fahrzeuge, Waffen, Taktik)",
-            "en": "IV – Lessons from Libya"
-          },
-          "scan": [
-            19,
-            24
-          ]
-        },
-        {
-          "file": "05_abwehrschlacht_sollum",
-          "title": {
-            "de": "V – Abwehrschlacht bei Sollum 1941",
-            "en": "V – Defensive Action at Salum, June 1941"
-          },
-          "scan": [
-            25,
-            29
-          ]
-        },
-        {
-          "file": "06_feldbefestigungen",
-          "title": {
-            "de": "VI – Feldbefestigungen in der Wüste",
-            "en": "VI – German Desert Ground Defenses"
-          },
-          "scan": [
-            30,
-            31
-          ]
-        },
-        {
-          "file": "07_organisation_der_verteidigung",
-          "title": {
-            "de": "VII – Organisation der Verteidigung",
-            "en": "VII – Organization of Defense"
-          },
-          "scan": [
-            32,
-            36
-          ]
-        },
-        {
-          "file": "08_minen",
-          "title": {
-            "de": "VIII – Deutsche Minen (Zusammenfassung)",
-            "en": "VIII – German Mines"
-          },
-          "scan": [
-            37,
-            50
-          ]
-        }
-      ],
-      "scan": {
-        "dir": "GermanMethodsOfWarfareInTheLibyanDesert/pages",
-        "pattern": "p-%02d.png"
-      }
+     "file": "05_rahmenbau",
+     "title": {
+      "de": "5 I–II – Rahmenbau: Schwellen, Unterzüge, Balken",
+      "en": "5 I–II – Framing: Sills, Girders, Joists"
+     },
+     "scan": [
+      57,
+      72
+     ]
     },
     {
-      "id": "ropeways1911",
-      "year": 1911,
-      "title": {
-        "de": "Luft- oder Drahtseilbahnen: Bau und Betrieb (Übersetzung)",
-        "en": "Aerial or Wire Rope-Ways: Their Construction and Management"
-      },
-      "orig": "A. J. Wallis-Tayler, 2nd ed.",
-      "publisher": "Crosby Lockwood and Son, London",
-      "archive": "aerialorwirerope00wallrich",
-      "scan": {
-        "dir": "ropeways1911/pages",
-        "pattern": "p-%03d.png"
-      },
-      "chapters": [
-        {
-          "file": "00_vorwort",
-          "title": {
-            "de": "Vorwort, Zu dieser Übersetzung, Inhalt",
-            "en": "Preface"
-          },
-          "scan": [
-            5,
-            8
-          ]
-        },
-        {
-          "file": "01_systeme",
-          "title": {
-            "de": "Kap. I – Die Seilbahnsysteme",
-            "en": "Ch. I – Introductory, Different Systems"
-          },
-          "scan": [
-            13,
-            24
-          ]
-        },
-        {
-          "file": "02_konstruktion",
-          "title": {
-            "de": "Kap. II/1 – Stützen, Seile, Sättel, Stationen",
-            "en": "Ch. II – Posts, Ropes, Saddles, Terminals"
-          },
-          "scan": [
-            25,
-            47
-          ]
-        },
-        {
-          "file": "02b_laufwerke_kupplungen",
-          "title": {
-            "de": "Kap. II/2 – Laufwerke, Klemmen, Knoten",
-            "en": "Ch. II – Trucks, Grips, Knots"
-          },
-          "scan": [
-            47,
-            69
-          ]
-        },
-        {
-          "file": "02c_gefaesse_antrieb",
-          "title": {
-            "de": "Kap. II/3 – Gefäße und Antrieb",
-            "en": "Ch. II – Carriers, Motive Power"
-          },
-          "scan": [
-            69,
-            81
-          ]
-        },
-        {
-          "file": "03_elektrisch",
-          "title": {
-            "de": "Kap. III – Elektrische Seilbahnen (Telpherage)",
-            "en": "Ch. III – Electrically Driven Wire Rope-Ways"
-          },
-          "scan": [
-            82,
-            111
-          ]
-        },
-        {
-          "file": "04_anlagen_umlaufseil",
-          "title": {
-            "de": "Kap. IV – Anlagen mit Umlaufseil",
-            "en": "Ch. IV – Installations, Running-Rope System"
-          },
-          "scan": [
-            112,
-            144
-          ]
-        },
-        {
-          "file": "05_anlagen_tragseil",
-          "title": {
-            "de": "Kap. V – Anlagen mit Tragseil",
-            "en": "Ch. V – Installations, Fixed Carrying-Rope System"
-          },
-          "scan": [
-            145,
-            189
-          ]
-        },
-        {
-          "file": "06_kabelkrane",
-          "title": {
-            "de": "Kap. VI – Kabelkrane, Kohlenübernahme auf See",
-            "en": "Ch. VI – Hoisting and Conveying, Coaling at Sea"
-          },
-          "scan": [
-            190,
-            212
-          ]
-        },
-        {
-          "file": "07_berechnung_und_seilpflege",
-          "title": {
-            "de": "Kap. VII – Berechnung, Spleißen, Seilpflege",
-            "en": "Ch. VII – Calculation, Splicing, Rope Care"
-          },
-          "scan": [
-            213,
-            240
-          ]
-        }
-      ]
+     "file": "05b_waende",
+     "title": {
+      "de": "5 III – Wände",
+      "en": "5 III – Walls"
+     },
+     "scan": [
+      72,
+      85
+     ]
     },
     {
-      "id": "fm5-125",
-      "year": 1995,
-      "title": {
-        "de": "Anschlagen, Heben und Bewegen von Lasten (Übersetzung)",
-        "en": "Rigging Techniques, Procedures, and Applications"
-      },
-      "orig": "FM 5-125 (with Change 1, 2001; supersedes TM 5-725)",
-      "publisher": "Department of the Army",
-      "archive": "RiggingTechniquesProceduresAndApplicationsFM51252001",
-      "scan": {
-        "dir": "fm5-125/pages",
-        "pattern": "p-%03d.png"
-      },
-      "chapters": [
-        {
-          "file": "00_vorwort",
-          "title": {
-            "de": "Vorwort und Inhalt",
-            "en": "Preface and Contents"
-          },
-          "scan": [
-            3,
-            15
-          ]
-        },
-        {
-          "file": "01_seile",
-          "title": {
-            "de": "Kap. 1 – Seile",
-            "en": "Ch. 1 – Rope"
-          },
-          "scan": [
-            16,
-            36
-          ]
-        },
-        {
-          "file": "02_knoten",
-          "title": {
-            "de": "Kapitel 2 – Knoten, Stiche und Bunde",
-            "en": "Chapter 2 – Knots, hitches, and lashings"
-          },
-          "scan": [
-            37,
-            62
-          ]
-        },
-        {
-          "file": "02b_spleisse_anschluesse_leitern",
-          "title": {
-            "de": "Kapitel 2b – Spleiße, Endverbindungen und Seilleitern",
-            "en": "Chapter 2 (II–IV) – Splices, attachments, and ladders"
-          },
-          "scan": [
-            62,
-            81
-          ]
-        },
-        {
-          "file": "03_ketten_anschlagmittel",
-          "title": {
-            "de": "Kapitel 3 – Ketten, Haken und Anschlagmittel",
-            "en": "Chapter 3 (I–II) – Chains, hooks, and slings"
-          },
-          "scan": [
-            82,
-            94
-          ]
-        },
-        {
-          "file": "03b_flaschenzuege_winden",
-          "title": {
-            "de": "Kapitel 3b – Flaschenzüge, Kettenzüge und Winden",
-            "en": "Chapter 3 (III–IV) – Blocks, tackle, chain hoists, and winches"
-          },
-          "scan": [
-            95,
-            107
-          ]
-        }
-      ]
+     "file": "05c_dach",
+     "title": {
+      "de": "5 IV – Decke und Dach, Sparren, Binder",
+      "en": "5 IV – Ceiling and Roof"
+     },
+     "scan": [
+      85,
+      108
+     ]
     },
     {
-      "id": "ogden1912",
-      "year": 1912,
-      "title": {
-        "de": "Abwasserbeseitigung für Einzelhäuser, Hotels und Heime (Übersetzung)",
-        "en": "Practical Methods of Sewage Disposal for Residences, Hotels and Institutions"
-      },
-      "orig": "Henry N. Ogden, H. Burdett Cleveland",
-      "publisher": "John Wiley & Sons, New York",
-      "archive": "practicalmethods00ogdeuoft",
-      "scan": {
-        "dir": "ogden1912/pages",
-        "pattern": "p-%03d.png"
-      },
-      "chapters": [
-        {
-          "file": "00_vorwort",
-          "title": {
-            "de": "Vorwort und Zu dieser Übersetzung",
-            "en": "Title page and contents"
-          },
-          "scan": [
-            1,
-            14
-          ]
-        },
-        {
-          "file": "00b_geschichte",
-          "title": {
-            "de": "Kapitel 0 – Latrinen und Abwasser von den Römern bis 1912 (vom Repo)",
-            "en": "Chapter 0 – History (written for this repo, no scan)"
-          },
-          "scan": [
-            7,
-            7
-          ]
-        },
-        {
-          "file": "01_einfuehrung",
-          "title": {
-            "de": "Kapitel I – Einführung",
-            "en": "Chapter I – Introductory"
-          },
-          "scan": [
-            15,
-            27
-          ]
-        },
-        {
-          "file": "02_absetzgrube",
-          "title": {
-            "de": "Kapitel II – Die Absetzgrube und ihr Bau",
-            "en": "Chapter II – The Settling Tank and its Construction"
-          },
-          "scan": [
-            28,
-            50
-          ]
-        }
-      ]
+     "file": "05d_oeffnungen",
+     "title": {
+      "de": "5 V – Öffnungen, Fenster, Türen, Treppen",
+      "en": "5 V – Openings"
+     },
+     "scan": [
+      108,
+      132
+     ]
     },
     {
-      "id": "haltbar",
-      "year": 2026,
-      "title": {
-        "de": "Haltbarmachen mit einfachen Mitteln im Alpenvorland – Gemüse nach koreanischer, Fisch nach isländischer, Fleisch nach Alpen-Art (vom Repo verfasst)",
-        "en": "Food preservation with simple means in the Alpine foothills (written for this repo, German only)"
-      },
-      "orig": "vom Repo verfasst, nach DWD, Codex, FAO, Cruess 1918, BfR, FHI, FDA, BYU, Wikipedia",
-      "publisher": "books.heissa.de",
-      "archive": "",
-      "scan": {
-        "dir": "",
-        "pattern": ""
-      },
-      "chapters": [
-        {
-          "file": "00_vorwort",
-          "title": {
-            "de": "Vorwort – Ziel, Sicherheit, Quellen",
-            "en": "Foreword (German only)"
-          },
-          "scan": []
-        },
-        {
-          "file": "01_klima_jahreslauf",
-          "title": {
-            "de": "Kapitel 1 – Klima und Jahreslauf im Alpenvorland",
-            "en": "Chapter 1 – Climate and calendar (German only)"
-          },
-          "scan": []
-        },
-        {
-          "file": "02_gemuese_korea",
-          "title": {
-            "de": "Kapitel 2 – Gemüse nach koreanischer Art",
-            "en": "Chapter 2 – Vegetables, Korean methods (German only)"
-          },
-          "scan": []
-        },
-        {
-          "file": "03_fisch_island",
-          "title": {
-            "de": "Kapitel 3 – Fisch nach isländischer Art",
-            "en": "Chapter 3 – Fish, Icelandic methods (German only)"
-          },
-          "scan": []
-        },
-        {
-          "file": "04_fleisch",
-          "title": {
-            "de": "Kapitel 4 – Fleisch: Pökeln, Räuchern, Lufttrocknen",
-            "en": "Chapter 4 – Meat (German only)"
-          },
-          "scan": []
-        },
-        {
-          "file": "05_vergoren_glas",
-          "title": {
-            "de": "Kapitel 5 – Vergorener Fisch, Rohwurst und Wurst im Glas; Botulismus",
-            "en": "Chapter 5 – Fermented fish, raw sausage, sausage in jars; botulism (German only)"
-          },
-          "scan": []
-        },
-        {
-          "file": "06_lagerdauer",
-          "title": {
-            "de": "Kapitel 6 – Wie lange hält ein Vorrat? Studien über mehr als zehn Jahre",
-            "en": "Chapter 6 – Long-term storage studies over ten years and more (German only)"
-          },
-          "scan": []
-        },
-        {
-          "file": "07_einkaufsliste",
-          "title": {
-            "de": "Kapitel 7 – Einkaufsliste",
-            "en": "Chapter 7 – Shopping list (German only)"
-          },
-          "scan": []
-        }
-      ]
+     "file": "06_bekleidungen",
+     "title": {
+      "de": "Kap. 6 – Bekleidungen: Böden, Wände, Decken, Dach",
+      "en": "Ch. 6 – Coverings"
+     },
+     "scan": [
+      133,
+      150
+     ]
     },
     {
-      "id": "llm-kopplung",
-      "year": 2026,
-      "title": {
-        "de": "Wissensübergabe zwischen Sprachmodellen",
-        "en": "Knowledge Transfer between Language Models"
-      },
-      "orig": "Knowledge Transfer between Language Models",
-      "publisher": "heissa.de",
-      "archive": "",
-      "pdf_only": true,
-      "chapters": []
+     "file": "07_ausbau",
+     "title": {
+      "de": "Kap. 7 – Ausbau: Türen, Fenster, Fliegengitter",
+      "en": "Ch. 7 – Accessories"
+     },
+     "scan": [
+      151,
+      170
+     ]
+    },
+    {
+     "file": "08_aufrichten",
+     "title": {
+      "de": "Kap. 8 – Aufrichten von Holzrahmenbauten",
+      "en": "Ch. 8 – Methods of Frame Construction"
+     },
+     "scan": [
+      171,
+      175
+     ]
+    },
+    {
+     "file": "09_anhang",
+     "title": {
+      "de": "Anhang – Abkürzungen, Symbole, Anstriche, Arbeitswerte",
+      "en": "Appendices I–IV"
+     },
+     "scan": [
+      176,
+      186
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": "winter1943",
+   "year": 1943,
+   "title": {
+    "de": "Taschenbuch für den Winterkrieg (Rückübersetzung)",
+    "en": "German Winter Warfare"
+   },
+   "orig": "MIS Special Series No. 18",
+   "publisher": "War Department, Military Intelligence Service",
+   "archive": "GermanWinterWarfare1943",
+   "scan": {
+    "dir": "winter1943/pages",
+    "pattern": "wp-%03d.png"
+   },
+   "chapters": [
+    {
+     "file": "00_vorwort",
+     "title": {
+      "de": "Vorbemerkung, Vorwort, Inhalt",
+      "en": "Preface and Foreword"
+     },
+     "scan": [
+      4,
+      5,
+      8,
+      10
+     ]
+    },
+    {
+     "file": "01_winter_schlamm_tauwetter",
+     "title": {
+      "de": "I – Winter, Schlamm und Tauwetter",
+      "en": "I – Winter, Mud, and Thaw"
+     },
+     "scan": [
+      22,
+      36
+     ]
+    },
+    {
+     "file": "02_marsch_und_orientierung",
+     "title": {
+      "de": "II – Märsche und Orientierung",
+      "en": "II – Marches and Orientation"
+     },
+     "scan": [
+      37,
+      48
+     ]
+    },
+    {
+     "file": "03_wege",
+     "title": {
+      "de": "III – Wege, Schneezäune, Eisübergänge",
+      "en": "III – Roads"
+     },
+     "scan": [
+      49,
+      73
+     ]
+    },
+    {
+     "file": "04_bahntransport",
+     "title": {
+      "de": "IV – Bahntransporte",
+      "en": "IV – Railroad Movements"
+     },
+     "scan": [
+      74,
+      77
+     ]
+    },
+    {
+     "file": "05_biwak_und_unterkuenfte",
+     "title": {
+      "de": "V – Biwak und Unterkünfte (Schneehöhle, Iglu, Finnenzelt)",
+      "en": "V – Winter Bivouacs and Shelter"
+     },
+     "scan": [
+      78,
+      114
+     ]
+    },
+    {
+     "file": "06_winterstellungen",
+     "title": {
+      "de": "VI – Bau von Winterstellungen, Sandeis",
+      "en": "VI – Construction of Winter Positions"
+     },
+     "scan": [
+      115,
+      125
+     ]
+    },
+    {
+     "file": "07_heizung_und_kohlenmeiler",
+     "title": {
+      "de": "VII – Heizung, gemauerter Ofen, Kohlenmeiler",
+      "en": "VII – Heating Facilities"
+     },
+     "scan": [
+      126,
+      135
+     ]
+    },
+    {
+     "file": "08_tarnung",
+     "title": {
+      "de": "VIII – Tarnung und Kennzeichnung",
+      "en": "VIII – Camouflage, Concealment, and Identification"
+     },
+     "scan": [
+      136,
+      147
+     ]
+    },
+    {
+     "file": "09_kaelteschutz",
+     "title": {
+      "de": "IX – Schutz gegen Kälte, Schnee und Tauwetter",
+      "en": "IX – Protection against Cold, Snow, and Thaw"
+     },
+     "scan": [
+      148,
+      157
+     ]
+    },
+    {
+     "file": "10_verpflegung",
+     "title": {
+      "de": "X – Verpflegung, Notnahrung aus dem Wald",
+      "en": "X – Rations in Winter"
+     },
+     "scan": [
+      158,
+      164
+     ]
+    },
+    {
+     "file": "11_gesundheit_und_sauna",
+     "title": {
+      "de": "XI – Gesundheitspflege, Sauna im Blockbau",
+      "en": "XI – Winter Health Measures"
+     },
+     "scan": [
+      165,
+      169
+     ]
+    },
+    {
+     "file": "12_verwundetentransport",
+     "title": {
+      "de": "XII – Verwundetentransport",
+      "en": "XII – Evacuation of Wounded"
+     },
+     "scan": [
+      170,
+      174
+     ]
+    },
+    {
+     "file": "13_waffen_und_geraet",
+     "title": {
+      "de": "XIII – Pflege von Waffen und Gerät (gekürzt)",
+      "en": "XIII – Care and Use of Weapons and Equipment"
+     },
+     "scan": [
+      175,
+      199
+     ]
+    },
+    {
+     "file": "14_nachrichtengeraet",
+     "title": {
+      "de": "XIV – Nachrichtenverbindungen, Batterien, Leitungen",
+      "en": "XIV – Signal Communication"
+     },
+     "scan": [
+      200,
+      212
+     ]
+    },
+    {
+     "file": "15_ski_und_schlitten",
+     "title": {
+      "de": "XV – Skier, Schneeschuhe, Akja, Schlitten",
+      "en": "XV – Skis, Snowshoes, and Snow Vehicles"
+     },
+     "scan": [
+      213,
+      235
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tm5-296",
+   "year": 1944,
+   "title": {
+    "de": "Grundwasser für die Truppe",
+    "en": "Ground Water Supply for Military Operations"
+   },
+   "orig": "TM 5-296",
+   "publisher": "War Department",
+   "archive": "TM5-296",
+   "scan": {
+    "dir": "TM5-296/pages",
+    "pattern": "p-%02d.png"
+   },
+   "chapters": [
+    {
+     "file": "04_grundwasser_wueste",
+     "title": {
+      "de": "Kap. 4 – Grundwasser in der Wüste, Zeigerpflanzen",
+      "en": "Ch. 4 – Desert Ground Water"
+     },
+     "scan": [
+      47,
+      56
+     ]
+    },
+    {
+     "file": "05_quellen",
+     "title": {
+      "de": "Kap. 5 – Quellen und Quellfassung",
+      "en": "Ch. 5 – Springs"
+     },
+     "scan": [
+      57,
+      63
+     ]
+    },
+    {
+     "file": "07_wassererkundung",
+     "title": {
+      "de": "Kap. 7 – Grundwassererkundung im Gelände",
+      "en": "Ch. 7 – Ground-Water Reconnaissance"
+     },
+     "scan": [
+      70,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tm5-297",
+   "year": 1943,
+   "title": {
+    "de": "Brunnenbau",
+    "en": "Well Drilling"
+   },
+   "orig": "TM 5-297",
+   "publisher": "War Department",
+   "archive": "TM5-297",
+   "scan": {
+    "dir": "TM5-297/pages",
+    "pattern": "p-%03d.png"
+   },
+   "chapters": [
+    {
+     "file": "02_gegrabene_brunnen",
+     "title": {
+      "de": "Kap. 1–2 – Brunnenarten, gegrabene Brunnen",
+      "en": "Ch. 1–2 – Introduction, Dug Wells"
+     },
+     "scan": [
+      7,
+      15
+     ]
+    },
+    {
+     "file": "03_gebohrte_und_gespuelte_brunnen",
+     "title": {
+      "de": "Kap. 3–4 – Gebohrte und gespülte Brunnen",
+      "en": "Ch. 3–4 – Bored Wells, Jetting Method"
+     },
+     "scan": [
+      16,
+      29
+     ]
+    },
+    {
+     "file": "05_geschlagene_brunnen",
+     "title": {
+      "de": "Kap. 5 – Rammbrunnen",
+      "en": "Ch. 5 – Driven Wells"
+     },
+     "scan": [
+      30,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "libyan1942",
+   "year": 1942,
+   "title": {
+    "de": "Deutsche Kampfweise in der Libyschen Wüste (Übersetzung)",
+    "en": "German Methods of Warfare in the Libyan Desert"
+   },
+   "orig": "MIS Information Bulletin No. 20",
+   "publisher": "Military Intelligence Service",
+   "archive": "GermanMethodsOfWarfareInTheLibyanDesert",
+   "chapters": [
+    {
+     "file": "00_vorbemerkung",
+     "title": {
+      "de": "Vorbemerkung, Hinweis, Inhalt",
+      "en": "Notice"
+     },
+     "scan": [
+      1,
+      3
+     ]
+    },
+    {
+     "file": "01_deutsche_kampfweise",
+     "title": {
+      "de": "I – Deutsche Kampfweise",
+      "en": "I – German Methods"
+     },
+     "scan": [
+      4,
+      9
+     ]
+    },
+    {
+     "file": "02_panzertaktik",
+     "title": {
+      "de": "II – Deutsche Panzertaktik",
+      "en": "II – German Tank Tactics"
+     },
+     "scan": [
+      10,
+      14
+     ]
+    },
+    {
+     "file": "03_verteidigungsstellung",
+     "title": {
+      "de": "III – Aufbau einer Verteidigungsstellung",
+      "en": "III – Organization of a German Defensive Position"
+     },
+     "scan": [
+      15,
+      18
+     ]
+    },
+    {
+     "file": "04_lehren_aus_libyen",
+     "title": {
+      "de": "IV – Lehren aus Libyen (Fahrzeuge, Waffen, Taktik)",
+      "en": "IV – Lessons from Libya"
+     },
+     "scan": [
+      19,
+      24
+     ]
+    },
+    {
+     "file": "05_abwehrschlacht_sollum",
+     "title": {
+      "de": "V – Abwehrschlacht bei Sollum 1941",
+      "en": "V – Defensive Action at Salum, June 1941"
+     },
+     "scan": [
+      25,
+      29
+     ]
+    },
+    {
+     "file": "06_feldbefestigungen",
+     "title": {
+      "de": "VI – Feldbefestigungen in der Wüste",
+      "en": "VI – German Desert Ground Defenses"
+     },
+     "scan": [
+      30,
+      31
+     ]
+    },
+    {
+     "file": "07_organisation_der_verteidigung",
+     "title": {
+      "de": "VII – Organisation der Verteidigung",
+      "en": "VII – Organization of Defense"
+     },
+     "scan": [
+      32,
+      36
+     ]
+    },
+    {
+     "file": "08_minen",
+     "title": {
+      "de": "VIII – Deutsche Minen (Zusammenfassung)",
+      "en": "VIII – German Mines"
+     },
+     "scan": [
+      37,
+      50
+     ]
+    }
+   ],
+   "scan": {
+    "dir": "GermanMethodsOfWarfareInTheLibyanDesert/pages",
+    "pattern": "p-%02d.png"
+   }
+  },
+  {
+   "id": "ropeways1911",
+   "year": 1911,
+   "title": {
+    "de": "Luft- oder Drahtseilbahnen: Bau und Betrieb (Übersetzung)",
+    "en": "Aerial or Wire Rope-Ways: Their Construction and Management"
+   },
+   "orig": "A. J. Wallis-Tayler, 2nd ed.",
+   "publisher": "Crosby Lockwood and Son, London",
+   "archive": "aerialorwirerope00wallrich",
+   "scan": {
+    "dir": "ropeways1911/pages",
+    "pattern": "p-%03d.png"
+   },
+   "chapters": [
+    {
+     "file": "00_vorwort",
+     "title": {
+      "de": "Vorwort, Zu dieser Übersetzung, Inhalt",
+      "en": "Preface"
+     },
+     "scan": [
+      5,
+      8
+     ]
+    },
+    {
+     "file": "01_systeme",
+     "title": {
+      "de": "Kap. I – Die Seilbahnsysteme",
+      "en": "Ch. I – Introductory, Different Systems"
+     },
+     "scan": [
+      13,
+      24
+     ]
+    },
+    {
+     "file": "02_konstruktion",
+     "title": {
+      "de": "Kap. II/1 – Stützen, Seile, Sättel, Stationen",
+      "en": "Ch. II – Posts, Ropes, Saddles, Terminals"
+     },
+     "scan": [
+      25,
+      47
+     ]
+    },
+    {
+     "file": "02b_laufwerke_kupplungen",
+     "title": {
+      "de": "Kap. II/2 – Laufwerke, Klemmen, Knoten",
+      "en": "Ch. II – Trucks, Grips, Knots"
+     },
+     "scan": [
+      47,
+      69
+     ]
+    },
+    {
+     "file": "02c_gefaesse_antrieb",
+     "title": {
+      "de": "Kap. II/3 – Gefäße und Antrieb",
+      "en": "Ch. II – Carriers, Motive Power"
+     },
+     "scan": [
+      69,
+      81
+     ]
+    },
+    {
+     "file": "03_elektrisch",
+     "title": {
+      "de": "Kap. III – Elektrische Seilbahnen (Telpherage)",
+      "en": "Ch. III – Electrically Driven Wire Rope-Ways"
+     },
+     "scan": [
+      82,
+      111
+     ]
+    },
+    {
+     "file": "04_anlagen_umlaufseil",
+     "title": {
+      "de": "Kap. IV – Anlagen mit Umlaufseil",
+      "en": "Ch. IV – Installations, Running-Rope System"
+     },
+     "scan": [
+      112,
+      144
+     ]
+    },
+    {
+     "file": "05_anlagen_tragseil",
+     "title": {
+      "de": "Kap. V – Anlagen mit Tragseil",
+      "en": "Ch. V – Installations, Fixed Carrying-Rope System"
+     },
+     "scan": [
+      145,
+      189
+     ]
+    },
+    {
+     "file": "06_kabelkrane",
+     "title": {
+      "de": "Kap. VI – Kabelkrane, Kohlenübernahme auf See",
+      "en": "Ch. VI – Hoisting and Conveying, Coaling at Sea"
+     },
+     "scan": [
+      190,
+      212
+     ]
+    },
+    {
+     "file": "07_berechnung_und_seilpflege",
+     "title": {
+      "de": "Kap. VII – Berechnung, Spleißen, Seilpflege",
+      "en": "Ch. VII – Calculation, Splicing, Rope Care"
+     },
+     "scan": [
+      213,
+      240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fm5-125",
+   "year": 1995,
+   "title": {
+    "de": "Anschlagen, Heben und Bewegen von Lasten (Übersetzung)",
+    "en": "Rigging Techniques, Procedures, and Applications"
+   },
+   "orig": "FM 5-125 (with Change 1, 2001; supersedes TM 5-725)",
+   "publisher": "Department of the Army",
+   "archive": "RiggingTechniquesProceduresAndApplicationsFM51252001",
+   "scan": {
+    "dir": "fm5-125/pages",
+    "pattern": "p-%03d.png"
+   },
+   "chapters": [
+    {
+     "file": "00_vorwort",
+     "title": {
+      "de": "Vorwort und Inhalt",
+      "en": "Preface and Contents"
+     },
+     "scan": [
+      3,
+      15
+     ]
+    },
+    {
+     "file": "01_seile",
+     "title": {
+      "de": "Kap. 1 – Seile",
+      "en": "Ch. 1 – Rope"
+     },
+     "scan": [
+      16,
+      36
+     ]
+    },
+    {
+     "file": "02_knoten",
+     "title": {
+      "de": "Kapitel 2 – Knoten, Stiche und Bunde",
+      "en": "Chapter 2 – Knots, hitches, and lashings"
+     },
+     "scan": [
+      37,
+      62
+     ]
+    },
+    {
+     "file": "02b_spleisse_anschluesse_leitern",
+     "title": {
+      "de": "Kapitel 2b – Spleiße, Endverbindungen und Seilleitern",
+      "en": "Chapter 2 (II–IV) – Splices, attachments, and ladders"
+     },
+     "scan": [
+      62,
+      81
+     ]
+    },
+    {
+     "file": "03_ketten_anschlagmittel",
+     "title": {
+      "de": "Kapitel 3 – Ketten, Haken und Anschlagmittel",
+      "en": "Chapter 3 (I–II) – Chains, hooks, and slings"
+     },
+     "scan": [
+      82,
+      94
+     ]
+    },
+    {
+     "file": "03b_flaschenzuege_winden",
+     "title": {
+      "de": "Kapitel 3b – Flaschenzüge, Kettenzüge und Winden",
+      "en": "Chapter 3 (III–IV) – Blocks, tackle, chain hoists, and winches"
+     },
+     "scan": [
+      95,
+      107
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ogden1912",
+   "year": 1912,
+   "title": {
+    "de": "Abwasserbeseitigung für Einzelhäuser, Hotels und Heime (Übersetzung)",
+    "en": "Practical Methods of Sewage Disposal for Residences, Hotels and Institutions"
+   },
+   "orig": "Henry N. Ogden, H. Burdett Cleveland",
+   "publisher": "John Wiley & Sons, New York",
+   "archive": "practicalmethods00ogdeuoft",
+   "scan": {
+    "dir": "ogden1912/pages",
+    "pattern": "p-%03d.png"
+   },
+   "chapters": [
+    {
+     "file": "00_vorwort",
+     "title": {
+      "de": "Vorwort und Zu dieser Übersetzung",
+      "en": "Title page and contents"
+     },
+     "scan": [
+      1,
+      14
+     ]
+    },
+    {
+     "file": "00b_geschichte",
+     "title": {
+      "de": "Kapitel 0 – Latrinen und Abwasser von den Römern bis 1912 (vom Repo)",
+      "en": "Chapter 0 – History (written for this repo, no scan)"
+     },
+     "scan": [
+      7,
+      7
+     ]
+    },
+    {
+     "file": "01_einfuehrung",
+     "title": {
+      "de": "Kapitel I – Einführung",
+      "en": "Chapter I – Introductory"
+     },
+     "scan": [
+      15,
+      27
+     ]
+    },
+    {
+     "file": "02_absetzgrube",
+     "title": {
+      "de": "Kapitel II – Die Absetzgrube und ihr Bau",
+      "en": "Chapter II – The Settling Tank and its Construction"
+     },
+     "scan": [
+      28,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st31-91b",
+   "year": 1982,
+   "title": {
+    "de": "Sanitätshandbuch der US-Spezialkräfte – Nothilfe ohne Krankenhaus (Teilübersetzung)",
+    "en": "US Army Special Forces Medical Handbook (ST 31-91B)"
+   },
+   "orig": "ST 31-91B",
+   "publisher": "US Army Institute for Military Assistance",
+   "archive": "ST_31-91B_Special_Forces_Medical_Handbook",
+   "scan": {
+    "dir": "st31-91b/pages",
+    "pattern": "h-%03d.png"
+   },
+   "chapters": [
+    {
+     "file": "00_vorwort",
+     "title": {
+      "de": "Vorwort und Zu dieser Übersetzung",
+      "en": "Title page, contents and preface"
+     },
+     "scan": [
+      2,
+      6
+     ]
+    },
+    {
+     "file": "12_bisse",
+     "title": {
+      "de": "Kap. 12 – Bisse und Stiche (Schlangen, Insekten, Tiere)",
+      "en": "Ch. 12 – Bites (Snake, Insect, and Animal)"
+     },
+     "scan": [
+      225,
+      225,
+      227,
+      232
+     ]
+    }
+   ]
+  },
+  {
+   "id": "haltbar",
+   "year": 2026,
+   "title": {
+    "de": "Haltbarmachen mit einfachen Mitteln im Alpenvorland – Gemüse nach koreanischer, Fisch nach isländischer, Fleisch nach Alpen-Art (vom Repo verfasst)",
+    "en": "Food preservation with simple means in the Alpine foothills (written for this repo, German only)"
+   },
+   "orig": "vom Repo verfasst, nach DWD, Codex, FAO, Cruess 1918, BfR, FHI, FDA, BYU, Wikipedia",
+   "publisher": "books.heissa.de",
+   "archive": "",
+   "scan": {
+    "dir": "",
+    "pattern": ""
+   },
+   "chapters": [
+    {
+     "file": "00_vorwort",
+     "title": {
+      "de": "Vorwort – Ziel, Sicherheit, Quellen",
+      "en": "Foreword (German only)"
+     },
+     "scan": []
+    },
+    {
+     "file": "01_klima_jahreslauf",
+     "title": {
+      "de": "Kapitel 1 – Klima und Jahreslauf im Alpenvorland",
+      "en": "Chapter 1 – Climate and calendar (German only)"
+     },
+     "scan": []
+    },
+    {
+     "file": "02_gemuese_korea",
+     "title": {
+      "de": "Kapitel 2 – Gemüse nach koreanischer Art",
+      "en": "Chapter 2 – Vegetables, Korean methods (German only)"
+     },
+     "scan": []
+    },
+    {
+     "file": "03_fisch_island",
+     "title": {
+      "de": "Kapitel 3 – Fisch nach isländischer Art",
+      "en": "Chapter 3 – Fish, Icelandic methods (German only)"
+     },
+     "scan": []
+    },
+    {
+     "file": "04_fleisch",
+     "title": {
+      "de": "Kapitel 4 – Fleisch: Pökeln, Räuchern, Lufttrocknen",
+      "en": "Chapter 4 – Meat (German only)"
+     },
+     "scan": []
+    },
+    {
+     "file": "05_vergoren_glas",
+     "title": {
+      "de": "Kapitel 5 – Vergorener Fisch, Rohwurst und Wurst im Glas; Botulismus",
+      "en": "Chapter 5 – Fermented fish, raw sausage, sausage in jars; botulism (German only)"
+     },
+     "scan": []
+    },
+    {
+     "file": "06_lagerdauer",
+     "title": {
+      "de": "Kapitel 6 – Wie lange hält ein Vorrat? Studien über mehr als zehn Jahre",
+      "en": "Chapter 6 – Long-term storage studies over ten years and more (German only)"
+     },
+     "scan": []
+    },
+    {
+     "file": "07_einkaufsliste",
+     "title": {
+      "de": "Kapitel 7 – Einkaufsliste",
+      "en": "Chapter 7 – Shopping list (German only)"
+     },
+     "scan": []
+    }
+   ]
+  },
+  {
+   "id": "llm-kopplung",
+   "year": 2026,
+   "title": {
+    "de": "Wissensübergabe zwischen Sprachmodellen",
+    "en": "Knowledge Transfer between Language Models"
+   },
+   "orig": "Knowledge Transfer between Language Models",
+   "publisher": "heissa.de",
+   "archive": "",
+   "pdf_only": true,
+   "chapters": []
+  }
+ ]
 }
