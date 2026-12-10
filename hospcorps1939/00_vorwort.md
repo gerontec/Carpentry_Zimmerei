@@ -93,7 +93,7 @@ Kapitel XI (Verpflegungsaufsicht, Todesfälle) und Kapitel XII (Fachgebiete, dar
 |---|---|---|---|
 | [I](01_geschichte.md) | Geschichte des Sanitätskorps | 1–4 | übersetzt |
 | [II](02_anatomie.md) | Anatomie und Physiologie | 5–84 | übersetzt |
-| III.1 | Kleine Chirurgie und Erste Hilfe | 85–130 | offen |
+| [III.1](03_chirurgie.md) | Kleine Chirurgie und Erste Hilfe | 85–130 | übersetzt |
 | III.2 | Verbände und Verbandlehre | 131–147 | offen |
 | III.3 | Schienen und Behelfsmittel | 148–164 | offen |
 | III.4 | Zahnärztliche Notbehandlung | 165–176 | offen |
