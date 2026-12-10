@@ -1,4 +1,4 @@
-# Kapitel 23 – Feldapotheke: chemische Grund- und Ausgangsstoffe (vom Repo verfasst)
+# Kapitel 23 – Feldapotheke: chemische Grundstoffe und Reiseapotheke (vom Repo verfasst)
 
 *Dieses Kapitel steht nicht im Handbuch ST 31-91B; es wurde 2026 für dieses Repo verfasst und ergänzt die
 übersetzten Kapitel. Rezepturen stammen aus den unten genannten Quellen; eigene Vorschläge sind mit
@@ -158,7 +158,110 @@ Schwangerschaftsmonate. Zubereitung als Tee [Anhalt]: 2–3 g fein geschnittene 
 kaltem Wasser ansetzen, aufkochen, 5 Minuten ziehen lassen; der Salicingehalt schwankt stark je nach Art und
 Jahreszeit, daher bleibt die Dosis unsicher.
 
-## 23-7. Was nicht in die Feldapotheke gehört
+## 23-7. Die Reiseapotheke: Fertigarzneimittel aus der Apotheke
+
+Die Grundstoffe oben ersetzen keine fertigen Arzneimittel. Die folgende Liste ist die übliche
+Reiseapotheke für Erwachsene mit **rezeptfreien Mitteln aus der deutschen Apotheke**. Dosen sind die
+Höchstwerte der **Selbstbehandlung** laut Packungsbeilage; maßgeblich ist immer die Beilage des gekauften
+Präparats. Ohne Arzt **nicht länger als 3 Tage** gegen Fieber und **nicht länger als 4 Tage** gegen
+Schmerzen.
+
+> **Grundregeln.** Nie zwei Mittel aus derselben Gruppe zusammen nehmen (z. B. Ibuprofen **und**
+> Diclofenac). Wer Blutverdünner nimmt, schwanger ist, Magengeschwüre, Nieren-, Leber- oder
+> Herzkrankheiten hat, fragt vorher Arzt oder Apotheke. Für Kinder gibt es eigene Darreichungen (Saft,
+> Zäpfchen) mit Dosis nach Körpergewicht.
+
+**a. Schmerz und Fieber**
+
+| Wirkstoff (Beispiel) | Wofür | Einzeldosis | Höchstens je Tag | Nicht bei / Achtung |
+|---|---|---|---|---|
+| **Ibuprofen** 400 mg | Schmerzen mit Entzündung: Rücken, Gelenke, Zerrung, Zahn, Kopf; Fieber | 200–400 mg, Abstand mind. 6 h | 1.200 mg | Magengeschwür, Blutungsneigung, Blutverdünner, Nierenschwäche, letzte 3 Schwangerschaftsmonate; mit Essen nehmen |
+| **Acetylsalicylsäure** (Aspirin) 500 mg | Kopfschmerzen, Fieber, leichte Schmerzen | 500–1.000 mg, Abstand mind. 4 h | 3.000 mg | **Kinder und Jugendliche unter 16** mit Fieber (Reye-Syndrom), Magengeschwür, Asthma durch Schmerzmittel, Blutverdünner, **vor Operationen und Zahnziehen** (hemmt die Blutgerinnung tagelang); nicht bei Verdacht auf Dengue |
+| **Paracetamol** 500 mg | Schmerzen und Fieber, wenn Ibuprofen/ASS nicht gehen (Magen, Schwangerschaft nach Rücksprache) | 500–1.000 mg, Abstand mind. 6 h | 4.000 mg (unter 50 kg und bei Leberleiden weniger) | **Überdosis schädigt die Leber**; kein Alkohol; nicht mit anderen paracetamolhaltigen Grippemitteln doppelt |
+| **Naproxen** 250 mg | länger anhaltende Schmerzen (wirkt ca. 8–12 h), Regelschmerzen | 250 mg (erste Gabe bis 500 mg) | 750 mg | wie Ibuprofen |
+| **Diclofenac-Gel** 1–2 % (Voltaren o. ä.) | Prellung, Zerrung, Verspannung, Sehnen | 3–4 × täglich auf die Haut | – | nicht auf offene Wunden; Sonne auf der Stelle meiden |
+
+**b. Muskelverspannung, „Hexenschuss“, Blockaden**
+
+Rezeptfreie Mittel, die den Muskel selbst entspannen, gibt es in Deutschland **nicht**. Was gegen den
+akuten Rückenschmerz nachweislich hilft (Nationale VersorgungsLeitlinie Nicht-spezifischer Kreuzschmerz):
+
+- **Bewegung statt Bettruhe** – vorsichtig gehen, so viel der Schmerz zulässt. Bettruhe verlängert die
+  Beschwerden.
+- **Wärme**: Wärmepflaster (z. B. ThermaCare) oder Wärmflasche; Wärmepflaster lindern den akuten
+  Kreuzschmerz nachweislich (Cochrane 2006). **Capsaicin-Pflaster/-Creme** (Chili-Wirkstoff) ebenfalls
+  rezeptfrei. Nicht auf geschädigte Haut, nicht zusammen mit Wärmepflaster, Hände waschen, Augen meiden.
+- **Ibuprofen oder Naproxen** für einige Tage (Tabelle a), dazu Diclofenac-Gel. Gegen Verspannung im Nacken
+  ebenso.
+- **Verschreibungspflichtige Muskelrelaxanzien** (Methocarbamol, z. B. Ortoton; Orphenadrin; Tolperison nur
+  noch bei Spastik nach Schlaganfall zugelassen): nur vom Arzt, nur für wenige Tage, machen **müde – nicht
+  Auto fahren, keine Arbeit an Maschinen oder in der Höhe**, kein Alkohol. Die Leitlinie empfiehlt sie
+  höchstens zurückhaltend. **Tetrazepam** ist seit 2013 in der EU nicht mehr zugelassen; Diazepam und
+  ähnliche Beruhigungsmittel sind gegen Rückenschmerz nicht empfohlen (Abhängigkeit).
+- **Magnesium** gegen Wadenkrämpfe ist beliebt, nach Cochrane (2020) bei gewöhnlichen Krämpfen älterer
+  Menschen aber **kaum wirksam**; unschädlich bis 250 mg täglich, kann Durchfall machen. Gegen Krämpfe bei
+  Hitze und Schweiß eher die **Trinklösung** (Abschnitt 23-2) und Dehnen.
+
+> **Sofort zum Arzt** bei Rückenschmerz mit Taubheit im Gesäß/Schritt („Reithose“), Lähmung oder
+> Gefühlsstörung im Bein, Problemen beim Wasserlassen oder Stuhlgang, Fieber, nach Sturz oder Unfall,
+> bei bekannter Krebserkrankung, und bei Schmerz zwischen den Schulterblättern mit Atemnot oder Engegefühl
+> in der Brust (Herz!).
+
+**c. Magen und Darm**
+
+| Wirkstoff (Beispiel) | Wofür | Dosis Erwachsene (Selbstbehandlung) | Achtung |
+|---|---|---|---|
+| **Trinklösung** (Elotrans, Oralpädon o. ä., oder Abschnitt 23-2) | Durchfall, Erbrechen | nach Bedarf | das Wichtigste bei Durchfall |
+| **Loperamid** 2 mg | Durchfall, wenn man unterwegs sein muss | erst 4 mg, dann 2 mg nach jedem dünnen Stuhl | höchstens 12 mg/Tag, höchstens 2 Tage; **nicht bei Fieber oder Blut im Stuhl**, nicht unter 12 Jahren |
+| **Dimenhydrinat** 50 mg (Vomex, Reisetabletten) | Reiseübelkeit, Erbrechen | 50–100 mg, ½–1 h vor Abfahrt, alle 4–6 h | höchstens 400 mg/Tag; macht müde |
+| **Omeprazol** 20 mg oder **Pantoprazol** 20 mg | Sodbrennen; Magenschutz, wenn Schmerzmittel länger nötig sind | 1 × täglich vor dem Frühstück | rezeptfrei höchstens 14 Tage |
+| **Butylscopolamin** 10 mg (Buscopan) | krampfartige Bauchschmerzen | 10–20 mg, bis 3 × täglich | nicht bei grünem Star, Darmverschluss |
+| **Macrogol** oder Lactulose | Verstopfung (Reise, Wassermangel) | 1–2 Beutel täglich | viel trinken |
+| **Aktivkohle** | Vergiftung (siehe Abschnitt 23-6 a) | – | nicht gegen Reisedurchfall |
+
+**d. Allergie, Haut, Insekten**
+
+- **Cetirizin** 10 mg oder **Loratadin** 10 mg: 1 × täglich bei Heuschnupfen, Nesselsucht, starken
+  Stichreaktionen. Macht kaum müde.
+- **Dimetinden-Gel** (Fenistil) oder **Hydrocortison-Creme 0,5 %**: Juckreiz, Stiche, Sonnenbrand
+  (Hydrocortison nicht im Gesicht, nicht länger als 2 Wochen).
+- **Dexpanthenol-Salbe**: Schürfwunden, wunde Haut, Lippen.
+- **Clotrimazol-Creme**: Fußpilz, Pilz in Leisten und Hautfalten (2–4 Wochen auftragen).
+- **Mückenschutz** mit **Icaridin** oder **DEET** (in den Tropen mind. 30 % DEET bzw. 20 % Icaridin),
+  **Sonnenschutz** LSF 30–50, **Zeckenzange oder -karte**.
+- **Adrenalin-Autoinjektor** nur für Menschen, denen er für bekannte schwere Allergien verordnet wurde
+  (immer zwei Stück mitnehmen).
+
+**e. Erkältung, Augen, Ohren, Mund**
+
+- **Nasenspray** mit Xylometazolin oder Oxymetazolin: höchstens 7 Tage (sonst Gewöhnung); hilft auch bei
+  Druck in den Ohren beim Fliegen und Tauchen.
+- **Lutschtabletten** gegen Halsschmerzen, **Meerwasser-Nasenspray**.
+- **Benetzende Augentropfen** (künstliche Tränen) in Einzeldosen; bei rotem, eitrigem Auge zum Arzt.
+- **Zahnnotfall**: Nelkenöl auf Watte bei Zahnschmerz, Ibuprofen; provisorisches Zahnfüllmaterial (in der
+  Apotheke erhältlich).
+
+**f. Verbandzeug und Geräte**
+
+Pflaster verschiedener Größen, **Wundnahtstreifen** (Steri-Strip), sterile Kompressen, Mullbinden,
+**elastische Binde** (Verstauchung: kühlen, hochlagern, wickeln), Dreiecktuch, Blasenpflaster
+(Hydrokolloid), Fixierpflaster, Einmalhandschuhe, Schere, Pinzette, Splitterpinzette, Sicherheitsnadeln,
+**Rettungsdecke**, **Fieberthermometer**, Kühlkompresse (Sofortkälte), Hautdesinfektion (Povidon-Iod,
+Octenidin), Händedesinfektion (Abschnitt 23-4), Wasserdesinfektion
+(Abschnitt 23-5).
+
+**g. Persönliches und Fernreise** [Anhalt]
+
+- **Eigene Dauermedikamente** für die ganze Reise plus eine Woche Reserve, im Handgepäck; Medikamentenplan
+  und bei Betäubungsmitteln die Bescheinigung für Reisen (Schengen-Formular).
+- **Impfpass**, Blutgruppe, Allergien und Vorerkrankungen notiert.
+- Für Fernreisen **Malaria-Vorbeugung oder Notfallbehandlung** und ggf. ein **Antibiotikum für schweren
+  Reisedurchfall** nur nach Beratung (Tropen- oder Hausarzt, Empfehlungen der DTG); Höhenkrankheit
+  (Acetazolamid) ebenso.
+- Mittel **kühl und trocken** lagern (nicht im Auto in der Sonne), Verfallsdatum vor jeder Reise prüfen;
+  Zäpfchen und Säfte vertragen keine Hitze.
+
+## 23-8. Was nicht in die Feldapotheke gehört
 
 - **Selbst hergestellte Injektions- und Infusionslösungen** – nur Fertigware aus der Apotheke.
 - **Äther, Chloroform und andere Narkosemittel aus eigener Herstellung** – Brand-, Explosions- und
@@ -176,4 +279,10 @@ Jahreszeit, daher bleibt die Dosis unsicher.
 - EMA/HMPC: *European Union herbal monograph on Salix [various species including S. purpurea L., S. daphnoides
   Vill., S. fragilis L.], cortex*, 2017.
 - American Academy of Clinical Toxicology/EAPCCT: *Position Paper: Single-Dose Activated Charcoal*, 2005.
+- Packungsbeilagen bzw. Fachinformationen der genannten Wirkstoffe (Höchstdosen der Selbstmedikation).
+- Nationale VersorgungsLeitlinie *Nicht-spezifischer Kreuzschmerz*, 2. Aufl. 2017.
+- French, S. D. u. a.: *Superficial heat or cold for low back pain*, Cochrane Database Syst Rev 2006.
+- Garrison, S. R. u. a.: *Magnesium for skeletal muscle cramps*, Cochrane Database Syst Rev 2020.
+- EMA: Ruhen der Zulassung für Tetrazepam (2013); Einschränkung von Tolperison auf Spastik nach Schlaganfall (2012).
+- Deutsche Gesellschaft für Tropenmedizin (DTG): Empfehlungen zur Reiseapotheke und Malariavorbeugung.
 - ST 31-91B, [Anhang F](f_sterilisation.md) (Sterilisation) und [Kapitel 22](22_primitive_medizin.md).
