@@ -1042,6 +1042,45 @@
    "archive": "",
    "pdf_only": true,
    "chapters": []
+  },
+  {
+   "id": "hospcorps1939",
+   "year": 1939,
+   "title": {
+    "de": "Handbuch des Sanitätskorps der US-Marine 1939 (Übersetzung der ersten 800 Seiten)",
+    "en": "Handbook of the Hospital Corps, United States Navy, 1939"
+   },
+   "orig": "Handbook of the Hospital Corps, U. S. Navy",
+   "publisher": "Bureau of Medicine and Surgery, Navy Department",
+   "archive": "HandbookOfTheHospitalCorpsUSN1939",
+   "scan": {
+    "dir": "hospcorps1939/pages",
+    "pattern": "p-%04d.png"
+   },
+   "chapters": [
+    {
+     "file": "00_vorwort",
+     "title": {
+      "de": "Vorwort und Zu dieser Übersetzung",
+      "en": "Letter of promulgation, foreword, contents"
+     },
+     "scan": [
+      2,
+      6
+     ]
+    },
+    {
+     "file": "07_krankenkost",
+     "title": {
+      "de": "Kap. VII – Krankenkost und Verpflegung der Kranken",
+      "en": "Ch. VII – Diets and Messing for the Sick"
+     },
+     "scan": [
+      589,
+      607
+     ]
+    }
+   ]
   }
  ]
 }
