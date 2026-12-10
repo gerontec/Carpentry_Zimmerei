@@ -1070,6 +1070,17 @@
      ]
     },
     {
+     "file": "01_geschichte",
+     "title": {
+      "de": "Kap. I – Geschichte des Sanitätskorps",
+      "en": "Ch. I – History of the Hospital Corps"
+     },
+     "scan": [
+      7,
+      9
+     ]
+    },
+    {
      "file": "07_krankenkost",
      "title": {
       "de": "Kap. VII – Krankenkost und Verpflegung der Kranken",
