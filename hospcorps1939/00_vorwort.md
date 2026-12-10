@@ -110,7 +110,7 @@ Kapitel XI (Verpflegungsaufsicht, Todesfälle) und Kapitel XII (Fachgebiete, dar
 | VI.6 | Feldhygiene | 521–563 | offen |
 | VI.7–9 | Expeditionsstreitkräfte, Landungskorps, Landstreife | 564–578 | offen |
 | [VII](07_krankenkost.md) | Krankenkost und Verpflegung der Kranken (Vitamine, Skorbut, Pellagra, Kostformen, Rezepte) | 579–598 | übersetzt |
-| VIII | Pharmazie | 599–642 | offen |
+| [VIII](08_pharmazie.md) | Pharmazie (Maße und Gewichte, Arbeitsverfahren, Arzneiformen der USP XI, Rezeptur, Unverträglichkeit, Winke) | 599–642 | übersetzt |
 | IX | Chemie | 643–734 | offen |
 | X | Anästhesie | 735–748 | offen |
 | XI.1 | Verwaltung und allgemeiner Schreibdienst | 749–773 | offen |
