@@ -1034,10 +1034,10 @@
    "id": "llm-kopplung",
    "year": 2026,
    "title": {
-    "de": "Wissensübergabe zwischen Sprachmodellen",
-    "en": "Knowledge Transfer between Language Models"
+    "de": "Lokales LLM",
+    "en": "Local LLM"
    },
-   "orig": "Knowledge Transfer between Language Models",
+   "orig": "Local LLM",
    "publisher": "heissa.de",
    "archive": "",
    "pdf_only": true,

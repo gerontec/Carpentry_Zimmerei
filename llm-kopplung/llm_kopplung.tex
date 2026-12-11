@@ -7,7 +7,7 @@
 \usepackage{enumitem}\setlist{itemsep=1pt,parsep=0pt,topsep=2pt}
 \usepackage{amsmath,amssymb,booktabs,tabularx,array}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Knowledge Transfer between Language Models / Wissensübergabe zwischen Sprachmodellen}}
+\hypersetup{pdftitle={Local LLM / Lokales LLM}}
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
@@ -21,7 +21,7 @@
 \renewcommand{\theHequation}{\langid.\arabic{equation}}
 
 \begin{document}
-\parthead{Knowledge Transfer between Language Models}{Pointers, shared knowledge and the required message}{8 December 2026\\[2pt]\small (Deutsche Übersetzung ab Seite~\pageref{de})}
+\parthead{Local LLM}{Knowledge transfer between language models, information capacity after Shannon,\\ Qwen4 on one workstation (memory, CPU and GPU load, tokens per second), uncensored open weights}{8 December 2026, extended 11 December 2026\\[2pt]\small (Deutsche Übersetzung ab Seite~\pageref{de})}
 
 \section*{Key message}
 A language model $X$ can hand knowledge to a model $Y$ very briefly if it refers to shared
@@ -170,12 +170,257 @@ assumptions. (2), (3) and (5) are our own formalisation. $H$ and $I$ can hardly 
 real knowledge. What can be measured are $\Delta$, $q$ and the token counts, and $\rho$ can be estimated
 with a set of questions with known answers.
 
+\section{Field test: two models, one memory (11 December 2026)}
+\label{field-en}
+$X$ was Claude Opus~5.5, $Y$ a local Qwen4-35B-A3B (Q4\_K\_M), and the source $W$ was Python~3.14 itself.
+A pointer is a name such as \texttt{functools.cache}; $W$ decides by machine whether it exists.
+
+\subsection{Method}
+\begin{enumerate}
+\item Each model first lists its pointers without seeing the other's list (free recall).
+\item Each then judges the pointers only the other has named (recognition: yes, no, unclear).
+\item $W$ checks every pointer. A model \emph{knows} a pointer only if it claims it and $W$ confirms it.
+\end{enumerate}
+Neither model remembers the exchange. The only memory is a database table to which lines are
+appended and never changed; union, intersection and difference are views on it. A correction
+is therefore a new line, and \textbf{the latest verdict of the source must count}. An earlier
+version took the maximum of all verdicts, so a wrong confirmation could never be withdrawn. This
+has been fixed.
+
+\subsection{Result}
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Six Python modules, 93 pointers, all checked & Pointers\\
+\midrule
+Union (known to at least one) & 77\\
+Intersection (known to both) & 76\\
+Only $X$ / only $Y$ & 0 / 1\\
+Wrongly claimed by $X$ / by $Y$ & 0 / 16\\
+\bottomrule
+\end{tabular}
+\end{center}
+The real knowledge is almost the same; the difference lies in the invented names. A second run on
+scientific literature is invalid, because a safety filter blocked three answers of $X$. A blocked
+answer says nothing about knowledge.
+
+\subsection{How fast can knowledge be read out?}
+By Shannon, the question ``does $Y$ know pointer $z$?'' yields at most 1~bit. Having $Y$ write
+text for it wastes many tokens on that bit. Instead, the probability of the first token ``yes'' can be read.
+
+\begin{tabularx}{\textwidth}{@{}LrL@{}}
+\toprule
+Method (measured with $Y$) & Pointers/s & Quality\\
+\midrule
+Judgement written as text & about 0.6 & (measured in the second run)\\
+One token per pointer, probability read & 1.0 & usable: AUC 0.88 (49 pointers); 3 of 19 invented names accepted\\
+93 answers as one string of 0 and 1 & 12.3 & unusable: only 8 of 52 real names recognised\\
+\bottomrule
+\end{tabularx}
+
+One token alone is hardly faster, because the server recomputed the whole prompt of 52 tokens each
+time. If the instruction is computed once and many pointers follow in parallel, 15 to 20
+pointers/s should be possible. \emph{This is an estimate and has not been tested.} If only the size of the sets
+matters, about 400 random pointers give $\pm5$ percentage points, however large the topic is.
+
+\subsection{How much knowledge fits into the model?}
+The file has 34.75~GiB, or $3.0\cdot10^{11}$ bits. It cannot hold more than that. Its header shows
+56.4 instead of 35~billion parameters: 35.9~billion form the network, 20.5~billion a lookup table with
+160~million rows, addressed by sequences of up to three tokens.
+
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+Limit & Network only & With table\\
+\midrule
+Absolute (file size) & 23~GB & 37~GB\\
+Memorised text, 3.6 bits per parameter \cite{morris} & 16~GB & 25~GB\\
+Retrievable facts, 2 bits per parameter \cite{allenzhu} & 9~GB & 14~GB\\
+The same with 4-bit weights, 0.7 bits per parameter \cite{allenzhu} & 3~GB & 5~GB\\
+\bottomrule
+\end{tabularx}
+
+So about 3 to 14~GB of retrievable facts, or 0.8 to 3.8~billion facts at an assumed 30~bits each. The upper
+value is uncertain: the research values come from ordinary networks, mostly much smaller ones, not from such tables.
+Even at 20~bits per second, reading out the whole file would take more than 400~years. Only a chosen topic
+can be queried, which is why measuring $\Delta$ per topic remains the right way.
+
+\section{What Shannon says about the capacity of 35 billion parameters}
+Section~8 gave the numbers; this section explains where they come from.
+
+\subsection{Information is a choice}
+Shannon measures information by the choice it settles \cite{shannon48}. A message that picks one of $N$
+equally likely possibilities carries $\log_2 N$ bits. A fact that singles out one answer among about a
+billion plausible ones (a date, a name, a number) therefore carries about $\log_2 10^9 \approx 30$~bits. A fact the
+receiver could largely guess carries less: what is predictable is not information. This is why Section~8
+counts facts at an assumed 30~bits each.
+
+\subsection{A memory cannot hold more than its bits}
+A memory of $B$ bits can be in at most $2^B$ different states. To store one of $M$ different contents it must
+distinguish $M$ states, so $M \le 2^B$, and the information it holds is at most $\log_2 M \le B$ bits. No coding
+can beat this counting argument. For the model file:
+\[
+B = 34.75~\text{GiB} \times 8.59\cdot10^{9}~\tfrac{\text{bits}}{\text{GiB}} \approx 3.0\cdot10^{11}~\text{bits}.
+\]
+This is the absolute upper limit for everything the model knows and can do, language included. The
+35.9~billion network parameters take $23$~GB of it, the lookup table the rest.
+
+\subsection{Why a trained network holds much less}
+A parameter stored with 4 to 16~bits is not a free memory cell:
+\begin{itemize}
+\item \textbf{Training cannot set every bit freely.} Gradient descent changes parameters together and by small
+steps. Measured on models trained on random strings, which cannot be compressed, GPT-like networks store
+about 3.6~bits per parameter, whatever their size \cite{morris}.
+\item \textbf{Knowledge that can be retrieved is less than memorised text.} For facts that have to be recalled
+on a question, about 2~bits per parameter were measured, and only about 0.7~bits once the weights are stored
+with 4~bits \cite{allenzhu}. The model here uses about 5~bits per weight.
+\item \textbf{Language and skills share the capacity.} Grammar, style, code and reasoning use the same parameters
+as the facts, and the same fact is often stored in several forms.
+\end{itemize}
+Applied to 35.9 (network) and 56.4 (with the table) billion parameters, this gives the three rows of the table in
+Section~8: 16 to 25~GB memorised text, 9 to 14~GB retrievable facts with full weights, 3 to 5~GB with 4-bit weights.
+
+\subsection{What that means}
+At 30~bits per fact, 3 to 14~GB are 0.8 to 3.8~billion facts. For comparison, English text carries about 1~bit per
+character \cite{shannon51}; 14~GB of facts correspond to about $10^{11}$ characters of such text, some 50~million book
+pages. The limit also explains the measured errors: a model that cannot hold everything it has read fills the gaps
+with the most probable answer, and a wrong but probable name is exactly that. Finally, the channel out of the model is
+narrow: a question and its answer reveal only a few bits, so the content can only be sampled by topic, never read out
+completely.
+
+\section{Qwen4 locally: hardware, memory and speed (11 December 2026)}
+The model $Y$ of the field test runs on one workstation in the house, without any internet service.
+All figures in this section were measured on 11 December 2026 on one ordinary office workstation, a Dell Precision 3660 with 64~GB of RAM and a very old NVIDIA Tesla P4 graphics card, a datacentre card from 2016. No current GPU was involved.
+
+\subsection{Machine and model}
+\begin{tabularx}{\textwidth}{@{}P{38mm}L@{}}
+\toprule
+CPU & Intel Core i7-12700, 12 cores, 20 threads, 25~MB L3 cache\\
+Computer & Dell Precision 3660 (tower workstation)\\
+RAM & 64~GB installed (62~GiB usable), no swap for the model\\
+GPU & NVIDIA Tesla P4, a ten-year-old datacentre card (Pascal, 2016): 7.5~GiB, 75~W, PCIe~3.0 x16, passively cooled\\
+Model & Qwen4-35B-A3B, uncensored edition, quantised Q4\_K\_M: one GGUF file of 37.3~GB on NVMe.
+A mixture of experts: of the 35.9~billion network parameters only about 3~billion are used per token\\
+Software & llama.cpp (build b13156), compiled with CUDA for the P4; an OpenAI-compatible server\\
+\bottomrule
+\end{tabularx}
+
+\subsection{Hybrid use of GPU and CPU}
+The whole file does not fit into the 7.5~GiB of the P4. The server therefore splits the model by
+its parts, not by its layers (\texttt{--n-gpu-layers 99 --n-cpu-moe 99}):
+\begin{itemize}
+\item \textbf{On the GPU:} attention, the shared weights and the context store of all layers, together
+about 4.7~GiB of VRAM. This part works on every token and on the whole prompt.
+\item \textbf{In RAM, computed by the CPU:} all experts. Each token needs only the few experts its router
+chooses, so the CPU reads only a small part of them per token. Six threads do this work.
+\end{itemize}
+The file is mapped into memory, not copied. After the first run the operating system keeps it in its file
+cache, and the next start is fast. Directly after a restart the first request is slow: the prompt was
+processed at about 87 instead of 220 tokens per second while the file was still being read from the NVMe.
+
+\subsection{Memory and CPU load}
+\begin{tabularx}{\textwidth}{@{}Lr@{}}
+\toprule
+Measured value & Amount\\
+\midrule
+VRAM on the P4 & 4.7~GiB of 7.5\\
+Server process in RAM (resident) & 24.1~GiB\\
+\quad of it the mapped model file (file cache) & 21.1~GiB\\
+\quad of it own memory (context store, buffers) & 2.9~GiB\\
+RAM used by the whole machine, without file cache & 8~GiB of 62\\
+CPU during a benchmark run, average & 1.5 cores\\
+P4 power draw at rest & 24~W\\
+\bottomrule
+\end{tabularx}
+
+The file cache can be released at any time, so other programs are not pushed out. The service runs with a
+low priority (nice 15) and is guaranteed 30~GiB of memory before the operating system reclaims any of it.
+The context holds 65\,536 tokens; only one request is processed at a time.
+
+\subsection{Speed}
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+Measurement & Prompt (tokens/s) & Answer (tokens/s)\\
+\midrule
+Benchmark, median of 3 runs, file in the cache & 221 & 21.2\\
+First run after a restart & 87 & --\\
+Real coding session, 48 requests (20:22--20:36) & 99 (max.~192) & 18.7 (16.3--20.6)\\
+\bottomrule
+\end{tabularx}
+
+In the coding session the context grew to over 8\,000 tokens per request. Of 1.28~million context tokens
+only 35\,000 had to be computed; the rest came from the server's prompt cache, because each request repeats
+the previous conversation. A request took 12~s on average and 52~s at most. 21~tokens per second is about
+the speed of fast reading; a long agent step still takes minutes.
+
+\subsection{A second quantisation for comparison}
+The same day a 3-bit quantisation of the original (censored) Qwen4 by ISTA-DASLab was tried, with an extra
+token prediction (MTP). It needed less memory and was slightly faster, but refuses like the original model:
+
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+ & Q4\_K\_M, uncensored & IQ3\_XXS + MTP\\
+\midrule
+VRAM & 4.7~GiB & 4.4~GiB\\
+RAM resident & 19.5~GiB & 15.0~GiB\\
+CPU, average & 1.5 cores & 2.2 cores\\
+Prompt / answer (tokens/s) & 219 / 21.3 & 244 / 22.4\\
+Coding test, 30 tasks in Python, Rust, C & 24 solved & 22 solved\\
+\bottomrule
+\end{tabularx}
+
+The difference in the coding test is within the noise. The uncensored Q4\_K\_M stayed the default.
+
+\subsection{What the machine cannot do}
+Fine-tuning the model would need about 48~GB of VRAM; the P4 has 7.5. Knowledge is therefore added by
+retrieval from the own knowledge base (RAG), not by training. Every request to the server is logged with an
+English topic in a database table, so it can later be checked where the local model was sufficient.
+
+In the coding session of the same evening the model used its tools reliably and looked up the syntax it
+needed by itself. It misread one dimensional instruction, however (it moved a door instead of widening it)
+and asserted a direction without checking it. Its answers should therefore be checked where measurements
+matter.
+
+\section{Uncensored open weights}
+\subsection{Open weights are not open source}
+The model's weights are published and may be downloaded, run, changed and passed on under the Apache~2.0 licence.
+Training data and training code are not published, so the model cannot be rebuilt or checked from its sources.
+Open weights are enough for what matters here: the model runs offline, no request leaves the house, and nobody can
+change or withdraw it remotely.
+
+\subsection{Where the model comes from}
+\begin{tabularx}{\textwidth}{@{}P{38mm}L@{}}
+\toprule
+Base model & Qwen4-35B-A3B of the Qwen team (Alibaba)\\
+Uncensored edition & OpenUncensored/Qwen4-35B-A3B-Uncensored on Hugging Face, 113.7~GB of bf16 weights,
+Apache~2.0; downloaded, checked against SHA-256 sums and archived\\
+In use & a Q4\_K\_M file of 37.3~GB; for comparison also quantised from the archived weights with
+llama.cpp's own tools (bf16 GGUF, then \texttt{llama-quantize})\\
+\bottomrule
+\end{tabularx}
+
+\subsection{What ``uncensored'' means}
+A chat model learns to refuse certain requests. In such models refusing is largely carried by one direction in the
+model's internal activations \cite{arditi}. An uncensored edition changes the weights so that this direction no longer
+acts; the knowledge itself is not changed. In the weights of the edition used here the change lies in layers 8 to 33.
+The 3-bit file of Section~10 was made from the original model: there these layers have the original values, and it
+refuses like the original.
+
+\subsection{Consequences}
+\begin{itemize}
+\item The model answers questions on medicine, security, chemistry or history that the original refuses or evades.
+\item It has no safety net either: it also answers harmful requests, and its mistakes are not softened by
+refusals. Responsibility lies entirely with the user.
+\item Removing refusals adds no knowledge and no care. The errors measured in the field test (invented names,
+unchecked claims) remain.
+\item The licence requires keeping its notice when the weights are passed on.
+\end{itemize}
+
 \clearpage
 \selectlanguage{ngerman}
 \renewcommand{\langid}{de}
 \setcounter{section}{0}\setcounter{equation}{0}
 \phantomsection\label{de}
-\parthead{Wissensübergabe zwischen Sprachmodellen}{Zeiger, gemeinsames Wissen und die nötige Nachricht}{8. Dezember 2026\\[2pt]\small (Übersetzung der englischen Fassung)}
+\parthead{Lokales LLM}{Wissensübergabe zwischen Sprachmodellen, Informationskapazität nach Shannon,\\ Qwen4 auf einer Workstation (Speicher, CPU- und GPU-Last, Token pro Sekunde), unzensierte offene Gewichte}{8. Dezember 2026, ergänzt am 11. Dezember 2026\\[2pt]\small (Übersetzung der englischen Fassung)}
 
 \section*{Kernaussage}
 Ein Sprachmodell $X$ kann Wissen sehr kurz an ein Modell $Y$ übergeben, wenn es auf
@@ -326,8 +571,256 @@ genannten Annahmen. (2), (3) und (5) sind eine eigene Formalisierung. $H$ und $I
 echtes Wissen kaum direkt berechnen. Messbar sind $\Delta$, $q$ und die Tokenzahlen, und $\rho$
 lässt sich mit einem Fragenkatalog mit bekannten Antworten schätzen.
 
+\section{Praxistest: zwei Modelle, ein Gedächtnis (11. Dezember 2026)}
+\label{field-de}
+$X$ war Claude Opus~5.5, $Y$ ein lokales Qwen4-35B-A3B (Q4\_K\_M), und die Quelle $W$ war Python~3.14 selbst.
+Ein Zeiger ist ein Name wie \texttt{functools.cache}; ob es ihn gibt, entscheidet $W$ maschinell.
+
+\subsection{Verfahren}
+\begin{enumerate}
+\item Jedes Modell nennt zuerst seine Zeiger, ohne die Liste des anderen zu sehen (freier Abruf).
+\item Danach beurteilt jedes die Zeiger, die nur das andere genannt hat (Wiedererkennen: ja, nein, unklar).
+\item $W$ prüft jeden Zeiger. Ein Modell \emph{weiß} einen Zeiger nur, wenn es ihn nennt oder erkennt und $W$ ihn bestätigt.
+\end{enumerate}
+Keines der Modelle erinnert sich an den Austausch. Das einzige Gedächtnis ist eine Datenbanktabelle,
+an die nur angehängt wird; Vereinigung, Schnitt und Differenz sind Sichten darauf. Eine
+Korrektur ist also eine neue Zeile, und \textbf{es muss das jüngste Urteil der Quelle gelten}. Eine frühere
+Fassung nahm das Maximum aller Urteile, sodass sich eine falsche Bestätigung nie zurücknehmen ließ.
+Das ist behoben.
+
+\subsection{Ergebnis}
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Sechs Python-Module, 93 Zeiger, alle geprüft & Zeiger\\
+\midrule
+Vereinigung (mindestens einem bekannt) & 77\\
+Schnitt (beiden bekannt) & 76\\
+Nur $X$ / nur $Y$ & 0 / 1\\
+Fälschlich behauptet von $X$ / von $Y$ & 0 / 16\\
+\bottomrule
+\end{tabular}
+\end{center}
+Das echte Wissen ist fast gleich, der Unterschied liegt in den erfundenen Namen. Ein zweiter Lauf zu
+wissenschaftlicher Literatur ist ungültig, weil ein Sicherheitsfilter drei Antworten von $X$ blockierte.
+Eine blockierte Antwort sagt nichts über das Wissen.
+
+\subsection{Wie schnell lässt sich Wissen auslesen?}
+Nach Shannon liefert die Frage \glqq{}Kennt $Y$ den Zeiger $z$?\grqq{} höchstens 1~Bit. Lässt man $Y$ dafür
+Text schreiben, verbraucht dieses eine Bit viele Token. Stattdessen kann man die Wahrscheinlichkeit des ersten
+Tokens \glqq{}yes\grqq{} ablesen.
+
+\begin{tabularx}{\textwidth}{@{}LrL@{}}
+\toprule
+Methode (gemessen an $Y$) & Zeiger/s & Qualität\\
+\midrule
+Urteil als Text & ca.\ 0,6 & (im zweiten Lauf gemessen)\\
+Ein Token je Zeiger, Wahrscheinlichkeit abgelesen & 1,0 & brauchbar: AUC 0,88 (49 Zeiger); 3 von 19 erfundenen Namen akzeptiert\\
+93 Antworten als Kette aus 0 und 1 & 12,3 & unbrauchbar: nur 8 von 52 echten Namen erkannt\\
+\bottomrule
+\end{tabularx}
+
+Ein Token allein ist kaum schneller, weil der Server den ganzen Prompt von 52 Token jedes Mal neu
+rechnete. Wird die Anweisung nur einmal gerechnet und folgen viele Zeiger parallel, sollten 15 bis 20
+Zeiger/s möglich sein. \emph{Das ist eine Schätzung und nicht getestet.} Zählt nur die Größe der Mengen,
+genügen rund 400 zufällige Zeiger für $\pm5$ Prozentpunkte, egal wie groß das Thema ist.
+
+\subsection{Wie viel Wissen passt in das Modell?}
+Die Datei hat 34,75~GiB, also $3{,}0\cdot10^{11}$ Bit. Mehr kann sie nicht enthalten. Ihr Kopf nennt 56,4
+statt 35~Mrd.\ Parameter: 35,9~Mrd.\ bilden das Netz, 20,5~Mrd.\ eine Nachschlagetabelle mit 160~Mio.\
+Zeilen, die über Folgen von bis zu drei Token angesprochen wird.
+
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+Grenze & nur Netz & mit Tabelle\\
+\midrule
+Absolut (Dateigröße) & 23~GB & 37~GB\\
+Auswendig gelernter Text, 3,6 Bit je Parameter \cite{morris} & 16~GB & 25~GB\\
+Abrufbare Fakten, 2 Bit je Parameter \cite{allenzhu} & 9~GB & 14~GB\\
+Dasselbe bei 4-Bit-Gewichten, 0,7 Bit je Parameter \cite{allenzhu} & 3~GB & 5~GB\\
+\bottomrule
+\end{tabularx}
+
+Das sind etwa 3 bis 14~GB abrufbare Fakten, bei angenommenen 30~Bit je Fakt also 0,8 bis 3,8~Milliarden.
+Der obere Wert ist unsicher: Die Forschungswerte stammen von normalen, meist viel kleineren Netzen und
+nicht von solchen Tabellen. Selbst mit 20~Bit pro Sekunde würde das Auslesen der ganzen Datei über 400~Jahre
+dauern. Abfragen lässt sich nur ein gewähltes Thema, und darum bleibt die Messung von $\Delta$ je Thema
+der richtige Weg.
+
+\section{Was Shannon über die Kapazität von 35 Milliarden Parametern sagt}
+Abschnitt~8 nannte die Zahlen; dieser Abschnitt erklärt, woher sie kommen.
+
+\subsection{Information ist eine Auswahl}
+Shannon misst Information an der Auswahl, die sie trifft \cite{shannon48}. Eine Nachricht, die eine von $N$ gleich
+wahrscheinlichen Möglichkeiten auswählt, trägt $\log_2 N$ Bit. Ein Fakt, der eine Antwort aus etwa einer Milliarde
+denkbarer heraushebt (ein Datum, ein Name, eine Zahl), trägt also etwa $\log_2 10^9 \approx 30$~Bit. Ein Fakt, den der
+Empfänger weitgehend erraten könnte, trägt weniger: Was vorhersagbar ist, ist keine Information. Deshalb rechnet
+Abschnitt~8 mit angenommenen 30~Bit je Fakt.
+
+\subsection{Ein Speicher fasst nicht mehr als seine Bits}
+Ein Speicher mit $B$ Bit kann höchstens $2^B$ verschiedene Zustände annehmen. Um einen von $M$ verschiedenen Inhalten
+zu speichern, muss er $M$ Zustände unterscheiden, also $M \le 2^B$, und die gespeicherte Information ist höchstens
+$\log_2 M \le B$ Bit. Keine Codierung kommt an diesem Abzählargument vorbei. Für die Modelldatei:
+\[
+B = 34{,}75~\text{GiB} \times 8{,}59\cdot10^{9}~\tfrac{\text{Bit}}{\text{GiB}} \approx 3{,}0\cdot10^{11}~\text{Bit}.
+\]
+Das ist die absolute Obergrenze für alles, was das Modell weiß und kann, die Sprache eingeschlossen. Die
+35,9~Milliarden Netzparameter belegen davon 23~GB, die Nachschlagetabelle den Rest.
+
+\subsection{Warum ein trainiertes Netz viel weniger fasst}
+Ein Parameter mit 4 bis 16~Bit ist keine freie Speicherzelle:
+\begin{itemize}
+\item \textbf{Das Training kann nicht jedes Bit frei setzen.} Der Gradientenabstieg ändert Parameter gemeinsam und in
+kleinen Schritten. Gemessen an Modellen, die auf Zufallsfolgen trainiert wurden (die sich nicht komprimieren lassen),
+speichern GPT-artige Netze etwa 3,6~Bit je Parameter, unabhängig von ihrer Größe \cite{morris}.
+\item \textbf{Abrufbares Wissen ist weniger als auswendig gelernter Text.} Für Fakten, die auf eine Frage hin abgerufen
+werden müssen, wurden etwa 2~Bit je Parameter gemessen, und nur etwa 0,7~Bit, sobald die Gewichte mit 4~Bit gespeichert
+sind \cite{allenzhu}. Das Modell hier nutzt etwa 5~Bit je Gewicht.
+\item \textbf{Sprache und Fähigkeiten teilen sich die Kapazität.} Grammatik, Stil, Code und Schlussfolgern nutzen
+dieselben Parameter wie die Fakten, und derselbe Fakt ist oft in mehreren Formen gespeichert.
+\end{itemize}
+Auf 35,9 (Netz) und 56,4 (mit Tabelle) Milliarden Parameter angewandt, ergibt das die drei Zeilen der Tabelle in
+Abschnitt~8: 16 bis 25~GB auswendig gelernter Text, 9 bis 14~GB abrufbare Fakten bei vollen Gewichten, 3 bis 5~GB bei
+4-Bit-Gewichten.
+
+\subsection{Was das bedeutet}
+Bei 30~Bit je Fakt sind 3 bis 14~GB 0,8 bis 3,8~Milliarden Fakten. Zum Vergleich: Englischer Text trägt etwa 1~Bit je
+Zeichen \cite{shannon51}; 14~GB Fakten entsprechen etwa $10^{11}$ Zeichen solchen Textes, rund 50~Millionen Buchseiten.
+Die Grenze erklärt auch die gemessenen Fehler: Ein Modell, das nicht alles Gelesene fassen kann, füllt Lücken mit der
+wahrscheinlichsten Antwort, und ein falscher, aber wahrscheinlicher Name ist genau das. Schließlich ist der Kanal aus dem
+Modell heraus schmal: Frage und Antwort verraten nur wenige Bit; der Inhalt lässt sich daher nur nach Themen stichprobenartig
+abfragen, nie vollständig auslesen.
+
+\section{Qwen4 lokal: Hardware, Speicher und Geschwindigkeit (11. Dezember 2026)}
+Das Modell $Y$ aus dem Praxistest läuft auf einer Workstation im Haus, ohne Dienst aus dem Internet.
+Alle Zahlen dieses Abschnitts wurden am 11. Dezember 2026 auf einer gewöhnlichen Büro-Workstation gemessen, einem Dell Precision 3660 mit 64~GB RAM und einer uralten NVIDIA-Tesla-P4-Grafikkarte, einer Rechenzentrumskarte von 2016. Eine aktuelle GPU war nicht beteiligt.
+
+\subsection{Rechner und Modell}
+\begin{tabularx}{\textwidth}{@{}P{38mm}L@{}}
+\toprule
+CPU & Intel Core i7-12700, 12 Kerne, 20 Threads, 25~MB L3-Cache\\
+Rechner & Dell Precision 3660 (Tower-Workstation)\\
+RAM & 64~GB eingebaut (62~GiB nutzbar), kein Auslagern für das Modell\\
+GPU & NVIDIA Tesla P4, eine zehn Jahre alte Rechenzentrumskarte (Pascal, 2016): 7,5~GiB, 75~W, PCIe~3.0 x16, passiv gekühlt\\
+Modell & Qwen4-35B-A3B, unzensierte Ausgabe, quantisiert Q4\_K\_M: eine GGUF-Datei mit 37,3~GB auf NVMe.
+Ein Mixture-of-Experts-Modell: Von den 35,9~Milliarden Netzparametern werden je Token nur etwa 3~Milliarden benutzt\\
+Software & llama.cpp (Build b13156), mit CUDA für die P4 übersetzt; ein OpenAI-kompatibler Server\\
+\bottomrule
+\end{tabularx}
+
+\subsection{Hybride Nutzung von GPU und CPU}
+Die ganze Datei passt nicht in die 7,5~GiB der P4. Der Server teilt das Modell deshalb nach seinen Teilen
+auf, nicht nach Schichten (\texttt{--n-gpu-layers 99 --n-cpu-moe 99}):
+\begin{itemize}
+\item \textbf{Auf der GPU:} Attention, die gemeinsamen Gewichte und der Kontextspeicher aller Schichten,
+zusammen etwa 4,7~GiB VRAM. Dieser Teil arbeitet bei jedem Token und beim ganzen Prompt.
+\item \textbf{Im RAM, gerechnet von der CPU:} alle Experten. Jedes Token braucht nur die wenigen Experten,
+die sein Router wählt; die CPU liest je Token also nur einen kleinen Teil davon. Sechs Threads erledigen das.
+\end{itemize}
+Die Datei wird in den Speicher eingeblendet, nicht kopiert. Nach dem ersten Lauf hält das Betriebssystem sie im
+Dateicache, und der nächste Start geht schnell. Direkt nach einem Neustart ist die erste Anfrage langsam: Der
+Prompt lief mit etwa 87 statt 220 Token pro Sekunde, solange die Datei noch von der NVMe gelesen wurde.
+
+\subsection{Speicher und CPU-Last}
+\begin{tabularx}{\textwidth}{@{}Lr@{}}
+\toprule
+Messwert & Menge\\
+\midrule
+VRAM auf der P4 & 4,7~GiB von 7,5\\
+Serverprozess im RAM (resident) & 24,1~GiB\\
+\quad davon die eingeblendete Modelldatei (Dateicache) & 21,1~GiB\\
+\quad davon eigener Speicher (Kontextspeicher, Puffer) & 2,9~GiB\\
+RAM-Belegung des ganzen Rechners ohne Dateicache & 8~GiB von 62\\
+CPU während eines Benchmarklaufs, Mittel & 1,5 Kerne\\
+Leistungsaufnahme der P4 in Ruhe & 24~W\\
+\bottomrule
+\end{tabularx}
+
+Den Dateicache kann das System jederzeit freigeben; andere Programme werden also nicht verdrängt. Der Dienst
+läuft mit niedriger Priorität (nice 15), und 30~GiB Speicher sind ihm garantiert, bevor das Betriebssystem
+etwas davon zurückholt. Der Kontext fasst 65\,536 Token; es wird immer nur eine Anfrage gleichzeitig bearbeitet.
+
+\subsection{Geschwindigkeit}
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+Messung & Prompt (Token/s) & Antwort (Token/s)\\
+\midrule
+Benchmark, Median aus 3 Läufen, Datei im Cache & 221 & 21,2\\
+Erster Lauf nach einem Neustart & 87 & --\\
+Echte Programmiersitzung, 48 Anfragen (20:22--20:36) & 99 (max.~192) & 18,7 (16,3--20,6)\\
+\bottomrule
+\end{tabularx}
+
+In der Programmiersitzung wuchs der Kontext auf über 8\,000 Token je Anfrage. Von 1,28~Millionen Kontext-Token
+mussten nur 35\,000 neu berechnet werden; der Rest kam aus dem Prompt-Cache des Servers, weil jede Anfrage das
+bisherige Gespräch wiederholt. Eine Anfrage dauerte im Mittel 12~s, höchstens 52~s. 21~Token pro Sekunde
+entsprechen etwa schnellem Lesen; ein langer Agentenschritt dauert trotzdem Minuten.
+
+\subsection{Eine zweite Quantisierung zum Vergleich}
+Am selben Tag wurde eine 3-Bit-Quantisierung des originalen (zensierten) Qwen4 von ISTA-DASLab getestet, mit
+zusätzlicher Token-Vorhersage (MTP). Sie brauchte weniger Speicher und war etwas schneller, verweigert aber wie das
+Originalmodell:
+
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+ & Q4\_K\_M, unzensiert & IQ3\_XXS + MTP\\
+\midrule
+VRAM & 4,7~GiB & 4,4~GiB\\
+RAM resident & 19,5~GiB & 15,0~GiB\\
+CPU, Mittel & 1,5 Kerne & 2,2 Kerne\\
+Prompt / Antwort (Token/s) & 219 / 21,3 & 244 / 22,4\\
+Programmiertest, 30 Aufgaben in Python, Rust, C & 24 gelöst & 22 gelöst\\
+\bottomrule
+\end{tabularx}
+
+Der Unterschied im Programmiertest liegt im Rauschen. Das unzensierte Q4\_K\_M blieb Standard.
+
+\subsection{Was der Rechner nicht kann}
+Ein Fine-Tuning des Modells bräuchte etwa 48~GB VRAM; die P4 hat 7,5. Wissen kommt deshalb über die Suche in der
+eigenen Wissensbasis dazu (RAG), nicht durch Training. Jede Anfrage an den Server wird mit einem englischen Thema
+in einer Datenbanktabelle protokolliert; später lässt sich so prüfen, wo das lokale Modell ausgereicht hat.
+
+In der Programmiersitzung am selben Abend bediente das Modell seine Werkzeuge zuverlässig und schlug die nötige
+Syntax selbst nach. Eine Maßangabe verstand es aber falsch (es verschob eine Tür, statt sie zu verbreitern), und es
+behauptete eine Richtung, ohne sie zu prüfen. Wo es auf Maße ankommt, sind seine Antworten deshalb zu prüfen.
+
+\section{Unzensierte offene Gewichte (uncensored open weights)}
+\subsection{Offene Gewichte sind nicht Open Source}
+Die Gewichte des Modells sind veröffentlicht und dürfen unter der Apache-2.0-Lizenz heruntergeladen, betrieben, verändert
+und weitergegeben werden. Trainingsdaten und Trainingscode sind nicht veröffentlicht; das Modell lässt sich also nicht aus
+seinen Quellen nachbauen oder prüfen. Für das, worauf es hier ankommt, reichen offene Gewichte: Das Modell läuft offline,
+keine Anfrage verlässt das Haus, und niemand kann es aus der Ferne ändern oder zurückziehen.
+
+\subsection{Woher das Modell kommt}
+\begin{tabularx}{\textwidth}{@{}P{38mm}L@{}}
+\toprule
+Grundmodell & Qwen4-35B-A3B des Qwen-Teams (Alibaba)\\
+Unzensierte Ausgabe & OpenUncensored/Qwen4-35B-A3B-Uncensored auf Hugging Face, 113,7~GB bf16-Gewichte,
+Apache~2.0; heruntergeladen, gegen SHA-256-Summen geprüft und archiviert\\
+Im Einsatz & eine Q4\_K\_M-Datei mit 37,3~GB; zum Vergleich auch selbst aus den archivierten Gewichten quantisiert,
+mit den Werkzeugen von llama.cpp (bf16-GGUF, dann \texttt{llama-quantize})\\
+\bottomrule
+\end{tabularx}
+
+\subsection{Was „unzensiert“ heißt}
+Ein Chatmodell lernt, bestimmte Anfragen zu verweigern. In solchen Modellen hängt das Verweigern weitgehend an einer
+Richtung in den inneren Aktivierungen \cite{arditi}. Eine unzensierte Ausgabe ändert die Gewichte so, dass diese Richtung
+nicht mehr wirkt; das Wissen selbst bleibt unverändert. In den Gewichten der hier benutzten Ausgabe liegt die Änderung in
+den Schichten 8 bis 33. Die 3-Bit-Datei aus Abschnitt~10 wurde aus dem Originalmodell erzeugt: Dort haben diese Schichten
+die Originalwerte, und sie verweigert wie das Original.
+
+\subsection{Folgen}
+\begin{itemize}
+\item Das Modell beantwortet Fragen zu Medizin, Sicherheit, Chemie oder Geschichte, die das Original verweigert oder umgeht.
+\item Es hat aber auch kein Sicherheitsnetz: Es beantwortet auch schädliche Anfragen, und seine Fehler werden nicht durch
+Verweigerungen abgefedert. Die Verantwortung liegt ganz beim Nutzer.
+\item Das Entfernen der Verweigerung bringt kein Wissen und keine Sorgfalt dazu. Die im Praxistest gemessenen Fehler
+(erfundene Namen, ungeprüfte Behauptungen) bleiben.
+\item Die Lizenz verlangt, ihren Hinweis bei der Weitergabe der Gewichte beizubehalten.
+\end{itemize}
+
 \renewcommand{\refname}{References / Literatur}
-\begin{thebibliography}{9}\raggedright\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\begin{thebibliography}{99}\raggedright\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
 \bibitem{shannon48} C.~E. Shannon: \emph{A Mathematical Theory of Communication}. Bell System Technical Journal 27, 379--423, 623--656, 1948.
 \bibitem{shannon51} C.~E. Shannon: \emph{Prediction and Entropy of Printed English}. Bell System Technical Journal 30(1), 50--64, 1951.
 \bibitem{slepianwolf} D. Slepian, J.~K. Wolf: \emph{Noiseless Coding of Correlated Information Sources}. IEEE Transactions on Information Theory 19(4), 471--480, 1973.
@@ -336,5 +829,8 @@ lässt sich mit einem Fragenkatalog mit bekannten Antworten schätzen.
 \bibitem{huh} M. Huh, B. Cheung, T. Wang, P. Isola: \emph{Position: The Platonic Representation Hypothesis}. ICML 2024, PMLR 235, 20617--20642. arXiv:2405.07987.
 \bibitem{vec2vec} R. Jha, C. Zhang, V. Shmatikov, J.~X. Morris: \emph{Harnessing the Universal Geometry of Embeddings}. 2025. arXiv:2505.12540.
 \bibitem{kim} E. Kim, A. Garg, K. Peng, N. Garg: \emph{Correlated Errors in Large Language Models}. ICML 2025, PMLR 267, 30038--30066. arXiv:2506.07962.
+\bibitem{morris} J.~X. Morris, C. Sitawarin, C. Guo, N. Kokhlikyan, G.~E. Suh, A.~M. Rush, K. Chaudhuri, S. Mahloujifar: \emph{How much do language models memorize?} 2025. arXiv:2505.24832.
+\bibitem{allenzhu} Z. Allen-Zhu, Y. Li: \emph{Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws}. 2024. arXiv:2404.05405.
+\bibitem{arditi} A. Arditi, O. Obeso, A. Syed, D. Paleka, N. Panickssery, W. Gurnee, N. Nanda: \emph{Refusal in Language Models Is Mediated by a Single Direction}. NeurIPS 2024. arXiv:2406.11717.
 \end{thebibliography}
 \end{document}
