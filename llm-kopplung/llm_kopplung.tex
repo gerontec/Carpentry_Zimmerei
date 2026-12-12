@@ -21,7 +21,7 @@
 \renewcommand{\theHequation}{\langid.\arabic{equation}}
 
 \begin{document}
-\parthead{Local LLM}{Knowledge transfer between language models, information capacity after Shannon,\\ Qwen4 on one workstation (memory, CPU and GPU load, tokens per second), uncensored open weights}{8 December 2026, extended 11 December 2026\\[2pt]\small (Deutsche Übersetzung ab Seite~\pageref{de})}
+\parthead{Local LLM}{Knowledge transfer between language models, information capacity after Shannon,\\ Qwen4 on one workstation (memory, CPU and GPU load, tokens per second), uncensored open weights}{8 December 2026, extended 12 December 2026\\[2pt]\small (Deutsche Übersetzung ab Seite~\pageref{de})}
 
 \section*{Key message}
 A language model $X$ can hand knowledge to a model $Y$ very briefly if it refers to shared
@@ -352,6 +352,34 @@ only 35\,000 had to be computed; the rest came from the server's prompt cache, b
 the previous conversation. A request took 12~s on average and 52~s at most. 21~tokens per second is about
 the speed of fast reading; a long agent step still takes minutes.
 
+\subsection{Without the GPU: CPU only (12 December 2026)}
+How much does the old P4 contribute? The same uncensored Q4\_K\_M file was started a second time with a
+llama.cpp build without CUDA (build 4168), 8 threads, 4\,096 tokens context, beside the running server. The
+same short test then went to both servers: a prompt of 554 tokens without prompt cache and 64 generated
+tokens; three runs on the CPU, two on the hybrid server. The first run is listed separately; the speed
+column is the value of the later runs.
+
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+ & CPU only & Hybrid (P4 + CPU)\\
+\midrule
+Prompt (tokens/s), first run & 50 & 111\\
+Prompt (tokens/s) & 87--90 & 181\\
+Answer (tokens/s), first run & 12.9 & 20.9\\
+Answer (tokens/s) & 14.4 & 21.8\\
+Duration of one request & 10.7~s & 6.0~s\\
+CPU, average & 7.0 cores & 1.3--1.7 cores\\
+RAM resident & 32.2~GiB & 23.4~GiB\\
+\bottomrule
+\end{tabularx}
+
+Without the GPU the model still answers at about two thirds of the speed (14 instead of 22 tokens per
+second), which is enough to read along. Reading the prompt takes twice as long, because the attention and the
+shared layers are now computed by the CPU as well, and the processor is busy with seven cores instead of one
+and a half. The ten-year-old P4 is thus worth a factor of about 1.5 in answer speed and 2 in prompt speed,
+and it leaves the CPU free for other work. A machine with 64~GB of RAM and no graphics card at all can run
+the model.
+
 \subsection{A second quantisation for comparison}
 The same day a 3-bit quantisation of the original (censored) Qwen4 by ISTA-DASLab was tried, with an extra
 token prediction (MTP). It needed less memory and was slightly faster, but refuses like the original model:
@@ -420,7 +448,7 @@ unchecked claims) remain.
 \renewcommand{\langid}{de}
 \setcounter{section}{0}\setcounter{equation}{0}
 \phantomsection\label{de}
-\parthead{Lokales LLM}{Wissensübergabe zwischen Sprachmodellen, Informationskapazität nach Shannon,\\ Qwen4 auf einer Workstation (Speicher, CPU- und GPU-Last, Token pro Sekunde), unzensierte offene Gewichte}{8. Dezember 2026, ergänzt am 11. Dezember 2026\\[2pt]\small (Übersetzung der englischen Fassung)}
+\parthead{Lokales LLM}{Wissensübergabe zwischen Sprachmodellen, Informationskapazität nach Shannon,\\ Qwen4 auf einer Workstation (Speicher, CPU- und GPU-Last, Token pro Sekunde), unzensierte offene Gewichte}{8. Dezember 2026, ergänzt am 12. Dezember 2026\\[2pt]\small (Übersetzung der englischen Fassung)}
 
 \section*{Kernaussage}
 Ein Sprachmodell $X$ kann Wissen sehr kurz an ein Modell $Y$ übergeben, wenn es auf
@@ -755,6 +783,32 @@ In der Programmiersitzung wuchs der Kontext auf über 8\,000 Token je Anfrage. V
 mussten nur 35\,000 neu berechnet werden; der Rest kam aus dem Prompt-Cache des Servers, weil jede Anfrage das
 bisherige Gespräch wiederholt. Eine Anfrage dauerte im Mittel 12~s, höchstens 52~s. 21~Token pro Sekunde
 entsprechen etwa schnellem Lesen; ein langer Agentenschritt dauert trotzdem Minuten.
+
+\subsection{Ohne GPU: nur die CPU (12. Dezember 2026)}
+Wie viel bringt die alte P4? Dieselbe unzensierte Q4\_K\_M-Datei wurde ein zweites Mal mit einem llama.cpp-Build
+ohne CUDA (Build 4168) gestartet, 8 Threads, 4\,096 Token Kontext, neben dem laufenden Server. Derselbe kurze Test
+ging dann an beide Server: ein Prompt von 554 Token ohne Prompt-Cache und 64 erzeugte Token; drei Läufe auf der CPU,
+zwei auf dem hybriden Server. Der erste Lauf steht getrennt; die Geschwindigkeit ist der Wert der späteren Läufe.
+
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+ & Nur CPU & Hybrid (P4 + CPU)\\
+\midrule
+Prompt (Token/s), erster Lauf & 50 & 111\\
+Prompt (Token/s) & 87--90 & 181\\
+Antwort (Token/s), erster Lauf & 12,9 & 20,9\\
+Antwort (Token/s) & 14,4 & 21,8\\
+Dauer einer Anfrage & 10,7~s & 6,0~s\\
+CPU, Mittel & 7,0 Kerne & 1,3--1,7 Kerne\\
+RAM resident & 32,2~GiB & 23,4~GiB\\
+\bottomrule
+\end{tabularx}
+
+Ohne GPU antwortet das Modell noch mit etwa zwei Dritteln der Geschwindigkeit (14 statt 22 Token pro Sekunde); zum
+Mitlesen reicht das. Das Einlesen des Prompts dauert doppelt so lange, weil nun auch die Attention und die gemeinsamen
+Schichten auf der CPU laufen, und der Prozessor ist mit sieben statt anderthalb Kernen beschäftigt. Die zehn Jahre
+alte P4 bringt also etwa Faktor 1,5 bei der Antwort und Faktor 2 beim Prompt, und sie hält die CPU für anderes frei.
+Ein Rechner mit 64~GB RAM ganz ohne Grafikkarte kann das Modell betreiben.
 
 \subsection{Eine zweite Quantisierung zum Vergleich}
 Am selben Tag wurde eine 3-Bit-Quantisierung des originalen (zensierten) Qwen4 von ISTA-DASLab getestet, mit
